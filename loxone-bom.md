@@ -16,6 +16,24 @@ electronics at the fitting. **No RGB / colour.**
 - Every fitting (`L` and `X`) is a **passive tunable-white 24 V LED load**; **only
   low-voltage DC leaves the cabinet** — a **3-core** feed (common + warm + cool) to each fitting.
 
+### Fitting selection (important)
+
+Because dimming happens in the cabinet and only **24 V DC** reaches each point, every luminaire must
+be a **passive 24 V constant-voltage** light engine — **no built-in driver or mains electronics**:
+
+- **Use:** 24 V LED strip, **COB strip**, 24 V LED modules / linear engines, all in aluminium
+  profiles with diffusers.
+- **Cannot use:** integrated **mains** downlights, GU10/E27 retrofit lamps, or any fitting with a
+  built-in driver — these need mains and won't run on 24 V DC.
+- **Implication:** ceiling "downlights" are achieved with **24 V downlight modules / COB in trims**,
+  not off-the-shelf mains downlights; the fitting catalogue is **narrower** but well suited to
+  cove / linear / architectural lighting.
+
+**Hybrid / exceptions.** If a few specific **mains** fixtures are essential (e.g. a designer
+pendant), run the **general/architectural lighting on central 24 V** and drive those **nominated
+points** with a conventional dimmable mains driver (or a small DALI island). This keeps the
+timber-frame low-voltage benefits everywhere except the handful of points that need a mains fitting.
+
 ## Per-room counts
 
 | Room | Notation | Fittings (24 V TW loads) | TW zones (gangs) | Dimmer channels (×2) | Switch positions |

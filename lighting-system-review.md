@@ -42,10 +42,58 @@ Neither applies to a compact single-storey house.
 ### Practical caveats for the 24 V route
 
 - It is **strip / module-based** — confirm LED-strip / COB-type luminaires are acceptable rather
-  than integrated mains downlights.
+  than integrated mains downlights. **See "Fitting selection" below for the full implication.**
 - **Confirm real luminaire wattages.** The BOM sizes PSU/cable at a **20 W worst-case placeholder**.
   Once fixtures are chosen, finalise the PSU (~800 W) and re-check any zone/run near the 21 m cap.
 - A couple of long / heavy zones may need **4 mm²** or a **zone split** — flagged in `loxone-bom.md`.
+
+### Fitting selection — the main lifestyle trade-off of central 24 V
+
+Because the **dimmer lives in the cabinet** and only **dimmed 24 V DC** reaches each point, every
+luminaire must be a **passive fitting**: just LEDs (+ maybe a small PCB), **no driver and no mains
+electronics inside**. It must accept a 24 V DC tunable-white feed directly (common + warm + cool).
+
+**What you CAN use (24 V constant-voltage light engines):**
+
+- **LED strip / tape** — the classic 24 V product; tunable-white strip carries common + warm + cool.
+  Ideal for coves, under-cabinet, perimeter, shelving, wardrobes.
+- **COB strip** — continuous "chip-on-board" line of light, no visible dots; much better for
+  exposed runs.
+- **24 V LED modules / spots / linear light engines** — passive PCBs/modules made for 24 V CV
+  systems, dropped into profiles or housings.
+- **Aluminium profile + diffuser** — strip/COB set into an extruded channel with a frosted diffuser
+  to hide the LEDs and spread the light.
+
+**What you CANNOT use (without a change of approach):**
+
+- **Integrated mains downlights / spots** — the usual 230 V fire-rated downlight with a **built-in
+  driver**; expects mains, won't run on 24 V DC, can't be dimmed by the cabinet.
+- **Retrofit GU10 / E27 mains lamps** — internal electronics, not compatible.
+- **Any fitting with a driver / constant-current module built in** — the whole point of central
+  24 V is that the driver is *removed* from the fitting.
+
+**What this means for this spec.** The `X` (ceiling) and `L` (other) fixtures become:
+
+- **Ceiling "downlight" look** → achieved with **24 V CV downlight modules** or COB in trims /
+  profiles, *not* off-the-shelf mains downlights. These exist, but the **catalogue is narrower** and
+  is more of an architectural/profile approach than "a box of ten downlights".
+- **Cove / linear / indirect** → strip / COB is *ideal*; this is where 24 V shines.
+- **Feature / decorative pendants** → often **not** natively 24 V passive; a specific pendant you
+  love may only exist as a mains fitting.
+
+**The decision being asked:** are you happy to design around **24 V strip / COB / module light
+engines in profiles**, accepting a **narrower fitting catalogue**, instead of the huge range of
+off-the-shelf mains downlights and decorative fittings? If **yes**, central 24 V is clean and ideal.
+If there are **specific mains fittings you must have**, see the hybrid option below.
+
+### Hybrid / exceptions (you don't have to choose 100 / 0)
+
+A common real-world answer: **central 24 V for all architectural and general lighting** (coves,
+ceilings, kitchen, bathrooms) plus a **handful of nominated mains points** for specific decorative
+fixtures (e.g. a designer pendant) driven by a conventional dimmable mains driver or a small DALI
+island. This reintroduces a little mains at *those specific points only*, and is documented in
+`loxone-bom.md`. If most of the house is 24 V, this keeps the timber-frame benefits everywhere
+except the few points that genuinely need a mains fitting.
 
 ---
 
