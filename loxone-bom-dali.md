@@ -320,6 +320,41 @@ non-issue** for these tiny LED loads, and there is **no 21 m run-length limit**.
   (DALI is treated as mains-voltage wiring — do **not** mix with SELV/data in the same core group).
 - **Tree cable:** data + small 24 V device supply (each Touch ~tens of mA) — standard cable, no concern.
 
+## Indicative Loxone cost (Czech Republic)
+
+Rough budget for the **Loxone/control hardware only** — **excludes cabling and luminaires**.
+Unit prices are **indicative, incl. 21 % VAT**, from Czech resellers (e.g. shop.loxone.com,
+lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote for final numbers.
+
+| Qty | Part | Unit (Kč, incl. VAT) | Line (Kč) |
+|:---:|------|---:|---:|
+| 1 | Miniserver Gen 2 | ~17,000 | 17,000 |
+| 1 | DALI Extension (64 devices) | ~16,800 | 16,800 |
+| 18 | Loxone Touch (Tree) | ~2,760 | 49,680 |
+| 1 | Tree Extension *(optional, topology-driven)* | ~3,297 | 0 – 3,297 |
+| **—** | **Loxone subtotal** | | **~83,000 – 87,000** |
+
+**DALI drivers (needed, but not Loxone-branded — one per fitting):**
+
+| Qty | Part | Unit (Kč, incl. VAT) | Line (Kč) |
+|:---:|------|---:|---:|
+| 32 | DALI **DT8 tunable-white** driver (e.g. Tridonic LCA DT8, Osram OTi DALI TW) | ~1,300 – 2,400 | 41,600 – 76,800 |
+| 1 | DIN-rail cabinet / enclosure + lighting MCB(s), terminals | ~2,500 – 5,000 | 2,500 – 5,000 |
+
+**Ball-park totals (incl. VAT):**
+
+- **Loxone components only:** **~83,000 – 87,000 Kč** (≈ **€3,300 – €3,500**).
+- **Including 32 DALI drivers + cabinet:** **~127,000 – 169,000 Kč** (≈ **€5,100 – €6,750**).
+
+**vs the 24 V design:** Loxone-only is *slightly cheaper* here (one DALI Extension replaces 9–10
+dimmers + PSUs), **but the 32 per-fitting DALI DT8 drivers dominate the total** and push the
+all-in figure **well above** the 24 V design (~97,000–109,000 Kč). The driver count — not the
+Loxone hardware — is what makes DALI the more expensive route for this house.
+
+*Excluded by request:* all **cabling** (5-core mains + DALI runs) and **luminaires**. Labour,
+design/commissioning and Loxone Config work are also excluded. Driver unit price varies widely with
+brand/output; confirm against chosen fittings. EUR figures at ~25 Kč/€ for reference only.
+
 ## Notes & assumptions
 
 1. **Tunable white only — no RGB.** Every luminaire is a warm+cool tunable-white type driven by a

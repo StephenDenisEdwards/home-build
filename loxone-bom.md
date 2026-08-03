@@ -406,6 +406,36 @@ absolute max. Max run length per 3-core cross-section for the **worst-case 60 W 
 **Tree cable** carries data + a small 24 V device supply (each Touch draws only tens of mA), so
 standard Loxone Tree / CAT-type cable is fine — no power-rating concern.
 
+## Indicative Loxone cost (Czech Republic)
+
+Rough budget for the **Loxone/control hardware only** — **excludes cabling and luminaires**.
+Unit prices are **indicative, incl. 21 % VAT**, from Czech Loxone resellers (e.g. shop.loxone.com,
+lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote for final numbers.
+
+| Qty | Part | Unit (Kč, incl. VAT) | Line (Kč) |
+|:---:|------|---:|---:|
+| 1 | Miniserver Gen 2 | ~17,000 | 17,000 |
+| 9–10 | RGBW 24 V Dimmer (Tree) | ~2,389 | 21,500 – 23,900 |
+| 18 | Loxone Touch (Tree) | ~2,760 | 49,680 |
+| 1 | Tree Extension *(optional, topology-driven)* | ~3,297 | 0 – 3,297 |
+| **—** | **Loxone subtotal** | | **~88,000 – 94,000** |
+
+**Support hardware (needed, but not Loxone-branded — sized here for completeness):**
+
+| Qty | Part | Unit (Kč, incl. VAT) | Line (Kč) |
+|:---:|------|---:|---:|
+| 2–3 | 24 V DC PSU (e.g. Mean Well NDR/​HDR-480-24, ~480 W ea) | ~2,900 | 5,800 – 8,700 |
+| 1 | DIN-rail cabinet / enclosure + MCBs, terminals | ~3,000 – 6,000 | 3,000 – 6,000 |
+
+**Ball-park totals (incl. VAT):**
+
+- **Loxone components only:** **~88,000 – 94,000 Kč** (≈ **€3,500 – €3,750**).
+- **Including PSUs + cabinet:** **~97,000 – 109,000 Kč** (≈ **€3,900 – €4,350**).
+
+*Excluded by request:* all **cabling** (3-core 2.5 mm² runs) and **luminaires** (24 V strip/COB/
+modules, profiles, diffusers). Labour, design/commissioning and the Loxone Config work are also
+excluded. EUR figures at ~25 Kč/€ for reference only.
+
 ## Notes & assumptions
 
 1. **Every fitting is tunable white and dimming is centralised.** All dimmers are in the
