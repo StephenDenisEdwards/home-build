@@ -1,11 +1,12 @@
 # Lighting System Review & Recommendation
 
-A comparison of the two Loxone lighting designs on file, and a recommendation for
+A comparison of the three lighting designs on file, and a recommendation for
 **this house** — a new-build, single-storey, timber-frame home near Jevány, Czech Republic
 (32 fittings / 18 zones / 12 rooms, tunable white throughout).
 
-The two candidate designs:
+The three candidate designs:
 
+- **Standard 240 V (non-smart)** — `standard-240v-bom.md`
 - **Centralised 24 V tunable white** — `loxone-bom.md`
 - **Decentralised DALI** — `loxone-bom-dali.md`
 
@@ -14,7 +15,9 @@ The two candidate designs:
 ## Recommendation: Centralised 24 V tunable white
 
 For this house, use the **centralised 24 V** design (`loxone-bom.md`). Keep the DALI design
-(`loxone-bom-dali.md`) on file as the documented alternative.
+(`loxone-bom-dali.md`) and the **standard non-smart 240 V** design (`standard-240v-bom.md`) on
+file as documented alternatives — the standard build being the low-cost baseline if smart control
+is not wanted.
 
 ### Why it wins for *this* build
 
@@ -38,6 +41,21 @@ Only if the house needed:
 - **long cable runs** that break the 21 m / volt-drop limit (i.e. a large building).
 
 Neither applies to a compact single-storey house.
+
+### When the standard 240 V (non-smart) build is right
+
+Choose the conventional design (`standard-240v-bom.md`) if:
+
+- **Smart control genuinely isn't wanted** — no dimming intelligence, tunable white, scenes, or
+  app/automation, just ordinary on/off (or optional dimmer switches) is acceptable.
+- **Budget is the deciding factor.** It is **~4–7× cheaper** than either smart option (see Cost
+  below) — roughly **£830–1,310** vs **£4,480+**.
+- **Off-the-shelf mains fittings** are wanted with the widest possible choice and no 24 V / driver
+  constraints.
+
+Its trade-off: **mains at every switch and fitting**, real traveller wiring for every two-way
+point, **fixed colour temperature**, and none of the automation the Loxone designs provide. It is
+the right **baseline** — and the number that quantifies exactly what the automation premium buys.
 
 ### Practical caveats for the 24 V route
 
@@ -99,18 +117,23 @@ except the few points that genuinely need a mains fitting.
 
 ## Side-by-side summary
 
-| | **Centralised 24 V** (recommended) | Decentralised DALI |
-|---|---|---|
-| Doc | `loxone-bom.md` | `loxone-bom-dali.md` |
-| Out to each fitting | SELV **24 V DC only** (3-core) | **230 V mains + DALI** (5-core) |
-| Dimmers / drivers | Central, DIN-rail in cabinet | One driver **at every fitting** |
-| Fittings | Passive (no electronics) | Active (mains driver each) |
-| Servicing | At the cabinet | Up in the ceiling, per fitting |
-| Run-length limit | ~21 m (volt-drop) | None (bus ≤ 300 m) |
-| Cabinet hardware | 9–10 dimmers + ~800 W PSU | 1 DALI Extension, no dimmers/PSU |
-| Fitting choice | Strip / module based | Wide, standards-based |
-| Best when | **Low voltage to fittings, timber frame, compact** | Long runs, off-the-shelf mains fittings |
-| **Est. total cost** *(excl. luminaires)* | **~130,000 – 159,000 Kč (~£4,480 – 5,480)** | ~166,000 – 225,000 Kč (~£5,720 – 7,760) |
+| | Standard 240 V | **Centralised 24 V** (recommended) | Decentralised DALI |
+|---|---|---|---|
+| Doc | `standard-240v-bom.md` | `loxone-bom.md` | `loxone-bom-dali.md` |
+| Smart control | ❌ none | ✅ full | ✅ full |
+| Dimming | ⚠️ optional dimmer switches | ✅ every zone | ✅ every zone |
+| Tunable white (CCT) | ❌ fixed per lamp | ✅ | ✅ |
+| Scenes / app / schedules | ❌ | ✅ | ✅ |
+| Out to each fitting | **230 V mains** | SELV **24 V DC only** (3-core) | **230 V mains + DALI** (5-core) |
+| Dimmers / drivers | none (switch = control) | Central, DIN-rail in cabinet | One driver **at every fitting** |
+| Fittings | Standard mains luminaires | Passive (no electronics) | Active (mains driver each) |
+| Multi-way control | ⚠️ real traveller wiring | ✅ in software | ✅ in software |
+| Servicing | In-room switches | At the cabinet | Up in the ceiling, per fitting |
+| Run-length limit | None | ~21 m (volt-drop) | None (bus ≤ 300 m) |
+| Central hardware | none | 9–10 dimmers + ~800 W PSU | 1 DALI Extension, no dimmers/PSU |
+| Fitting choice | Wide, standards-based | Strip / module based | Wide, standards-based |
+| Best when | **Budget / no smart wanted** | **Low voltage to fittings, timber frame, compact** | Long runs, off-the-shelf mains fittings |
+| **Est. total cost** *(excl. luminaires)* | **~24,000 – 38,000 Kč (~£830 – 1,310)** | **~130,000 – 159,000 Kč (~£4,480 – 5,480)** | ~166,000 – 225,000 Kč (~£5,720 – 7,760) |
 
 ## Cost
 
@@ -132,6 +155,8 @@ voltage at the fittings.
 
 ## Bottom line
 
-Go **central 24 V tunable white**. It is the cleanest fit for a timber-frame, single-storey house
-where the priority is keeping only low voltage at the fittings. DALI remains a valid, fully
-documented alternative if fitting choice or run length ever forces the issue.
+Go **central 24 V tunable white** — the cleanest fit for a timber-frame, single-storey house where
+the priority is keeping only low voltage at the fittings, and the **cheaper of the two smart
+options**. **DALI** remains a valid alternative if fitting choice or run length ever forces the
+issue. The **standard 240 V** build is the **budget baseline** — pick it only if smart dimming,
+tunable white and automation are genuinely not wanted.
