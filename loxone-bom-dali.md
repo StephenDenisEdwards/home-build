@@ -343,8 +343,8 @@ lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote
 
 **Ball-park totals (incl. VAT):**
 
-- **Loxone components only:** **~83,000 – 87,000 Kč** (≈ **€3,300 – €3,500**).
-- **Including 32 DALI drivers + cabinet:** **~127,000 – 169,000 Kč** (≈ **€5,100 – €6,750**).
+- **Loxone components only:** **~83,000 – 87,000 Kč** (≈ **£2,860 – £3,000**).
+- **Including 32 DALI drivers + cabinet:** **~127,000 – 169,000 Kč** (≈ **£4,380 – £5,830**).
 
 **vs the 24 V design:** Loxone-only is *slightly cheaper* here (one DALI Extension replaces 9–10
 dimmers + PSUs), **but the 32 per-fitting DALI DT8 drivers dominate the total** and push the
@@ -353,7 +353,7 @@ Loxone hardware — is what makes DALI the more expensive route for this house.
 
 *Excluded by request:* all **cabling** (5-core mains + DALI runs) and **luminaires**. Labour,
 design/commissioning and Loxone Config work are also excluded. Driver unit price varies widely with
-brand/output; confirm against chosen fittings. EUR figures at ~25 Kč/€ for reference only.
+brand/output; confirm against chosen fittings. GBP figures at ~29 Kč/£ for reference only.
 
 ## Cabling cost & installation labour (estimate)
 
@@ -383,7 +383,7 @@ driver**), so expect the **upper half** of that range. Equivalently ~35–55 ele
 400–900 Kč/hr.
 
 **Cabling ball-park (material + cable-only labour, incl. VAT): ≈ 39,000 – 56,000 Kč
-(~€1,550 – €2,250).**
+(~£1,340 – £1,930).**
 
 > Costs more to cable than the 24 V design: the **5-core is dearer per metre** and there are
 > **mains terminations at every fitting**. Figures depend heavily on **actual run lengths** —

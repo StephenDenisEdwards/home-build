@@ -12,7 +12,7 @@ positions, 12 rooms**.
 
 > All figures are **indicative, incl. 21 % VAT**, Czech retail 2024–2025, and **exclude
 > luminaires**, commissioning/programming, and the main consumer unit. Cabling is a **planning
-> estimate** dependent on real run lengths. EUR at ~25 Kč/€ for reference. **Get firm quotes
+> estimate** dependent on real run lengths. GBP at ~29 Kč/£ for reference. **Get firm quotes
 > before committing.**
 
 ---
@@ -26,7 +26,7 @@ positions, 12 rooms**.
 | Cabling — material | ~8,000 – 12,000 | ~20,000 | ~26,000 |
 | Cabling — cable-only labour | ~10,000 – 20,000 | ~12,500 – 30,000 | ~13,000 – 30,000 |
 | **Total (Kč, incl. VAT)** | **~24,000 – 38,000** | **~130,000 – 159,000** | **~166,000 – 225,000** |
-| **Total (≈ €)** | **~€950 – 1,500** | **~€5,200 – 6,350** | **~€6,650 – 9,000** |
+| **Total (≈ £)** | **~£830 – 1,310** | **~£4,480 – 5,480** | **~£5,720 – 7,760** |
 | **Per fitting (32)** | **~750 – 1,190 Kč** | **~4,050 – 4,970 Kč** | **~5,190 – 7,030 Kč** |
 
 ¹ DALI support hardware = **1 DALI Extension (~16,800) + 32 DT8 drivers (~41,600 – 76,800) +

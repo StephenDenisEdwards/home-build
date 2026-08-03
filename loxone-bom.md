@@ -429,12 +429,12 @@ lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote
 
 **Ball-park totals (incl. VAT):**
 
-- **Loxone components only:** **~88,000 – 94,000 Kč** (≈ **€3,500 – €3,750**).
-- **Including PSUs + cabinet:** **~97,000 – 109,000 Kč** (≈ **€3,900 – €4,350**).
+- **Loxone components only:** **~88,000 – 94,000 Kč** (≈ **£3,030 – £3,240**).
+- **Including PSUs + cabinet:** **~97,000 – 109,000 Kč** (≈ **£3,350 – £3,760**).
 
 *Excluded by request:* all **cabling** (3-core 2.5 mm² runs) and **luminaires** (24 V strip/COB/
 modules, profiles, diffusers). Labour, design/commissioning and the Loxone Config work are also
-excluded. EUR figures at ~25 Kč/€ for reference only.
+excluded. GBP figures at ~29 Kč/£ for reference only.
 
 ## Cabling cost & installation labour (estimate)
 
@@ -460,7 +460,7 @@ chasing**): ~500 m total at **~25–60 Kč/m** → **≈ 12,500 – 30,000 Kč**
 Equivalently ~30–50 electrician-hours at 400–900 Kč/hr.
 
 **Cabling ball-park (material + cable-only labour, incl. VAT): ≈ 32,000 – 50,000 Kč
-(~€1,300 – €2,000).**
+(~£1,100 – £1,720).**
 
 > These figures depend heavily on **actual run lengths** and site conditions — treat as a
 > planning estimate and get a firm quote. Excludes luminaire install, cabinet build and

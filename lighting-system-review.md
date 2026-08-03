@@ -110,6 +110,23 @@ except the few points that genuinely need a mains fitting.
 | Cabinet hardware | 9–10 dimmers + ~800 W PSU | 1 DALI Extension, no dimmers/PSU |
 | Fitting choice | Strip / module based | Wide, standards-based |
 | Best when | **Low voltage to fittings, timber frame, compact** | Long runs, off-the-shelf mains fittings |
+| **Est. total cost** *(excl. luminaires)* | **~130,000 – 159,000 Kč (~£4,480 – 5,480)** | ~166,000 – 225,000 Kč (~£5,720 – 7,760) |
+
+## Cost
+
+Indicative totals (**incl. 21 % VAT**, excl. luminaires and commissioning; ~29 Kč/£). Full
+breakdown and the standard non-smart 240 V baseline are in `bom-cost-comparison.md`.
+
+| Design | Total (Kč) | ≈ £ | vs standard 240 V |
+|---|---:|---:|:---:|
+| Standard 240 V (`standard-240v-bom.md`) | ~24,000 – 38,000 | ~£830 – 1,310 | 1× (baseline) |
+| **Centralised 24 V (recommended)** | **~130,000 – 159,000** | **~£4,480 – 5,480** | ~4 – 5× |
+| Decentralised DALI (`loxone-bom-dali.md`) | ~166,000 – 225,000 | ~£5,720 – 7,760 | ~5 – 7× |
+
+The two smart designs cost **similar for the Loxone/control hardware**, but DALI's **32 per-fitting
+drivers** push its total higher. The recommended **24 V design is the cheaper smart option** while
+still delivering full dimming, tunable white, scenes and app control — and keeps only SELV low
+voltage at the fittings.
 
 ---
 

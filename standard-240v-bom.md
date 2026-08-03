@@ -155,14 +155,14 @@ luminaires** (to match the sibling BOMs). Indicative, **incl. 21 % VAT**, CZ ret
 | 1 | RCD 30 mA (lighting share) | ~700 | ~700 |
 | **—** | **Switching + protection subtotal** | | **~6,000** |
 
-**Ball-park total (incl. VAT): ~6,000 Kč (≈ €240)** for the switching/protection hardware.
+**Ball-park total (incl. VAT): ~6,000 Kč (≈ £210)** for the switching/protection hardware.
 
 **For reference (excluded above):**
 - **Cable:** CYKY-J 3×1.5 ≈ **18–28 Kč/m**; CYKY-J 5×1.5 for two-way legs ≈ **35–45 Kč/m**.
   A whole-house lighting cabling estimate is ~**300–500 m** → roughly **7,000–12,000 Kč**.
 - **Optional dimmers:** ~**400–1,500 Kč** each, only at chosen positions.
 - **Luminaires:** excluded (ordinary 230 V fittings, priced with your fixture selection).
-- Labour and the main consumer unit are excluded. EUR at ~25 Kč/€ for reference only.
+- Labour and the main consumer unit are excluded. GBP at ~29 Kč/£ for reference only.
 
 **Cost context vs the smart designs (hardware only, excl. cable & luminaires):**
 
