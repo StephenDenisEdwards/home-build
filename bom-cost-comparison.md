@@ -78,6 +78,35 @@ cabinet** — the per-fitting drivers dominate the whole design's cost.
 
 ---
 
+## Is this a fair comparison?
+
+Broadly **yes** — but read the Standard 240 V figure with three caveats, because the raw
+"~4–7× cheaper" can look *too* cheap:
+
+1. **Luminaires are excluded from all three — but they are not equal.** A standard install uses
+   cheap off-the-shelf mains fittings; the **24 V design needs strip + aluminium profile +
+   diffuser**, which can cost **more** per point. So the *fully-installed* gap is **narrower** than
+   the hardware-only ratio suggests (though still large).
+2. **The standard fitting hides its driver.** An ordinary mains luminaire has its LED driver
+   **built in** — buried in the *excluded* luminaire cost. The 24 V and DALI designs **count** their
+   drivers (central dimmers / 32 DT8 drivers). Like-for-like, the standard is somewhat **flattered**.
+3. **Standard has zero commissioning; the smart designs don't.** Loxone Config programming and
+   setup are excluded from all totals, but only the smart designs actually incur it — a real extra
+   cost the table doesn't show.
+
+**What is genuinely fair and real:** the bulk of the gap is the **Loxone control hardware** —
+18× Touch (~50,000 Kč) plus dimmers/drivers — against **27 mechanical switches (~3,500 Kč)**. That
+~15× difference on control devices is real and unavoidable, so the standard build *is* dramatically
+cheaper; the caveats only narrow the gap, they don't close it. Verified switch count: **11 one-way
++ 14 two-way + 2 intermediate = 27 mechanisms** (matches the spec's `==`/`@T` mirror positions).
+
+**Bottom line on fairness:** treat the three totals as a **control-and-infrastructure hardware +
+cabling** comparison (luminaires, consumer unit and commissioning excluded throughout). On that
+consistent basis the numbers are roughly right; add luminaires and commissioning and the smart
+premium shrinks a little but remains substantial.
+
+---
+
 ## Important exclusions (all three)
 
 - **Luminaires** — priced separately with your fixture selection. Note the 24 V design needs
