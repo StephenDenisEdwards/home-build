@@ -355,6 +355,41 @@ Loxone hardware — is what makes DALI the more expensive route for this house.
 design/commissioning and Loxone Config work are also excluded. Driver unit price varies widely with
 brand/output; confirm against chosen fittings. EUR figures at ~25 Kč/€ for reference only.
 
+## Cabling cost & installation labour (estimate)
+
+Rough estimate for the **cabling material** and the **cable-only installation labour** an
+electrician might charge — i.e. **pulling, fixing and terminating the cable** (first fix), **not**
+mounting/commissioning the drivers/luminaires or the cabinet. Indicative, **incl. 21 % VAT**,
+CZ 2024–2025.
+
+**Length assumptions** (adjust to the real layout — a compact single-storey house, central cabinet):
+
+- **Mains + DALI — 5-core 1.5 mm²:** daisy-chained fitting-to-fitting through all 32 points, plus
+  the runs back to the cabinet → **≈ 300–400 m** total. Use **~350 m**. (Daisy-chaining means
+  slightly less than 32 separate home-runs, but the 5-core is bulkier and has more terminations.)
+- **Tree cable** (switch bus): one daisy-chained run per room → **≈ 150 m** total.
+
+| Item | Qty | Unit (Kč) | Line (Kč) |
+|------|---:|---:|---:|
+| CYKY-J 5×1.5 mm² mains + DALI | ~350 m | ~45 /m | ~15,750 |
+| Loxone Tree cable | ~150 m | ~52 /m | ~7,800 |
+| Sundries (glands, boxes, sleeving, clips) | — | — | ~2,500 |
+| **Cable material subtotal** | | | **~26,000** |
+
+**Cable-only installation labour** (pull + fix + terminate, timber-frame service voids — **no
+chasing**): ~500 m total at **~25–60 Kč/m** → **≈ 12,500 – 30,000 Kč** (midpoint **~20,000 Kč**).
+The 5-core has **more terminations** (mains L/N/PE + DALI pair, plus a **mains connection at every
+driver**), so expect the **upper half** of that range. Equivalently ~35–55 electrician-hours at
+400–900 Kč/hr.
+
+**Cabling ball-park (material + cable-only labour, incl. VAT): ≈ 39,000 – 56,000 Kč
+(~€1,550 – €2,250).**
+
+> Costs more to cable than the 24 V design: the **5-core is dearer per metre** and there are
+> **mains terminations at every fitting**. Figures depend heavily on **actual run lengths** —
+> treat as a planning estimate and get a firm quote. Excludes driver/luminaire install, cabinet
+> build and commissioning. First-fixing during the build (before insulation/boarding) is cheapest.
+
 ## Notes & assumptions
 
 1. **Tunable white only — no RGB.** Every luminaire is a warm+cool tunable-white type driven by a

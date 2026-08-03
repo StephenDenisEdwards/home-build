@@ -436,6 +436,37 @@ lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote
 modules, profiles, diffusers). Labour, design/commissioning and the Loxone Config work are also
 excluded. EUR figures at ~25 Kč/€ for reference only.
 
+## Cabling cost & installation labour (estimate)
+
+Rough estimate for the **cabling material** and the **cable-only installation labour** an
+electrician might charge — i.e. **pulling, fixing and terminating the cable** (first fix), **not**
+mounting/commissioning luminaires or the cabinet. Indicative, **incl. 21 % VAT**, CZ 2024–2025.
+
+**Length assumptions** (adjust to the real layout — a compact single-storey house, central cabinet):
+
+- **Power feed — 3-core 2.5 mm²:** each of the 18 zones is home-run from the cabinet (avg ~15 m)
+  plus short hops to the extra fittings within a zone → **≈ 300–400 m** total. Use **~350 m**.
+- **Tree cable** (switch bus): one daisy-chained run per room → **≈ 150 m** total.
+
+| Item | Qty | Unit (Kč) | Line (Kč) |
+|------|---:|---:|---:|
+| CYKY-J 3×2.5 mm² power feed | ~350 m | ~30 /m | ~10,500 |
+| Loxone Tree cable | ~150 m | ~52 /m | ~7,800 |
+| Sundries (glands, boxes, sleeving, clips) | — | — | ~2,000 |
+| **Cable material subtotal** | | | **~20,000** |
+
+**Cable-only installation labour** (pull + fix + terminate, timber-frame service voids — **no
+chasing**): ~500 m total at **~25–60 Kč/m** → **≈ 12,500 – 30,000 Kč** (midpoint **~20,000 Kč**).
+Equivalently ~30–50 electrician-hours at 400–900 Kč/hr.
+
+**Cabling ball-park (material + cable-only labour, incl. VAT): ≈ 32,000 – 50,000 Kč
+(~€1,300 – €2,000).**
+
+> These figures depend heavily on **actual run lengths** and site conditions — treat as a
+> planning estimate and get a firm quote. Excludes luminaire install, cabinet build and
+> commissioning. In timber-frame, first-fixing during the build (before insulation/boarding) is
+> cheapest; retrofit chasing would add significantly.
+
 ## Notes & assumptions
 
 1. **Every fitting is tunable white and dimming is centralised.** All dimmers are in the
