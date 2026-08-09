@@ -20,9 +20,14 @@ The notation follows the way an electrician thinks — **position → gang → w
 | Token | Meaning | Notes |
 |-------|---------|-------|
 | `R`   | Room | e.g. `R1`, or use the plan's room number `R1.04` |
+| `T`   | Terrace / exterior area | An area that holds fixtures but usually no local plate, e.g. `T1.01` |
 | `S`   | Switch position (plate) at one wall location | `S1`, `S2` …; may hold several gangs |
 | `L`   | Light (any luminaire) | `L1`, `L2` … |
 | `X`   | Ceiling light | A specific kind of `L`; use `X` when it matters |
+
+- **Areas** are rooms (`R…`) or other zones (`T…` terrace/exterior; extensible, e.g.
+  `G` garage, `P` porch). Every fixture and plate belongs to exactly one area, and its
+  number is **scoped to that area** (`T1.01.X1` is independent of `R1.04.X1`).
 
 - **Numbering** is per room and starts at 1: `S1`, `L1`, `X1`.
 - Write `X1`, not `XI` (the character is a **one**, not a letter I).
@@ -39,6 +44,7 @@ The notation follows the way an electrician thinks — **position → gang → w
 | `==`   | mirrors (way) | A position does exactly what another does (**two-way / multi-way**) |
 | `~`    | dimmed | The control is a dimmer, not a plain on/off |
 | `@`    | mounting height | Tags a switch position with its wall height (see §2.1) |
+| `.`    | qualifies (area path) | Addresses a token in **another area**: `Area.Token`, e.g. `T1.01.X1` (see §2.2) |
 | `,`    | list separator | Separates independent statements within a room |
 
 ### `+` vs `|` — the key distinction
@@ -62,22 +68,62 @@ Height codes:
 - Extensible: add further codes if needed (e.g. `@W` worktop), and confirm exact mm
   with the electrician before first fix.
 
+### 2.2 Cross-area control — qualified references (`.`)
+
+A switch position may drive fixtures that live in **another area** (e.g. an inside plate
+controlling terrace lights). Address a foreign token with a **dotted area path**:
+
+```
+<AreaId>.<Token>      e.g.  T1.01.X1   R1.04.S1
+```
+
+Rules:
+
+- **Local tokens stay unqualified.** Only tokens from a *different* area take a prefix,
+  so a line stays terse and the foreign references stand out.
+- **Fixtures are numbered in their owning area.** Terrace lights are `T1.01.X1`,
+  `T1.01.X2` … — independent of any `X1` inside `R1.04`.
+- **Canonical placement is on the controlling plate's line** (source-centric): the full
+  behaviour of a physical plate lives on one line, in its own area. Foreign fixtures are
+  just named, fully-qualified, inside that plate's parentheses. A `+`/`|` group may mix
+  local and foreign fixtures freely.
+- **`==` still mirrors the whole plate.** If the mirrored plate drives foreign fixtures,
+  the partner drives them too — no extra syntax. (To mirror only one gang, use explicit
+  gang numbering, `S3 == S1.4`; see §3.)
+- **Declare non-room areas** with an inventory statement so their fixtures are documented
+  and the fixture schedule/plan has a home for them (see §3, `Area : ( fixtures )`).
+
+**Example — terrace lights driven from the living room, two-way:**
+
+```
+R1.04 : S1(X2 | X1 | L3 | T1.01.X1 + T1.01.X2), S3 == S1
+T1.01 : (X1, X2)          # terrace, exterior; driven from R1.04.S1 (== S3)
+```
+
+`S1` becomes a 4-gang plate whose 4th gang switches the two terrace lights together;
+`S3 == S1` mirrors the whole plate, so **both** `S1` and `S3` also control the terrace.
+The `T1.01 : ( … )` line declares the terrace fixtures (inventory only — no local plate),
+with a comment back-pointing to the controlling position.
+
 ## 3. Grammar
 
 ```
-R<n> : <statement> [, <statement> ...]
+R<n> : <statement> [, <statement> ...]     # a room, one or more statements
+A<id> : ( fixtures )                        # an area inventory (fixtures it owns, no local plate)
 
 statement :=
     S<n> [ @height ] ( fixtures )   # a switch position driving one or more fixtures
-  | S<n> [ @height ] == S<m>        # a position that mirrors another (two-way)
+  | S<n> [ @height ] == ref         # a position that mirrors another (two-way)
 
 fixtures :=
     fixture
-  | fixture + fixture ...     # grouped together
+  | fixture + fixture ...     # grouped together (one gang)
   | fixture | fixture ...     # independent gangs (separate)
 
-fixture := L<n> | X<n>  [ ~ ]  # trailing ~ marks a dimmed fixture
+fixture := ref [ ~ ]          # trailing ~ marks a dimmed fixture
 
+ref     := [ AreaId . ] Token         # Token = L<n> | X<n> | S<n> ; AreaId prefix only when foreign
+AreaId  := R<n> | T<n> | …             # room, terrace/exterior, or other declared zone
 height  := N | T               # N = normal (default, omit), T = side-table
 ```
 
@@ -92,8 +138,16 @@ S1.2(L1)     # position S1, gang 2 drives light 1
 
 1. Resolve fixtures inside `( )` first.
 2. Within the parentheses, `+` groups; `|` separates gangs.
-3. `S<n>( … )` binds a switch position to those fixtures.
-4. `==` links two positions as a two-way pair (a "way").
+3. Resolve each `ref`: a leading **`AreaId.`** (e.g. `T1.01.`) points at a foreign area;
+   an unqualified token is local to the current area.
+4. `S<n>( … )` binds a switch position to those fixtures.
+5. `==` links two positions as a two-way pair (a "way"), carrying any foreign fixtures too.
+
+> **On the dot.** Area ids themselves contain a dot (`R1.04`, `T1.01`), and gang numbering
+> also uses a dot (`S1.2`). Parse by pattern: a `ref` is `AreaId . Token`, where `AreaId`
+> is `R`/`T`/… + its number and `Token` is the trailing `S`/`X`/`L` (optionally `.gang`).
+> So `T1.01.X1` = area `T1.01`, fixture `X1`; `R1.04.S1.4` = area `R1.04`, position `S1`,
+> gang `4`.
 
 ## 5. Worked examples
 
@@ -121,6 +175,15 @@ R4 : S1(X1 | X2 | L1), S2 == S1
 ```
 *Room 4: a **3-gang** plate controlling two ceiling lights and one other light
 independently, with a two-way partner `S2` that mirrors all three gangs.*
+
+```
+R1.04 : S1(X2 | X1 | L3 | T1.01.X1 + T1.01.X2), S3 == S1
+T1.01 : (X1, X2)
+```
+*Living room `R1.04`: a **4-gang** plate `S1` — gangs 1–3 drive local lights, gang 4
+drives the **terrace** lights `T1.01.X1` + `T1.01.X2` together; `S3 == S1` mirrors the
+whole plate, so the terrace can be switched from either position (cross-area, two-way).
+The `T1.01 : ( … )` line declares the terrace fixtures (inventory only, no local plate).*
 
 ## 6. Conventions & tips
 
