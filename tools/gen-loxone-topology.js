@@ -124,64 +124,89 @@ cells += `                </mxCell>\n`;
 // ---- geometry helpers -------------------------------------------------
 const cx = id => geo[id].x + geo[id].w / 2;
 const cy = id => geo[id].y + geo[id].h / 2;
-const dist = (a, b) => Math.hypot(cx(a) - cx(b), cy(a) - cy(b));
 
-// nearest-neighbour ordering of node ids, starting from the one closest to `ref`
-function chainOrder(ids, refId) {
-  const remaining = ids.slice();
-  const order = [];
-  let cur = refId;
-  while (remaining.length) {
-    let bi = 0, bd = Infinity;
-    for (let i = 0; i < remaining.length; i++) {
-      const d = dist(cur, remaining[i]);
-      if (d < bd) { bd = d; bi = i; }
-    }
-    cur = remaining.splice(bi, 1)[0];
-    order.push(cur);
-  }
-  return order;
-}
-
-// one orthogonal segment A->B (horizontal at A's height, then vertical into B)
+// Emit ONE cable as a single orthogonal polyline (geometry-only edge, not
+// attached to cells) so we control every point and keep each cable in its
+// own dedicated vertical lane => cables no longer overlap.
 let segId = 0;
-function seg(style, layer, aId, bId) {
-  const ax = cx(aId), ay = cy(aId), bx = cx(bId), by = cy(bId);
-  return `                <mxCell id="w${segId++}" style="${style}" parent="${layer}" source="${aId}" target="${bId}" edge="1">\n` +
+function polyline(style, layer, pts) {
+  // drop consecutive duplicate points
+  const p = [];
+  for (const q of pts) { const last = p[p.length - 1]; if (!last || last[0] !== q[0] || last[1] !== q[1]) p.push(q); }
+  const src = p[0], tgt = p[p.length - 1];
+  const mids = p.slice(1, -1).map(([x, y]) => `<mxPoint x="${x}" y="${y}"/>`).join('');
+  return `                <mxCell id="w${segId++}" style="${style}" parent="${layer}" edge="1">\n` +
          `                    <mxGeometry relative="1" as="geometry">\n` +
-         `                        <mxPoint x="${Math.round(ax)}" y="${Math.round(ay)}" as="sourcePoint"/>\n` +
-         `                        <mxPoint x="${Math.round(bx)}" y="${Math.round(by)}" as="targetPoint"/>\n` +
-         `                        <Array as="points"><mxPoint x="${Math.round(bx)}" y="${Math.round(ay)}"/></Array>\n` +
+         `                        <mxPoint x="${src[0]}" y="${src[1]}" as="sourcePoint"/>\n` +
+         `                        <mxPoint x="${tgt[0]}" y="${tgt[1]}" as="targetPoint"/>\n` +
+         `                        <Array as="points">${mids}</Array>\n` +
          `                    </mxGeometry>\n` +
          `                </mxCell>\n`;
 }
 
-// 24 V DC: ONE cable per ZONE — cabinet -> nearest fitting, then daisy-chain
-// through the rest of that zone (fittings joined by `+` share the cable).
-const dcStyle = 'endArrow=none;html=1;strokeColor=#e8873a;strokeWidth=2;rounded=0;edgeStyle=orthogonalEdgeStyle;jettySize=auto;opacity=90;';
-let dcCables = 0, dcLoads = 0;
-for (const z of zones) {
-  const order = chainOrder(z.fittings, 'cab');
-  let prev = 'cab';
-  for (const fid of order) { cells += seg(dcStyle, 'lay_dc', prev, fid); prev = fid; }
-  dcCables++; dcLoads += z.fittings.length;
+// Build a daisy-chain polyline: exit cabinet, drop into this cable's private
+// vertical lane, then thread each node — all vertical travel stays in laneX,
+// so different cables (different laneX) never share a column.
+function cableRoute(nodeIds, laneX, cabExitX, cabExitY) {
+  const order = nodeIds.slice().sort((a, b) => cy(a) - cy(b)); // top -> bottom along the lane
+  const pts = [];
+  pts.push([Math.round(cabExitX), Math.round(cabExitY)]);
+  pts.push([laneX, Math.round(cabExitY)]);
+  order.forEach((id, i) => {
+    const y = Math.round(cy(id)), x = Math.round(cx(id));
+    pts.push([laneX, y]);          // travel down the private lane
+    pts.push([x, y]);              // tooth out to the node
+    if (i < order.length - 1) pts.push([laneX, y]); // return to lane for next node
+  });
+  return pts;
 }
 
-// Loxone Tree: a daisy-chained bus (free topology) through the switch
-// positions — cabinet -> nearest Touch -> next -> ... (not home-runs).
-const treeStyle = 'endArrow=none;html=1;strokeColor=#2e7d32;strokeWidth=2;dashed=1;rounded=0;edgeStyle=orthogonalEdgeStyle;jettySize=auto;opacity=90;';
-const sOrder = chainOrder(switches, 'cab');
-let sprev = 'cab';
-for (const sid of sOrder) { cells += seg(treeStyle, 'lay_tree', sprev, sid); sprev = sid; }
+// lane allocation: fan a set of private vertical lanes out to the LEFT of the
+// cabinet, evenly spaced, so no two cables share a column.
+const cab = geo['cab'];
+const cabExitY = Math.round(cab.y + cab.h / 2);
+const cabLeftX = Math.round(cab.x);
+function laneBand(count, xRight, xLeft) {
+  const lanes = [];
+  const gap = count > 1 ? (xRight - xLeft) / (count - 1) : 0;
+  for (let k = 0; k < count; k++) lanes.push(Math.round(xRight - k * gap));
+  return lanes;
+}
+
+// per-zone colour palette (each 24 V DC cable = its own colour, like circuits)
+const dcPalette = ['#e8873a', '#c0392b', '#8e44ad', '#2980b9', '#16a085',
+                   '#d35400', '#7d3c98', '#1f618d', '#b9770e', '#117864',
+                   '#cb4335', '#6c3483', '#1a5276', '#9a7d0a', '#0e6251'];
+
+// 24 V DC: ONE cable per ZONE, each on its own lane + colour.
+const dcLanes = laneBand(zones.length, cabLeftX - 20, 360);
+// stagger each cable's exit height across the cabinet's left edge so the
+// horizontal "exit band" near the cabinet doesn't stack into one line.
+const dcExitYs = laneBand(zones.length, cab.y + cab.h - 6, cab.y + 6);
+let dcCables = 0, dcLoads = 0;
+zones.forEach((z, k) => {
+  const color = dcPalette[k % dcPalette.length];
+  const style = `edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=${color};strokeWidth=2;`;
+  const pts = cableRoute(z.fittings, dcLanes[k], cabLeftX, dcExitYs[k]);
+  cells += polyline(style, 'lay_dc', pts);
+  dcCables++; dcLoads += z.fittings.length;
+});
+
+// Loxone Tree: a single daisy-chained bus on its own dedicated lane.
+const treeLane = Math.round(cab.x + cab.w + 12); // just right of the cabinet
+const treeStyle = 'edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#2e7d32;strokeWidth=2;dashed=1;';
+const treePts = cableRoute(switches, treeLane, Math.round(cab.x + cab.w), cabExitY);
+cells += polyline(treeStyle, 'lay_tree', treePts);
 
 // small topology legend
 const legLines = [
   '<b>Centralised Loxone — wiring topology</b>',
   'All dimming is central (in the cabinet).',
   '',
-  '\u2014 orange: 24 V DC zone cable (one per gang)',
+  '\u2014 orange/coloured: 24 V DC zone cable',
+  '   one colour + one vertical lane per gang;',
   '   fittings joined by + share the cable',
-  '   (daisy-chained, common + warm + cool)',
+  '   (daisy-chained: common + warm + cool)',
   '- - green: Loxone Tree bus, daisy-chained',
   '   through the switch positions (Touch)',
   '',
