@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Lighting layout 1.NP" id="lighting-1np">
-        <mxGraphModel dx="1465" dy="816" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
+        <mxGraphModel dx="1465" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="bg" value="Plan" style="locked=1;" parent="0"/>
@@ -281,20 +281,16 @@
                 <mxCell id="n180" value="Copy a token to add more." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="446" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="10" value="R1.04&lt;span style=&quot;background-color: transparent;&quot;&gt;.X5&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
-                    <mxGeometry x="943" y="760" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="11" value="R1.07.L3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                <mxCell id="11" value="R1.07.L3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="540" y="440" width="34" height="34" as="geometry"/>
                 </mxCell>
-                <mxCell id="13" value="R1.03.L1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                <mxCell id="13" value="R1.03.L1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="1073" y="1296" width="34" height="34" as="geometry"/>
                 </mxCell>
-                <mxCell id="15" value="R1.04.X5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
-                    <mxGeometry x="1004" y="740" width="34" height="34" as="geometry"/>
+                <mxCell id="15" value="R1.04.X5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
+                    <mxGeometry x="943" y="760" width="34" height="34" as="geometry"/>
                 </mxCell>
-                            <mxCell id="lay_dc" value="24 V DC zone cables (per gang)" parent="0"/>
-                <mxCell id="lay_tree" value="Loxone Tree bus (to switches)" parent="0"/>
+                <mxCell id="lay_dc" value="24 V DC zone cables (per gang)" parent="0"/>
                 <mxCell id="cab" value="&lt;b&gt;Central cabinet&lt;/b&gt; (R1.05)&lt;br&gt;Loxone Miniserver Gen 2&lt;br&gt;9–10 × RGBW 24 V Dimmer (Tree)&lt;br&gt;2–3 × 24 V DC PSU" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#263238;strokeColor=#000000;strokeWidth=2;fontColor=#ffffff;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;shadow=1;" parent="lay_dc" vertex="1">
                     <mxGeometry x="992" y="448" width="150" height="70" as="geometry"/>
                 </mxCell>
@@ -302,158 +298,312 @@
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="512" as="sourcePoint"/>
                         <mxPoint x="851" y="1331" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="972" y="512"/><mxPoint x="972" y="1331"/><mxPoint x="777" y="1331"/><mxPoint x="972" y="1331"/><mxPoint x="926" y="1331"/><mxPoint x="972" y="1331"/></Array>
+                        <Array as="points">
+                            <mxPoint x="972" y="512"/>
+                            <mxPoint x="972" y="1331"/>
+                            <mxPoint x="777" y="1331"/>
+                            <mxPoint x="972" y="1331"/>
+                            <mxPoint x="926" y="1331"/>
+                            <mxPoint x="972" y="1331"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#c0392b;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="509" as="sourcePoint"/>
                         <mxPoint x="837" y="1463" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="938" y="509"/><mxPoint x="938" y="1463"/></Array>
+                        <Array as="points">
+                            <mxPoint x="938" y="509"/>
+                            <mxPoint x="938" y="1463"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w2" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#8e44ad;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="506" as="sourcePoint"/>
                         <mxPoint x="1033" y="1407" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="904" y="506"/><mxPoint x="904" y="1407"/></Array>
+                        <Array as="points">
+                            <mxPoint x="904" y="506"/>
+                            <mxPoint x="904" y="1407"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w3" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#2980b9;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="502" as="sourcePoint"/>
                         <mxPoint x="1090" y="1313" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="870" y="502"/><mxPoint x="870" y="1287"/><mxPoint x="1026" y="1287"/><mxPoint x="870" y="1287"/><mxPoint x="870" y="1313"/></Array>
+                        <Array as="points">
+                            <mxPoint x="870" y="502"/>
+                            <mxPoint x="870" y="1287"/>
+                            <mxPoint x="1026" y="1287"/>
+                            <mxPoint x="870" y="1287"/>
+                            <mxPoint x="870" y="1313"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w4" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#16a085;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="499" as="sourcePoint"/>
                         <mxPoint x="957" y="927" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="836" y="499"/><mxPoint x="836" y="927"/></Array>
+                        <Array as="points">
+                            <mxPoint x="836" y="499"/>
+                            <mxPoint x="836" y="927"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w5" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#d35400;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="496" as="sourcePoint"/>
                         <mxPoint x="957" y="1107" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="802" y="496"/><mxPoint x="802" y="1107"/></Array>
+                        <Array as="points">
+                            <mxPoint x="802" y="496"/>
+                            <mxPoint x="802" y="1107"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w6" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#7d3c98;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="493" as="sourcePoint"/>
                         <mxPoint x="991" y="1207" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="768" y="493"/><mxPoint x="768" y="1207"/></Array>
+                        <Array as="points">
+                            <mxPoint x="768" y="493"/>
+                            <mxPoint x="768" y="1207"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w7" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#1f618d;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="489" as="sourcePoint"/>
                         <mxPoint x="719" y="1321" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="734" y="489"/><mxPoint x="734" y="947"/><mxPoint x="332" y="947"/><mxPoint x="734" y="947"/><mxPoint x="487" y="947"/><mxPoint x="734" y="947"/><mxPoint x="734" y="1027"/><mxPoint x="719" y="1027"/><mxPoint x="734" y="1027"/><mxPoint x="734" y="1173"/><mxPoint x="719" y="1173"/><mxPoint x="734" y="1173"/><mxPoint x="734" y="1321"/></Array>
+                        <Array as="points">
+                            <mxPoint x="734" y="489"/>
+                            <mxPoint x="734" y="947"/>
+                            <mxPoint x="332" y="947"/>
+                            <mxPoint x="734" y="947"/>
+                            <mxPoint x="487" y="947"/>
+                            <mxPoint x="734" y="947"/>
+                            <mxPoint x="734" y="1027"/>
+                            <mxPoint x="719" y="1027"/>
+                            <mxPoint x="734" y="1027"/>
+                            <mxPoint x="734" y="1173"/>
+                            <mxPoint x="719" y="1173"/>
+                            <mxPoint x="734" y="1173"/>
+                            <mxPoint x="734" y="1321"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w8" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#b9770e;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="486" as="sourcePoint"/>
                         <mxPoint x="919" y="776" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="700" y="486"/><mxPoint x="700" y="660"/><mxPoint x="960" y="660"/><mxPoint x="700" y="660"/><mxPoint x="700" y="776"/></Array>
+                        <Array as="points">
+                            <mxPoint x="700" y="486"/>
+                            <mxPoint x="700" y="660"/>
+                            <mxPoint x="960" y="660"/>
+                            <mxPoint x="700" y="660"/>
+                            <mxPoint x="700" y="776"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="w9" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#117864;strokeWidth=2;" parent="lay_dc" edge="1">
+                <mxCell id="w9" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#117864;strokeWidth=2;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="lay_dc" edge="1" target="15">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="483" as="sourcePoint"/>
                         <mxPoint x="1021" y="757" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="666" y="483"/><mxPoint x="666" y="709"/><mxPoint x="960" y="709"/><mxPoint x="666" y="709"/><mxPoint x="1083" y="709"/><mxPoint x="666" y="709"/><mxPoint x="666" y="757"/></Array>
+                        <Array as="points">
+                            <mxPoint x="666" y="483"/>
+                            <mxPoint x="666" y="709"/>
+                            <mxPoint x="960" y="709"/>
+                            <mxPoint x="666" y="709"/>
+                            <mxPoint x="1083" y="709"/>
+                            <mxPoint x="666" y="709"/>
+                            <mxPoint x="666" y="757"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w10" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#cb4335;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="480" as="sourcePoint"/>
                         <mxPoint x="1049" y="525" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="632" y="480"/><mxPoint x="632" y="525"/></Array>
+                        <Array as="points">
+                            <mxPoint x="632" y="480"/>
+                            <mxPoint x="632" y="525"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w11" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#6c3483;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="477" as="sourcePoint"/>
                         <mxPoint x="977" y="540" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="598" y="477"/><mxPoint x="598" y="537"/><mxPoint x="885" y="537"/><mxPoint x="598" y="537"/><mxPoint x="598" y="540"/></Array>
+                        <Array as="points">
+                            <mxPoint x="598" y="477"/>
+                            <mxPoint x="598" y="537"/>
+                            <mxPoint x="885" y="537"/>
+                            <mxPoint x="598" y="537"/>
+                            <mxPoint x="598" y="540"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w12" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#1a5276;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="473" as="sourcePoint"/>
                         <mxPoint x="729" y="537" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="564" y="473"/><mxPoint x="564" y="457"/><mxPoint x="557" y="457"/><mxPoint x="564" y="457"/><mxPoint x="564" y="537"/><mxPoint x="597" y="537"/><mxPoint x="564" y="537"/></Array>
+                        <Array as="points">
+                            <mxPoint x="564" y="473"/>
+                            <mxPoint x="564" y="457"/>
+                            <mxPoint x="557" y="457"/>
+                            <mxPoint x="564" y="457"/>
+                            <mxPoint x="564" y="537"/>
+                            <mxPoint x="597" y="537"/>
+                            <mxPoint x="564" y="537"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w13" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#9a7d0a;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="470" as="sourcePoint"/>
                         <mxPoint x="547" y="589" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="530" y="470"/><mxPoint x="530" y="491"/><mxPoint x="547" y="491"/><mxPoint x="530" y="491"/><mxPoint x="530" y="540"/><mxPoint x="665" y="540"/><mxPoint x="530" y="540"/><mxPoint x="530" y="589"/></Array>
+                        <Array as="points">
+                            <mxPoint x="530" y="470"/>
+                            <mxPoint x="530" y="491"/>
+                            <mxPoint x="547" y="491"/>
+                            <mxPoint x="530" y="491"/>
+                            <mxPoint x="530" y="540"/>
+                            <mxPoint x="665" y="540"/>
+                            <mxPoint x="530" y="540"/>
+                            <mxPoint x="530" y="589"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w14" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#0e6251;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="467" as="sourcePoint"/>
                         <mxPoint x="357" y="559" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="496" y="467"/><mxPoint x="496" y="461"/><mxPoint x="303" y="461"/><mxPoint x="496" y="461"/><mxPoint x="496" y="559"/></Array>
+                        <Array as="points">
+                            <mxPoint x="496" y="467"/>
+                            <mxPoint x="496" y="461"/>
+                            <mxPoint x="303" y="461"/>
+                            <mxPoint x="496" y="461"/>
+                            <mxPoint x="496" y="559"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w15" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#e8873a;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="464" as="sourcePoint"/>
                         <mxPoint x="217" y="871" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="462" y="464"/><mxPoint x="462" y="757"/><mxPoint x="217" y="757"/><mxPoint x="462" y="757"/><mxPoint x="462" y="814"/><mxPoint x="217" y="814"/><mxPoint x="462" y="814"/><mxPoint x="462" y="871"/></Array>
+                        <Array as="points">
+                            <mxPoint x="462" y="464"/>
+                            <mxPoint x="462" y="757"/>
+                            <mxPoint x="217" y="757"/>
+                            <mxPoint x="462" y="757"/>
+                            <mxPoint x="462" y="814"/>
+                            <mxPoint x="217" y="814"/>
+                            <mxPoint x="462" y="814"/>
+                            <mxPoint x="462" y="871"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w16" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#c0392b;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="460" as="sourcePoint"/>
                         <mxPoint x="357" y="818" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="428" y="460"/><mxPoint x="428" y="818"/><mxPoint x="507" y="818"/><mxPoint x="428" y="818"/></Array>
+                        <Array as="points">
+                            <mxPoint x="428" y="460"/>
+                            <mxPoint x="428" y="818"/>
+                            <mxPoint x="507" y="818"/>
+                            <mxPoint x="428" y="818"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w17" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#8e44ad;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="457" as="sourcePoint"/>
                         <mxPoint x="703" y="827" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="394" y="457"/><mxPoint x="394" y="810"/><mxPoint x="651" y="810"/><mxPoint x="394" y="810"/><mxPoint x="394" y="827"/><mxPoint x="597" y="827"/><mxPoint x="394" y="827"/></Array>
+                        <Array as="points">
+                            <mxPoint x="394" y="457"/>
+                            <mxPoint x="394" y="810"/>
+                            <mxPoint x="651" y="810"/>
+                            <mxPoint x="394" y="810"/>
+                            <mxPoint x="394" y="827"/>
+                            <mxPoint x="597" y="827"/>
+                            <mxPoint x="394" y="827"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="w18" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#2980b9;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="454" as="sourcePoint"/>
                         <mxPoint x="613" y="697" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="360" y="454"/><mxPoint x="360" y="697"/></Array>
+                        <Array as="points">
+                            <mxPoint x="360" y="454"/>
+                            <mxPoint x="360" y="697"/>
+                        </Array>
                     </mxGeometry>
                 </mxCell>
+                <mxCell id="topo_legend" value="&lt;b&gt;Centralised Loxone — wiring topology&lt;/b&gt; All dimming is central (in the cabinet).  — orange/coloured: 24 V DC zone cable    one colour + one vertical lane per gang;    fittings joined by + share the cable    (daisy-chained: common + warm + cool) - - green: Loxone Tree bus, daisy-chained    through the switch positions (Touch)  Source of truth: home-lighting-specification-raw.txt 230 V mains stays inside the cabinet.  DC zone cables: 19  ·  fittings fed: 40 Switch positions on Tree: 19" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff8e1;strokeColor=#e8873a;strokeWidth=2;fontSize=10;spacing=6;" parent="lay_dc" vertex="1">
+                    <mxGeometry x="1251" y="520" width="280" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="lay_tree" value="Loxone Tree bus (to switches)" parent="0"/>
                 <mxCell id="w19" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#2e7d32;strokeWidth=2;dashed=1;" parent="lay_tree" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1142" y="483" as="sourcePoint"/>
                         <mxPoint x="911" y="1471" as="targetPoint"/>
-                        <Array as="points"><mxPoint x="1154" y="483"/><mxPoint x="1154" y="461"/><mxPoint x="396" y="461"/><mxPoint x="1154" y="461"/><mxPoint x="1154" y="593"/><mxPoint x="977" y="593"/><mxPoint x="1154" y="593"/><mxPoint x="1154" y="611"/><mxPoint x="647" y="611"/><mxPoint x="1154" y="611"/><mxPoint x="1154" y="615"/><mxPoint x="407" y="615"/><mxPoint x="1154" y="615"/><mxPoint x="877" y="615"/><mxPoint x="1154" y="615"/><mxPoint x="1067" y="615"/><mxPoint x="1154" y="615"/><mxPoint x="1154" y="683"/><mxPoint x="427" y="683"/><mxPoint x="1154" y="683"/><mxPoint x="1154" y="697"/><mxPoint x="737" y="697"/><mxPoint x="1154" y="697"/><mxPoint x="1154" y="717"/><mxPoint x="783" y="717"/><mxPoint x="1154" y="717"/><mxPoint x="1154" y="731"/><mxPoint x="217" y="731"/><mxPoint x="1154" y="731"/><mxPoint x="1154" y="743"/><mxPoint x="687" y="743"/><mxPoint x="1154" y="743"/><mxPoint x="407" y="743"/><mxPoint x="1154" y="743"/><mxPoint x="1154" y="919"/><mxPoint x="783" y="919"/><mxPoint x="1154" y="919"/><mxPoint x="1154" y="1207"/><mxPoint x="783" y="1207"/><mxPoint x="1154" y="1207"/><mxPoint x="1154" y="1241"/><mxPoint x="877" y="1241"/><mxPoint x="1154" y="1241"/><mxPoint x="1154" y="1297"/><mxPoint x="967" y="1297"/><mxPoint x="1154" y="1297"/><mxPoint x="1154" y="1403"/><mxPoint x="923" y="1403"/><mxPoint x="1154" y="1403"/><mxPoint x="1154" y="1437"/><mxPoint x="971" y="1437"/><mxPoint x="1154" y="1437"/><mxPoint x="1154" y="1471"/></Array>
+                        <Array as="points">
+                            <mxPoint x="1154" y="483"/>
+                            <mxPoint x="1154" y="461"/>
+                            <mxPoint x="396" y="461"/>
+                            <mxPoint x="1154" y="461"/>
+                            <mxPoint x="1154" y="593"/>
+                            <mxPoint x="977" y="593"/>
+                            <mxPoint x="1154" y="593"/>
+                            <mxPoint x="1154" y="611"/>
+                            <mxPoint x="647" y="611"/>
+                            <mxPoint x="1154" y="611"/>
+                            <mxPoint x="1154" y="615"/>
+                            <mxPoint x="407" y="615"/>
+                            <mxPoint x="1154" y="615"/>
+                            <mxPoint x="877" y="615"/>
+                            <mxPoint x="1154" y="615"/>
+                            <mxPoint x="1067" y="615"/>
+                            <mxPoint x="1154" y="615"/>
+                            <mxPoint x="1154" y="683"/>
+                            <mxPoint x="427" y="683"/>
+                            <mxPoint x="1154" y="683"/>
+                            <mxPoint x="1154" y="697"/>
+                            <mxPoint x="737" y="697"/>
+                            <mxPoint x="1154" y="697"/>
+                            <mxPoint x="1154" y="717"/>
+                            <mxPoint x="783" y="717"/>
+                            <mxPoint x="1154" y="717"/>
+                            <mxPoint x="1154" y="731"/>
+                            <mxPoint x="217" y="731"/>
+                            <mxPoint x="1154" y="731"/>
+                            <mxPoint x="1154" y="743"/>
+                            <mxPoint x="687" y="743"/>
+                            <mxPoint x="1154" y="743"/>
+                            <mxPoint x="407" y="743"/>
+                            <mxPoint x="1154" y="743"/>
+                            <mxPoint x="1154" y="919"/>
+                            <mxPoint x="783" y="919"/>
+                            <mxPoint x="1154" y="919"/>
+                            <mxPoint x="1154" y="1207"/>
+                            <mxPoint x="783" y="1207"/>
+                            <mxPoint x="1154" y="1207"/>
+                            <mxPoint x="1154" y="1241"/>
+                            <mxPoint x="877" y="1241"/>
+                            <mxPoint x="1154" y="1241"/>
+                            <mxPoint x="1154" y="1297"/>
+                            <mxPoint x="967" y="1297"/>
+                            <mxPoint x="1154" y="1297"/>
+                            <mxPoint x="1154" y="1403"/>
+                            <mxPoint x="923" y="1403"/>
+                            <mxPoint x="1154" y="1403"/>
+                            <mxPoint x="1154" y="1437"/>
+                            <mxPoint x="971" y="1437"/>
+                            <mxPoint x="1154" y="1437"/>
+                            <mxPoint x="1154" y="1471"/>
+                        </Array>
                     </mxGeometry>
-                </mxCell>
-                <mxCell id="topo_legend" value="&lt;b&gt;Centralised Loxone — wiring topology&lt;/b&gt;
-All dimming is central (in the cabinet).
-
-— orange/coloured: 24 V DC zone cable
-   one colour + one vertical lane per gang;
-   fittings joined by + share the cable
-   (daisy-chained: common + warm + cool)
-- - green: Loxone Tree bus, daisy-chained
-   through the switch positions (Touch)
-
-Source of truth: home-lighting-specification-raw.txt
-230 V mains stays inside the cabinet.
-
-DC zone cables: 19  ·  fittings fed: 40
-Switch positions on Tree: 19" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff8e1;strokeColor=#e8873a;strokeWidth=2;fontSize=10;spacing=6;" parent="lay_dc" vertex="1">
-                    <mxGeometry x="1251" y="520" width="280" height="230" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
