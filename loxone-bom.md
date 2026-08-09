@@ -40,17 +40,17 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 |------|----------|:---:|:---:|:---:|:---:|
 | R1.01 | `S1(L1+L2+X1 \| X2), S2==S1, S3==S1` | 4 | 2 | 4 | 3 |
 | R1.02 | `S1(X1)` | 1 | 1 | 2 | 1 |
-| R1.03 | `S1(X1)` | 1 | 1 | 2 | 1 |
+| R1.03 | `S1(X1+L1)` | 2 | 1 | 2 | 1 |
 | R1.04 living | `S1(X2 \| X1 \| L3 \| T1.01.X1+X2+X3+X4+X5), S3==S1` | 8 | 4 | 8 | 2 |
-| R1.04 kitchen | `S2(L1+L2 \| X3+X4)` | 4 | 2 | 4 | 1 |
+| R1.04 kitchen | `S2(L1+L2 \| X3+X4+X5)` | 5 | 2 | 4 | 1 |
 | R1.05 | `S1(X1)` | 1 | 1 | 2 | 1 |
 | R1.06 | `S1(L1+X1), S2 @T==S1` | 2 | 1 | 2 | 2 |
-| R1.07 | `S1(L1+L2 \| X1+X2+X3)` | 5 | 2 | 4 | 1 |
+| R1.07 | `S1(L1+L2+L3 \| X1+X2+X3)` | 6 | 2 | 4 | 1 |
 | R1.08 | `S1(L1+X1), S2 @T==S1` | 2 | 1 | 2 | 2 |
 | R1.09 | `S1(X3+X4+L1 \| X1+X2), S2 @T==S1` | 5 | 2 | 4 | 2 |
 | R1.10 | `S1(L1+L2+X1)` | 3 | 1 | 2 | 1 |
 | R1.11 | `S1(X1), S2==S1` | 1 | 1 | 2 | 2 |
-| **Total** | | **37** | **19** | **38** | **19** |
+| **Total** | | **40** | **19** | **38** | **19** |
 
 ## Bill of materials
 
@@ -60,7 +60,7 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 | 1 | **Miniserver Gen 2** | Server/brain: 8 relay, 8 DI, 4 AI, 2 Tree branches. |
 | 1 | **DIN-rail cabinet** | Houses Miniserver, dimmers and PSUs — all dimming is central. |
 
-### Lighting outputs — 19 tunable-white zones / 38 channels / 37 fittings (all central)
+### Lighting outputs — 19 tunable-white zones / 38 channels / 40 fittings (all central)
 | Qty | Part | Notes |
 |:---:|------|-------|
 | 10–11 | **RGBW 24 V Dimmer (Tree)** | 4 dimmed channels each, run in **tunable-white mode = 2 TW zones per unit**. 10 units = 40 channels = all 19 zones (**1 spare zone**); **11 recommended** for 3 spare zones. Cabinet-mounted, Tree-connected. |
@@ -102,7 +102,7 @@ graph TD
 
     %% Central dimmers are Tree devices, commanded by the Miniserver
     MS -->|Tree| DIM
-    DIM -->|"dimmed 24 V DC<br/>3-core: common + warm + cool"| FIT["37 passive tunable-white fittings<br/>19 TW zones (gangs)"]
+    DIM -->|"dimmed 24 V DC<br/>3-core: common + warm + cool"| FIT["40 passive tunable-white fittings<br/>19 TW zones (gangs)"]
 
     %% Inputs via Tree
     MS -->|Tree Branch 1| T1["Loxone Touch × ~10"]
@@ -127,16 +127,16 @@ Room → zone distribution (TW zones / fittings / switch positions):
 
 ```mermaid
 graph LR
-    subgraph OUT["Central dimmers — 19 TW zones / 38 channels / 37 fittings"]
+    subgraph OUT["Central dimmers — 19 TW zones / 38 channels / 40 fittings"]
         direction TB
         R101["R1.01 Entrance/porch<br/>2 zone · 4 fit · 3 pos"]
         R102["R1.02 Utility<br/>1 zone · 1 fit · 1 pos"]
-        R103["R1.03 Ent. bath<br/>1 zone · 1 fit · 1 pos"]
+        R103["R1.03 Ent. bath<br/>1 zone · 2 fit · 1 pos"]
         R104L["R1.04 Living<br/>4 zone · 8 fit · 2 pos"]
-        R104K["R1.04 Kitchen<br/>2 zone · 4 fit · 1 pos"]
+        R104K["R1.04 Kitchen<br/>2 zone · 5 fit · 1 pos"]
         R105["R1.05 Pantry<br/>1 zone · 1 fit · 1 pos"]
         R106["R1.06 Steve bed<br/>1 zone · 2 fit · 2 pos"]
-        R107["R1.07 Main bath<br/>2 zone · 5 fit · 1 pos"]
+        R107["R1.07 Main bath<br/>2 zone · 6 fit · 1 pos"]
         R108["R1.08 Oliver bed<br/>1 zone · 2 fit · 2 pos"]
         R109["R1.09 Markéta bed<br/>2 zone · 5 fit · 2 pos"]
         R110["R1.10 Wardrobe<br/>1 zone · 3 fit · 1 pos"]
@@ -171,7 +171,7 @@ flowchart LR
 ### R1.03 Entrance-hall bathroom
 ```mermaid
 flowchart LR
-    s1(["S1"]) --> gA{{"Ch A"}} --> X1
+    s1(["S1"]) --> gA{{"Ch A"}} --> X1 & L1
 ```
 
 ### R1.04 Living area
@@ -190,7 +190,7 @@ flowchart LR
 flowchart LR
     s2(["S2"])
     s2 --> gA{{"Ch A"}} --> L1 & L2
-    s2 --> gB{{"Ch B"}} --> X3 & X4
+    s2 --> gB{{"Ch B"}} --> X3 & X4 & X5
 ```
 
 ### R1.05 Pantry
@@ -211,7 +211,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     s1(["S1"])
-    s1 --> gA{{"Ch A"}} --> L1 & L2
+    s1 --> gA{{"Ch A"}} --> L1 & L2 & L3
     s1 --> gB{{"Ch B"}} --> X1 & X2 & X3
 ```
 
@@ -304,12 +304,12 @@ flowchart LR
     %% Low-voltage 3-core tunable-white feeds (one per fitting) from central dimmers to each room
     DIM -->|"3-core TW ×4"| R101
     DIM -->|"3-core TW ×1"| R102
-    DIM -->|"3-core TW ×1"| R103
+    DIM -->|"3-core TW ×2"| R103
     DIM -->|"3-core TW ×8"| R104L
-    DIM -->|"3-core TW ×4"| R104K
+    DIM -->|"3-core TW ×5"| R104K
     DIM -->|"3-core TW ×1"| R105
     DIM -->|"3-core TW ×2"| R106
-    DIM -->|"3-core TW ×5"| R107
+    DIM -->|"3-core TW ×6"| R107
     DIM -->|"3-core TW ×2"| R108
     DIM -->|"3-core TW ×5"| R109
     DIM -->|"3-core TW ×3"| R110
@@ -334,17 +334,17 @@ from the central dimmers (one per fitting). Solid green nodes are inside the cab
 |------|:---:|:---:|:---:|---|
 | R1.01 | 1 | 3 (S1, S2↔, S3↔) | 4 | L1, L2, X1, X2 |
 | R1.02 | 1 | 1 | 1 | X1 |
-| R1.03 | 1 | 1 | 1 | X1 |
+| R1.03 | 1 | 1 | 2 | X1, L1 |
 | R1.04 living | 1 | 2 (S1, S3↔) | 8 | X1, X2, L3, T1.01.X1–X5 (terrace) |
-| R1.04 kitchen | 1 | 1 | 4 | L1, L2, X3, X4 |
+| R1.04 kitchen | 1 | 1 | 5 | L1, L2, X3, X4, X5 |
 | R1.05 | 1 | 1 | 1 | X1 |
 | R1.06 | 1 | 2 (S1, S2↔@T) | 2 | L1, X1 |
-| R1.07 | 1 | 1 | 5 | L1, L2, X1, X2, X3 |
+| R1.07 | 1 | 1 | 6 | L1, L2, L3, X1, X2, X3 |
 | R1.08 | 1 | 2 (S1, S2↔@T) | 2 | L1, X1 |
 | R1.09 | 1 | 2 (S1, S2↔@T) | 5 | X1, X2, X3, X4, L1 |
 | R1.10 | 1 | 1 | 3 | L1, L2, X1 |
 | R1.11 | 1 | 2 (S1, S2↔) | 1 | X1 |
-| **Total** | **12** | **19** | **37** | **37 fittings** |
+| **Total** | **12** | **19** | **40** | **40 fittings** |
 
 **Cable types**
 - **Loxone Tree cable** (Loxone Tree / CAT7-type) — cabinet → room, daisy-chained to each Touch.
@@ -359,7 +359,7 @@ from the central dimmers (one per fitting). Solid green nodes are inside the cab
 
 At 24 V the per-feed currents stay modest, so **volt-drop (brightness evenness), not
 ampacity, sets the conductor size**. Figures below are a **worst-case** sizing: **every one
-of the 37 fittings = 20 W** (a large tunable-white downlight / short strip). Re-derate down
+of the 40 fittings = 20 W** (a large tunable-white downlight / short strip). Re-derate down
 if actual luminaires are smaller.
 
 **Load & current per zone (worst case = full output on the 3-core feed):**
@@ -367,10 +367,10 @@ if actual luminaires are smaller.
 | Metric | Value |
 |---|---|
 | **Terrace zone (T1.01.X1–X5, 5 fittings)** | **100 W → 4.17 A** *(single largest zone)* |
-| Three-fitting zones (R1.01-A, R1.07-B, R1.09-A, R1.10) | 60 W → 2.50 A |
-| Two-fitting zones | 40 W → 1.67 A |
+| Three-fitting zones (R1.01-A, R1.04-K X, R1.07-A, R1.07-B, R1.09-A, R1.10) | 60 W → 2.50 A |
+| Two-fitting zones (incl. R1.03) | 40 W → 1.67 A |
 | Single-fitting zones | 20 W → 0.83 A |
-| **Whole-house lighting total** | **740 W → ~30.8 A @ 24 V** |
+| **Whole-house lighting total** | **800 W → ~33.3 A @ 24 V** |
 
 **Ampacity** — even the biggest feed is **4.17 A**, well below any LV cable rating (1.0 mm²
 already handles ~10 A). Per-feed current-carrying capacity is **not** the limiting factor.
@@ -406,11 +406,11 @@ largest load, so on 2.5 mm² it reaches only **~12 m @ 3 %** (~19 m @ 5 %) — n
   load sits on one channel core, and the common carries warm + cool combined.
 
 **Cabinet-side DC distribution**
-- PSU → dimmer and dimmer-rail wiring carries the **aggregate** current (**up to ~30.8 A** total).
+- PSU → dimmer and dimmer-rail wiring carries the **aggregate** current (**up to ~33.3 A** total).
   Size PSU busbar / rail tails for the grouped load — e.g. 4–6 mm² per PSU group; split the load
-  across PSUs so no single tail carries the full 30.8 A.
-- Total PSU capacity ≈ **740 W + ~25 % headroom ≈ 925 W** of 24 V supply, split across 2–3 PSUs
-  (e.g. 3 × 320 W, grouped by area).
+  across PSUs so no single tail carries the full 33.3 A.
+- Total PSU capacity ≈ **800 W + ~25 % headroom ≈ 1,000 W** of 24 V supply, split across 2–3 PSUs
+  (e.g. 3 × 350 W, grouped by area).
 
 **Tree cable** carries data + a small 24 V device supply (each Touch draws only tens of mA), so
 standard Loxone Tree / CAT-type cable is fine — no power-rating concern.
@@ -481,8 +481,8 @@ Equivalently ~30–50 electrician-hours at 400–900 Kč/hr.
 1. **Every fitting is tunable white and dimming is centralised.** All dimmers are in the
    cabinet; only dimmed 24 V DC (3-core: common + warm + cool) reaches the fittings. Each fitting
    is a passive tunable-white LED load. `lighting-plan-01.md` remains implementation-agnostic.
-2. **PSU sizing (worst case).** With all 37 fittings at 20 W, connected load = **740 W**;
-   with ~25 % headroom, provide **~925 W** of 24 V supply. Split across 2–3 PSUs for load
+2. **PSU sizing (worst case).** With all 40 fittings at 20 W, connected load = **800 W**;
+   with ~25 % headroom, provide **~1,000 W** of 24 V supply. Split across 2–3 PSUs for load
    grouping / redundancy. Re-derate if real luminaires are smaller.
 3. **Volt-drop on LV runs.** 24 V DC over long cable runs drops voltage; size conductors (and
    keep runs short) to keep brightness even. The integrator should calculate per-run cross-section.
