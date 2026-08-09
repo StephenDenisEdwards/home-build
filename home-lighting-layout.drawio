@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Lighting layout 1.NP" id="lighting-1np">
-        <mxGraphModel dx="854" dy="733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
+        <mxGraphModel dx="854" dy="333" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="bg" value="Plan" style="locked=1;" parent="0"/>
@@ -142,21 +142,6 @@
                 </mxCell>
                 <mxCell id="n137" value="R1.04.L3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="974" y="1190" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="n138" value="T1.01.X1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;fontStyle=1;dashed=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="490" y="1446" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="n139" value="T1.01.X2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;fontStyle=1;dashed=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="528" y="1446" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="n140" value="T1.01.X3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;fontStyle=1;dashed=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="452" y="1484" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="n141" value="T1.01.X4" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;fontStyle=1;dashed=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="490" y="1484" width="34" height="34" as="geometry"/>
-                </mxCell>
-                <mxCell id="n142" value="T1.01.X5" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=8;fontStyle=1;dashed=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="528" y="1484" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="R1.05" value="&lt;b&gt;R1.05&lt;/b&gt; Pantry ?" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;strokeWidth=2;fontSize=10;fontColor=#0d47a1;spacing=2;opacity=92;" parent="tokens" vertex="1">
                     <mxGeometry x="1000" y="479" width="116" height="26" as="geometry"/>
