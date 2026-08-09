@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Lighting layout 1.NP" id="lighting-1np">
-        <mxGraphModel dx="1081" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
+        <mxGraphModel dx="1465" dy="714" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="bg" value="Plan" style="locked=1;" parent="0"/>
@@ -281,6 +281,9 @@
                 <mxCell id="n180" value="Copy a token to add more." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="446" width="260" height="18" as="geometry"/>
                 </mxCell>
+                <mxCell id="11" value="R1.04.X5&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                    <mxGeometry x="940" y="764" width="34" height="34" as="geometry"/>
+                </mxCell>
                 <mxCell id="lay_dc" value="24 V DC zone cables (per gang)" parent="0"/>
                 <mxCell id="cab" value="&lt;b&gt;Central cabinet&lt;/b&gt; (R1.05)&lt;br&gt;Loxone Miniserver Gen 2&lt;br&gt;9–10 × RGBW 24 V Dimmer (Tree)&lt;br&gt;2–3 × 24 V DC PSU" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#263238;strokeColor=#000000;strokeWidth=2;fontColor=#ffffff;fontSize=9;fontStyle=1;align=center;verticalAlign=middle;shadow=1;" parent="lay_dc" vertex="1">
                     <mxGeometry x="990" y="440" width="150" height="70" as="geometry"/>
@@ -396,11 +399,11 @@
                 <mxCell id="w9" style="edgeStyle=none;rounded=0;html=1;endArrow=none;strokeColor=#117864;strokeWidth=2;" parent="lay_dc" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="992" y="483" as="sourcePoint"/>
-                        <mxPoint x="1083" y="709" as="targetPoint"/>
+                        <mxPoint x="1083" y="710" as="targetPoint"/>
                         <Array as="points">
                             <mxPoint x="666" y="483"/>
                             <mxPoint x="666" y="709"/>
-                            <mxPoint x="960" y="709"/>
+                            <mxPoint x="960" y="710"/>
                             <mxPoint x="666" y="709"/>
                         </Array>
                     </mxGeometry>

@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Lighting layout 1.NP" id="lighting-1np">
-        <mxGraphModel dx="854" dy="333" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
+        <mxGraphModel dx="1465" dy="816" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1541" pageHeight="1628" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="bg" value="Plan" style="locked=1;" parent="0"/>
@@ -111,7 +111,7 @@
                     <mxGeometry x="596" y="680" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="R1.04" value="&lt;b&gt;R1.04&lt;/b&gt; Living + Kitchen" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;strokeWidth=2;fontSize=10;fontColor=#0d47a1;spacing=2;opacity=92;" parent="tokens" vertex="1">
-                    <mxGeometry x="878" y="835" width="116" height="26" as="geometry"/>
+                    <mxGeometry x="902" y="805" width="116" height="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="n128" value="R1.04.S1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#2e7d32;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="766" y="902" width="34" height="34" as="geometry"/>
@@ -138,7 +138,7 @@
                     <mxGeometry x="943" y="643" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n136" value="R1.04.L2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="902" y="764" width="34" height="34" as="geometry"/>
+                    <mxGeometry x="902" y="759" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n137" value="R1.04.L3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="974" y="1190" width="34" height="34" as="geometry"/>
@@ -162,13 +162,13 @@
                     <mxGeometry x="860" y="1224" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n147" value="R1.01.S3·≡" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#2e7d32;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="894" y="1470" width="34" height="34" as="geometry"/>
+                    <mxGeometry x="894" y="1454" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n148" value="R1.01.X1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="834" y="1314" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n149" value="R1.01.X2" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
-                    <mxGeometry x="808" y="1446" width="34" height="34" as="geometry"/>
+                    <mxGeometry x="820" y="1446" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="n150" value="R1.01.L1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="760" y="1314" width="34" height="34" as="geometry"/>
@@ -177,7 +177,7 @@
                     <mxGeometry x="909" y="1314" width="34" height="34" as="geometry"/>
                 </mxCell>
                 <mxCell id="R1.03" value="&lt;b&gt;R1.03&lt;/b&gt; Entrance Bathroom" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;strokeWidth=2;fontSize=10;fontColor=#0d47a1;spacing=2;opacity=92;" parent="tokens" vertex="1">
-                    <mxGeometry x="968" y="1224" width="116" height="26" as="geometry"/>
+                    <mxGeometry x="1032" y="1210" width="116" height="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="n152" value="R1.03.S1" style="rounded=1;arcSize=25;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#2e7d32;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="950" y="1280" width="34" height="34" as="geometry"/>
@@ -194,7 +194,7 @@
                 <mxCell id="n155" value="R1.02.X1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
                     <mxGeometry x="1016" y="1390" width="34" height="34" as="geometry"/>
                 </mxCell>
-                <mxCell id="T1.01" value="&lt;b&gt;T1.01&lt;/b&gt; Terrace (from R1.04.S1==S3)" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;strokeWidth=2;fontSize=10;fontColor=#0d47a1;spacing=2;opacity=92;" vertex="1" parent="tokens">
+                <mxCell id="T1.01" value="&lt;b&gt;T1.01&lt;/b&gt; Terrace (from R1.04.S1==S3)" style="rounded=1;arcSize=40;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;strokeWidth=2;fontSize=10;fontColor=#0d47a1;spacing=2;opacity=92;" parent="tokens" vertex="1">
                     <mxGeometry x="514" y="1000" width="116" height="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="n156" value="T1.01.X1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" parent="tokens" vertex="1">
@@ -230,56 +230,65 @@
                 <mxCell id="n165" value="L" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=9;fontStyle=1;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="146" width="26" height="26" as="geometry"/>
                 </mxCell>
-                <mxCell id="n166" value="Other light (L)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="tokens">
+                <mxCell id="n166" value="Other light (L)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" parent="tokens" vertex="1">
                     <mxGeometry x="1284.8" y="146" width="220" height="26" as="geometry"/>
                 </mxCell>
-                <mxCell id="n167" value="X" style="ellipse;dashed=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;fontStyle=1;" vertex="1" parent="tokens">
+                <mxCell id="n167" value="X" style="ellipse;dashed=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;fontStyle=1;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="182" width="26" height="26" as="geometry"/>
                 </mxCell>
-                <mxCell id="n168" value="Cross-area ref (foreign fixture)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="tokens">
+                <mxCell id="n168" value="Cross-area ref (foreign fixture)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" parent="tokens" vertex="1">
                     <mxGeometry x="1284.8" y="182" width="220" height="26" as="geometry"/>
                 </mxCell>
-                <mxCell id="n169" value="All refs are FULLY QUALIFIED: Area.Token" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n169" value="All refs are FULLY QUALIFIED: Area.Token" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="226" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n170" value="(e.g. R1.04.S1, T1.01.X1)." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n170" value="(e.g. R1.04.S1, T1.01.X1)." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="246" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="9" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="tokens">
+                <mxCell id="9" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="tokens" edge="1">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="725" y="1160" as="targetPoint"/>
                         <mxPoint x="715" y="1163" as="sourcePoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="n171" value="≡  = two-/multi-way (== in spec)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n171" value="≡  = two-/multi-way (== in spec)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="266" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n172" value="·T = side-table height (@T)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n172" value="·T = side-table height (@T)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="286" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n173" value="~  = dimmed (add where needed)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n173" value="~  = dimmed (add where needed)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="306" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n174" value="" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n174" value="" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="326" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n175" value="Background = real House-plan.png" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n175" value="Background = real House-plan.png" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="346" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n176" value="(locked layer &quot;Plan&quot;)." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n176" value="(locked layer &quot;Plan&quot;)." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="366" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n177" value="Tokens are pre-placed per spec near" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n177" value="Tokens are pre-placed per spec near" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="386" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n178" value="each room — drag onto the exact" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n178" value="each room — drag onto the exact" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="406" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n179" value="fixture / switch positions." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n179" value="fixture / switch positions." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="426" width="260" height="18" as="geometry"/>
                 </mxCell>
-                <mxCell id="n180" value="Copy a token to add more." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" vertex="1" parent="tokens">
+                <mxCell id="n180" value="Copy a token to add more." style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#555555;" parent="tokens" vertex="1">
                     <mxGeometry x="1250.8" y="446" width="260" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="R1.04&lt;span style=&quot;background-color: transparent;&quot;&gt;.X5&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#c99700;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                    <mxGeometry x="943" y="760" width="34" height="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="R1.07.L3" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                    <mxGeometry x="540" y="440" width="34" height="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="R1.03.L1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#d79b00;fontSize=8;fontStyle=1;opacity=95;" vertex="1" parent="tokens">
+                    <mxGeometry x="1073" y="1296" width="34" height="34" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
