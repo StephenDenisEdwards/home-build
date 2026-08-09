@@ -1,6 +1,6 @@
 # Loxone Bill of Materials — Lighting (tunable white, centralised 24 V)
 
-Derived from `lighting-plan-01.md` (source of truth). This documents a **Loxone**
+Derived from `home-lighting-specification-raw.txt` (source of truth). This documents a **Loxone**
 implementation in which **every light is tunable white** (brightness **and** colour
 temperature) and **all dimming is centralised**: the LED dimmers live in the central
 cabinet next to the Miniserver, and only **low-voltage 24 V DC** runs out to each fitting.
@@ -41,8 +41,8 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 | R1.01 | `S1(L1+L2+X1 \| X2), S2==S1, S3==S1` | 4 | 2 | 4 | 3 |
 | R1.02 | `S1(X1)` | 1 | 1 | 2 | 1 |
 | R1.03 | `S1(X1)` | 1 | 1 | 2 | 1 |
-| R1.04 living | `S1(X2 \| X1 \| L3)` | 3 | 3 | 6 | 1 |
-| R1.04 kitchen | `S2(L1+L2 \| X3+L4)` | 4 | 2 | 4 | 1 |
+| R1.04 living | `S1(X2 \| X1 \| L3 \| T1.01.X1+X2+X3+X4+X5), S3==S1` | 8 | 4 | 8 | 2 |
+| R1.04 kitchen | `S2(L1+L2 \| X3+X4)` | 4 | 2 | 4 | 1 |
 | R1.05 | `S1(X1)` | 1 | 1 | 2 | 1 |
 | R1.06 | `S1(L1+X1), S2 @T==S1` | 2 | 1 | 2 | 2 |
 | R1.07 | `S1(L1+L2 \| X1+X2+X3)` | 5 | 2 | 4 | 1 |
@@ -50,7 +50,7 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 | R1.09 | `S1(X3+X4+L1 \| X1+X2), S2 @T==S1` | 5 | 2 | 4 | 2 |
 | R1.10 | `S1(L1+L2+X1)` | 3 | 1 | 2 | 1 |
 | R1.11 | `S1(X1), S2==S1` | 1 | 1 | 2 | 2 |
-| **Total** | | **32** | **18** | **36** | **18** |
+| **Total** | | **37** | **19** | **38** | **19** |
 
 ## Bill of materials
 
@@ -60,10 +60,10 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 | 1 | **Miniserver Gen 2** | Server/brain: 8 relay, 8 DI, 4 AI, 2 Tree branches. |
 | 1 | **DIN-rail cabinet** | Houses Miniserver, dimmers and PSUs — all dimming is central. |
 
-### Lighting outputs — 18 tunable-white zones / 36 channels / 32 fittings (all central)
+### Lighting outputs — 19 tunable-white zones / 38 channels / 37 fittings (all central)
 | Qty | Part | Notes |
 |:---:|------|-------|
-| 9–10 | **RGBW 24 V Dimmer (Tree)** | 4 dimmed channels each, run in **tunable-white mode = 2 TW zones per unit**. 9 units = 36 channels = all 18 zones (no spare); **10 recommended** for 2 spare zones. Cabinet-mounted, Tree-connected. |
+| 10–11 | **RGBW 24 V Dimmer (Tree)** | 4 dimmed channels each, run in **tunable-white mode = 2 TW zones per unit**. 10 units = 40 channels = all 19 zones (**1 spare zone**); **11 recommended** for 3 spare zones. Cabinet-mounted, Tree-connected. |
 | 2–3 | **24 V DC power supplies** | Sized to total connected LED wattage (see note 2). Feed the dimmers; only 24 V DC leaves the cabinet. |
 
 **Why central dimmers:** every dimmer is in the cabinet. Each **tunable-white zone** uses
@@ -71,14 +71,14 @@ timber-frame low-voltage benefits everywhere except the handful of points that n
 warmth = warm/cool ratio. The zone's output is a **dimmed 24 V DC feed** to its fitting(s),
 which are passive (no driver, no mains, no bus at the fitting).
 
-**Each zone costs 2 channels**, so 18 zones = 36 channels. An RGBW 24 V Dimmer's 4 channels
-host **2 tunable-white zones**, hence 9 dimmers (10 for headroom).
+**Each zone costs 2 channels**, so 19 zones = 38 channels. An RGBW 24 V Dimmer's 4 channels
+host **2 tunable-white zones**, hence 10 dimmers (11 for headroom).
 
-### Switch inputs — 18 positions (Loxone Tree)
+### Switch inputs — 19 positions (Loxone Tree)
 | Qty | Part | Notes |
 |:---:|------|-------|
-| 18 | **Loxone Touch (Tree)** | One per position. Press = toggle, hold = dim; long-hold / double-tap can shift colour temperature. Each Touch has 5 zones; max buttons at any position here is 3 (living room). |
-| 1 | **Tree Extension** *(optional)* | Only if cable routing needs more than the Miniserver's 2 Tree branches. 10 dimmers + 18 Touch = 28 Tree devices, within 2×50, so this is topology-driven, not device-count-driven. |
+| 19 | **Loxone Touch (Tree)** | One per position. Press = toggle, hold = dim; long-hold / double-tap can shift colour temperature. Each Touch has 5 zones; max buttons at any position here is 3 (living room). |
+| 1 | **Tree Extension** *(optional)* | Only if cable routing needs more than the Miniserver's 2 Tree branches. 11 dimmers + 19 Touch = 30 Tree devices, within 2×50, so this is topology-driven, not device-count-driven. |
 
 Two-way (`==`) mirror positions and bedside (`@T`) positions are simply extra Touch
 units mapped to the same zone in software — **no traveller/strapper wiring**.
@@ -86,9 +86,9 @@ units mapped to the same zone in software — **no traveller/strapper wiring**.
 ## Summary
 
 - **1 × Miniserver Gen 2**
-- **9–10 × RGBW 24 V Dimmer (Tree)** — central tunable-white dimming, 18 zones / 36 channels
+- **10–11 × RGBW 24 V Dimmer (Tree)** — central tunable-white dimming, 19 zones / 38 channels
 - **2–3 × 24 V DC PSU** — sized to LED load
-- **18 × Loxone Touch (Tree)**
+- **19 × Loxone Touch (Tree)**
 - **1 × DIN-rail cabinet** (all dimmers + PSUs central)
 - *(optional)* 1 × Tree Extension for wiring topology
 
@@ -97,17 +97,17 @@ units mapped to the same zone in software — **no traveller/strapper wiring**.
 ```mermaid
 graph TD
     MAINS["230 V mains<br/>(cabinet only)"] --> PSU["24 V DC PSUs"]
-    PSU --> DIM["9–10 × RGBW 24 V Dimmer (Tree)<br/>36 channels · 18 TW zones · central"]
+    PSU --> DIM["10–11 × RGBW 24 V Dimmer (Tree)<br/>38 channels · 19 TW zones · central"]
     MAINS --> MS["Miniserver Gen 2<br/>8 relay · 8 DI · 4 AI · 2 Tree"]
 
     %% Central dimmers are Tree devices, commanded by the Miniserver
     MS -->|Tree| DIM
-    DIM -->|"dimmed 24 V DC<br/>3-core: common + warm + cool"| FIT["32 passive tunable-white fittings<br/>18 TW zones (gangs)"]
+    DIM -->|"dimmed 24 V DC<br/>3-core: common + warm + cool"| FIT["37 passive tunable-white fittings<br/>19 TW zones (gangs)"]
 
     %% Inputs via Tree
-    MS -->|Tree Branch 1| T1["Loxone Touch × ~9"]
+    MS -->|Tree Branch 1| T1["Loxone Touch × ~10"]
     MS -->|Tree Branch 2| T2["Loxone Touch × ~9"]
-    T1 --> POS["18 switch positions<br/>press = toggle · hold = dim"]
+    T1 --> POS["19 switch positions<br/>press = toggle · hold = dim"]
     T2 --> POS
 
     POS -. controls in software .-> FIT
@@ -127,12 +127,12 @@ Room → zone distribution (TW zones / fittings / switch positions):
 
 ```mermaid
 graph LR
-    subgraph OUT["Central dimmers — 18 TW zones / 36 channels / 32 fittings"]
+    subgraph OUT["Central dimmers — 19 TW zones / 38 channels / 37 fittings"]
         direction TB
         R101["R1.01 Entrance/porch<br/>2 zone · 4 fit · 3 pos"]
         R102["R1.02 Utility<br/>1 zone · 1 fit · 1 pos"]
         R103["R1.03 Ent. bath<br/>1 zone · 1 fit · 1 pos"]
-        R104L["R1.04 Living<br/>3 zone · 3 fit · 1 pos"]
+        R104L["R1.04 Living<br/>4 zone · 8 fit · 2 pos"]
         R104K["R1.04 Kitchen<br/>2 zone · 4 fit · 1 pos"]
         R105["R1.05 Pantry<br/>1 zone · 1 fit · 1 pos"]
         R106["R1.06 Steve bed<br/>1 zone · 2 fit · 2 pos"]
@@ -177,10 +177,12 @@ flowchart LR
 ### R1.04 Living area
 ```mermaid
 flowchart LR
-    s1(["S1"])
+    s1(["S1"]); s3(["S3 ↔"])
     s1 --> gA{{"Ch A"}} --> X2
     s1 --> gB{{"Ch B"}} --> X1
     s1 --> gC{{"Ch C"}} --> L3
+    s1 --> gD{{"Ch D (terrace)"}} --> T1 & T2 & T3 & T4 & T5
+    s3 --> gA & gB & gC & gD
 ```
 
 ### R1.04 Kitchen area
@@ -188,7 +190,7 @@ flowchart LR
 flowchart LR
     s2(["S2"])
     s2 --> gA{{"Ch A"}} --> L1 & L2
-    s2 --> gB{{"Ch B"}} --> X3 & L4
+    s2 --> gB{{"Ch B"}} --> X3 & X4
 ```
 
 ### R1.05 Pantry
@@ -266,7 +268,7 @@ rooms: the **Tree** bus (switch data) and **dimmed 24 V DC** feeds (power to fit
 flowchart LR
     subgraph CAB["Central cabinet"]
         MS["Miniserver Gen 2<br/>(server) · Tree branches"]
-        DIM["9–10 × RGBW 24 V Dimmer (Tree)<br/>(central tunable-white dimmers)"]
+        DIM["10–11 × RGBW 24 V Dimmer (Tree)<br/>(central tunable-white dimmers)"]
         PS["24 V DC PSUs"]
         MS -. Tree .- DIM
         PS --- DIM
@@ -289,7 +291,7 @@ flowchart LR
     MS -->|"Tree · 3 Touch"| R101
     MS -->|"Tree · 1 Touch"| R102
     MS -->|"Tree · 1 Touch"| R103
-    MS -->|"Tree · 1 Touch"| R104L
+    MS -->|"Tree · 2 Touch"| R104L
     MS -->|"Tree · 1 Touch"| R104K
     MS -->|"Tree · 1 Touch"| R105
     MS -->|"Tree · 2 Touch"| R106
@@ -303,7 +305,7 @@ flowchart LR
     DIM -->|"3-core TW ×4"| R101
     DIM -->|"3-core TW ×1"| R102
     DIM -->|"3-core TW ×1"| R103
-    DIM -->|"3-core TW ×3"| R104L
+    DIM -->|"3-core TW ×8"| R104L
     DIM -->|"3-core TW ×4"| R104K
     DIM -->|"3-core TW ×1"| R105
     DIM -->|"3-core TW ×2"| R106
@@ -333,8 +335,8 @@ from the central dimmers (one per fitting). Solid green nodes are inside the cab
 | R1.01 | 1 | 3 (S1, S2↔, S3↔) | 4 | L1, L2, X1, X2 |
 | R1.02 | 1 | 1 | 1 | X1 |
 | R1.03 | 1 | 1 | 1 | X1 |
-| R1.04 living | 1 | 1 | 3 | X1, X2, L3 |
-| R1.04 kitchen | 1 | 1 | 4 | L1, L2, X3, L4 |
+| R1.04 living | 1 | 2 (S1, S3↔) | 8 | X1, X2, L3, T1.01.X1–X5 (terrace) |
+| R1.04 kitchen | 1 | 1 | 4 | L1, L2, X3, X4 |
 | R1.05 | 1 | 1 | 1 | X1 |
 | R1.06 | 1 | 2 (S1, S2↔@T) | 2 | L1, X1 |
 | R1.07 | 1 | 1 | 5 | L1, L2, X1, X2, X3 |
@@ -342,7 +344,7 @@ from the central dimmers (one per fitting). Solid green nodes are inside the cab
 | R1.09 | 1 | 2 (S1, S2↔@T) | 5 | X1, X2, X3, X4, L1 |
 | R1.10 | 1 | 1 | 3 | L1, L2, X1 |
 | R1.11 | 1 | 2 (S1, S2↔) | 1 | X1 |
-| **Total** | **12** | **18** | **32** | **32 fittings** |
+| **Total** | **12** | **19** | **37** | **37 fittings** |
 
 **Cable types**
 - **Loxone Tree cable** (Loxone Tree / CAT7-type) — cabinet → room, daisy-chained to each Touch.
@@ -350,32 +352,33 @@ from the central dimmers (one per fitting). Solid green nodes are inside the cab
   dimmer zone → fitting(s). A single 2.5 mm² spec covers **every** feed (see *Cable power ratings*):
   volt-drop ≤3 % to ~21 m even on the heaviest 60 W zone. Fittings on the same zone are paralleled on one feed.
 - **No mains cable leaves the cabinet** for lighting; mains is only within the cabinet to the PSUs/Miniserver.
-- **Tree bus limits:** 50 devices and 500 m per branch; 28 Tree devices (10 dimmers + 18 Touch)
+- **Tree bus limits:** 50 devices and 500 m per branch; 30 Tree devices (11 dimmers + 19 Touch)
   across 2 Miniserver Tree branches (add a **Tree Extension** only if routing needs more branches).
 
 ### Cable power ratings
 
 At 24 V the per-feed currents stay modest, so **volt-drop (brightness evenness), not
 ampacity, sets the conductor size**. Figures below are a **worst-case** sizing: **every one
-of the 32 fittings = 20 W** (a large tunable-white downlight / short strip). Re-derate down
+of the 37 fittings = 20 W** (a large tunable-white downlight / short strip). Re-derate down
 if actual luminaires are smaller.
 
 **Load & current per zone (worst case = full output on the 3-core feed):**
 
 | Metric | Value |
 |---|---|
-| Three-fitting zones (R1.01-A, R1.07-B, R1.09-A, R1.10) | **60 W → 2.50 A** |
+| **Terrace zone (T1.01.X1–X5, 5 fittings)** | **100 W → 4.17 A** *(single largest zone)* |
+| Three-fitting zones (R1.01-A, R1.07-B, R1.09-A, R1.10) | 60 W → 2.50 A |
 | Two-fitting zones | 40 W → 1.67 A |
 | Single-fitting zones | 20 W → 0.83 A |
-| **Whole-house lighting total** | **640 W → ~26.7 A @ 24 V** |
+| **Whole-house lighting total** | **740 W → ~30.8 A @ 24 V** |
 
-**Ampacity** — even the biggest feed is **2.5 A**, well below any LV cable rating (1.0 mm²
+**Ampacity** — even the biggest feed is **4.17 A**, well below any LV cable rating (1.0 mm²
 already handles ~10 A). Per-feed current-carrying capacity is **not** the limiting factor.
-Also confirm each dimmer channel rating covers 2.5 A (60 W) — within typical Loxone limits.
+Also confirm each dimmer channel rating covers 4.17 A (100 W) — within typical Loxone limits.
 
 **Volt-drop** — the real limit. Keep drop **≤ 3 %** (0.72 V) for even brightness; 5 % (1.2 V)
-absolute max. Max run length per 3-core cross-section for the **worst-case 60 W / 2.5 A** zone
-(lighter zones allow proportionally longer runs — e.g. a 20 W zone reaches ~3× these lengths):
+absolute max. Max run length per 3-core cross-section for the **interior worst-case 60 W / 2.5 A**
+zone (lighter zones allow proportionally longer runs — e.g. a 20 W zone reaches ~3× these lengths):
 
 | Conductor (each core) | Max length @ 3 % drop | Max length @ 5 % drop |
 |---|:---:|:---:|
@@ -383,24 +386,30 @@ absolute max. Max run length per 3-core cross-section for the **worst-case 60 W 
 | 1.5 mm² | ~12 m | ~21 m |
 | **2.5 mm² (recommended standard)** | **~21 m** | ~34 m |
 
+**Terrace zone is the binding case.** The 5-fitting terrace zone (100 W / 4.17 A) is the single
+largest load, so on 2.5 mm² it reaches only **~12 m @ 3 %** (~19 m @ 5 %) — not the ~21 m of a
+60 W zone. Route the terrace feed on the **shortest path** from the cabinet, or step it up to
+**4 mm²** (~19 m @ 3 %) / split it into two zones if the run would exceed ~12 m.
+
 **Recommendation — single cable standard**
-- **Use 3-core 2.5 mm² for every LV feed, house-wide.** It covers **all** zones: ampacity is
-  trivial (2.5 A max vs ~20 A+ rating) and volt-drop stays **≤3 % to ~21 m** even on the
-  heaviest 60 W zone (≤5 % to ~34 m). In this single-storey house fed from one central cabinet,
-  the longest run is ~15–20 m, so 2.5 mm² keeps every zone under 3 %. Cores: common (+24 V), warm, cool.
-- **Design rule: cap every LV feed at a ~21 m run length.** Standardise on 2.5 mm² and treat
-  21 m as the maximum permitted run. Any fitting location that would exceed ~21 m from the
-  cabinet is handled **by exception** — relocate it, step that run up to 4 mm², or split the zone.
-  This keeps a single cable spec and a single, easily-checked constraint.
+- **Use 3-core 2.5 mm² for every LV feed, house-wide.** It covers **all interior** zones:
+  ampacity is trivial (4.17 A max vs ~20 A+ rating) and volt-drop stays **≤3 % to ~21 m** on the
+  heaviest 60 W interior zone (≤5 % to ~34 m). In this single-storey house fed from one central
+  cabinet, the longest interior run is ~15–20 m, so 2.5 mm² keeps every interior zone under 3 %.
+  Cores: common (+24 V), warm, cool.
+- **Design rule: cap every LV feed at a ~21 m run length** (interior 60 W zone) and the **terrace
+  zone at ~12 m** (or 4 mm² / split). Standardise on 2.5 mm² and treat these as the maximum
+  permitted runs. Any location exceeding its limit is handled **by exception** — relocate it, step
+  that run up to 4 mm², or split the zone. This keeps a single cable spec and easily-checked constraints.
 - **One standard simplifies procurement and install** and gives headroom for future higher-wattage fittings.
 - Each core must carry the **whole zone current** — at full warm *or* full cool the entire zone
   load sits on one channel core, and the common carries warm + cool combined.
 
 **Cabinet-side DC distribution**
-- PSU → dimmer and dimmer-rail wiring carries the **aggregate** current (**up to ~26.7 A** total).
+- PSU → dimmer and dimmer-rail wiring carries the **aggregate** current (**up to ~30.8 A** total).
   Size PSU busbar / rail tails for the grouped load — e.g. 4–6 mm² per PSU group; split the load
-  across PSUs so no single tail carries the full 26.7 A.
-- Total PSU capacity ≈ **640 W + ~25 % headroom ≈ 800 W** of 24 V supply, split across 2–3 PSUs
+  across PSUs so no single tail carries the full 30.8 A.
+- Total PSU capacity ≈ **740 W + ~25 % headroom ≈ 925 W** of 24 V supply, split across 2–3 PSUs
   (e.g. 3 × 320 W, grouped by area).
 
 **Tree cable** carries data + a small 24 V device supply (each Touch draws only tens of mA), so
@@ -415,10 +424,10 @@ lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote
 | Qty | Part | Unit (Kč, incl. VAT) | Line (Kč) |
 |:---:|------|---:|---:|
 | 1 | Miniserver Gen 2 | ~17,000 | 17,000 |
-| 9–10 | RGBW 24 V Dimmer (Tree) | ~2,389 | 21,500 – 23,900 |
-| 18 | Loxone Touch (Tree) | ~2,760 | 49,680 |
+| 10–11 | RGBW 24 V Dimmer (Tree) | ~2,389 | 23,900 – 26,300 |
+| 19 | Loxone Touch (Tree) | ~2,760 | 52,440 |
 | 1 | Tree Extension *(optional, topology-driven)* | ~3,297 | 0 – 3,297 |
-| **—** | **Loxone subtotal** | | **~88,000 – 94,000** |
+| **—** | **Loxone subtotal** | | **~93,000 – 99,000** |
 
 **Support hardware (needed, but not Loxone-branded — sized here for completeness):**
 
@@ -429,8 +438,8 @@ lcgroup.cz), 2024–2025 street prices. Treat as ±10–15 %; get a formal quote
 
 **Ball-park totals (incl. VAT):**
 
-- **Loxone components only:** **~88,000 – 94,000 Kč** (≈ **£3,030 – £3,240**).
-- **Including PSUs + cabinet:** **~97,000 – 109,000 Kč** (≈ **£3,350 – £3,760**).
+- **Loxone components only:** **~93,000 – 99,000 Kč** (≈ **£3,210 – £3,410**).
+- **Including PSUs + cabinet:** **~102,000 – 114,000 Kč** (≈ **£3,520 – £3,930**).
 
 *Excluded by request:* all **cabling** (3-core 2.5 mm² runs) and **luminaires** (24 V strip/COB/
 modules, profiles, diffusers). Labour, design/commissioning and the Loxone Config work are also
@@ -444,7 +453,7 @@ mounting/commissioning luminaires or the cabinet. Indicative, **incl. 21 % VAT**
 
 **Length assumptions** (adjust to the real layout — a compact single-storey house, central cabinet):
 
-- **Power feed — 3-core 2.5 mm²:** each of the 18 zones is home-run from the cabinet (avg ~15 m)
+- **Power feed — 3-core 2.5 mm²:** each of the 19 zones is home-run from the cabinet (avg ~15 m)
   plus short hops to the extra fittings within a zone → **≈ 300–400 m** total. Use **~350 m**.
 - **Tree cable** (switch bus): one daisy-chained run per room → **≈ 150 m** total.
 
@@ -472,16 +481,16 @@ Equivalently ~30–50 electrician-hours at 400–900 Kč/hr.
 1. **Every fitting is tunable white and dimming is centralised.** All dimmers are in the
    cabinet; only dimmed 24 V DC (3-core: common + warm + cool) reaches the fittings. Each fitting
    is a passive tunable-white LED load. `lighting-plan-01.md` remains implementation-agnostic.
-2. **PSU sizing (worst case).** With all 32 fittings at 20 W, connected load = **640 W**;
-   with ~25 % headroom, provide **~800 W** of 24 V supply. Split across 2–3 PSUs for load
+2. **PSU sizing (worst case).** With all 37 fittings at 20 W, connected load = **740 W**;
+   with ~25 % headroom, provide **~925 W** of 24 V supply. Split across 2–3 PSUs for load
    grouping / redundancy. Re-derate if real luminaires are smaller.
 3. **Volt-drop on LV runs.** 24 V DC over long cable runs drops voltage; size conductors (and
    keep runs short) to keep brightness even. The integrator should calculate per-run cross-section.
 4. **Tunable-white fittings only — no RGB.** Every luminaire must be a **2-channel tunable-white**
    (warm + cool) 24 V constant-voltage type. Each zone uses **2 dimmer channels**; RGB is
    explicitly excluded.
-5. **Dimmer count.** 18 zones × 2 channels = **36 channels** ÷ 4 per RGBW 24 V Dimmer = **9 dimmers**
-   (no spare); **10 recommended** for 2 spare zones. Confirm the exact Loxone dimmer model/mode
+5. **Dimmer count.** 19 zones × 2 channels = **38 channels** ÷ 4 per RGBW 24 V Dimmer = **10 dimmers**
+   (1 spare zone); **11 recommended** for 3 spare zones. Confirm the exact Loxone dimmer model/mode
    (tunable-white configuration) and channel count against the live catalogue at order time.
 6. **Out of scope:** blinds, heating, sockets, sensors and other loads from the wider design
    brief. This BOM covers lighting only.
