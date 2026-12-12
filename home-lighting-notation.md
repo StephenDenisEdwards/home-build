@@ -43,6 +43,7 @@ The notation follows the way an electrician thinks — **position → gang → w
 | `\|`   | new gang | Splits a plate into **independent gangs**; each gang is its own switch |
 | `==`   | mirrors (way) | A position does exactly what another does (**two-way / multi-way**) |
 | `~`    | dimmed | The control is a dimmer, not a plain on/off |
+| `°`    | tunable (CCT) | The fixture is **tunable white**; an optional `(low-high)` gives the colour-temperature range in kelvin (see §2.3) |
 | `@`    | mounting height | Tags a switch position with its wall height (see §2.1) |
 | `.`    | qualifies (area path) | Addresses a token in **another area**: `Area.Token`, e.g. `T1.01.X1` (see §2.2) |
 | `,`    | list separator | Separates independent statements within a room |
@@ -105,6 +106,30 @@ T1.01 : (X1, X2)          # terrace, exterior; driven from R1.04.S1 (== S3)
 The `T1.01 : ( … )` line declares the terrace fixtures (inventory only — no local plate),
 with a comment back-pointing to the controlling position.
 
+### 2.3 Tunable-white fixtures (`°`)
+
+Mark a **tunable-white** fixture (adjustable colour temperature / CCT) with a trailing
+`°`, placed on the fixture **after** any dimmer `~`. Optionally record the CCT range in
+kelvin as `(low-high)`:
+
+```
+X1°               # tunable ceiling light (range unspecified)
+X1°(2700-6500)    # tunable ceiling light, warm 2700 K → cool 6500 K
+X1~°(2700-6500)   # dimmable AND tunable white, 2700–6500 K
+```
+
+Rules:
+
+- **`~` = brightness, `°` = colour.** They are independent — a fixture may be dimmed
+  only (`~`), tunable only (`°`), or both (`~°`). Most tunable-white fixtures also dim,
+  so `~°` is common.
+- **Order is `ref ~ °`.** Write the dimmer mark first, then the tunable mark, then the
+  optional range: `X1~°(2700-6500)`.
+- **Range is optional but recommended.** `(low-high)` are colour temperatures in kelvin,
+  warm first. Omit the parentheses if the range is not yet decided.
+- Tunable white needs extra control channels/wiring (e.g. DALI DT8 or a multi-channel
+  driver) — confirm with the electrician and note it in the cable schedule.
+
 ## 3. Grammar
 
 ```
@@ -120,7 +145,7 @@ fixtures :=
   | fixture + fixture ...     # grouped together (one gang)
   | fixture | fixture ...     # independent gangs (separate)
 
-fixture := ref [ ~ ]          # trailing ~ marks a dimmed fixture
+fixture := ref [ ~ ] [ ° [ ( cctLow - cctHigh ) ] ]   # ~ = dimmed; ° = tunable white (optional kelvin range)
 
 ref     := [ AreaId . ] Token         # Token = L<n> | X<n> | S<n> ; AreaId prefix only when foreign
 AreaId  := R<n> | T<n> | …             # room, terrace/exterior, or other declared zone
@@ -223,6 +248,7 @@ Mapping to this notation:
 | Separate switches on a plate (gangs) | `2G` / `3G`, adjacent switch symbols | `\|` |
 | Control from another position (way) | `2W` (UK) / `3W` (US), SPDT symbol | `==` |
 | Dimmer | `DIM` / dimmer symbol | `~` |
+| Tunable white (CCT) | `CCT` / `TW` note, colour-temp schedule | `°` (`(low-high)` K) |
 | Mounting height | dimension note / mounting schedule | `@N` / `@T` |
 
 **In practice:** hand this notation over **together with the floor plan**

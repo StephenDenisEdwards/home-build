@@ -1,0 +1,1483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlList Version="273" LxAV="86" NextObj="1" NextConst="1" NextNote="1" NextMem="1">
+	<C Type="Document" V="17010727" U="21513d69-00bc-41b2-ffffc7947b4cf791" Title="Untitled" ConfigVersion="17010727" PaperFormat="2" SPSfreq="100" OpenIsHigh="false" Date="2026-09-18 15:54:10" CDate="" BDate="" DateS="558975250" Street="" Town="" PostCode="" Ctry="" Latitude="0.000" Longitude="0.000" Timezone="Europe/Vienna" Timeserver="" Logo="" uuidNotifications="21513d69-00bc-41ae-ffffc7947b4cf791" uuidFavSeq="21513d69-00bc-41b0-ffffc7947b4cf791" uuidFavCol="21513d69-00bc-41b1-ffffc7947b4cf791" FC="hsv(25,96,50);hsv(24,95,80);hsv(337,94,50)" uuidTime="21513d69-00bc-41af-ffffc7947b4cf791" UnitPrecipitation="1" Currency="£" UpdTime="120" AUE="true" DeviceTelemetry="true" CrashL="true" Geo="0" NumO="375" APPKEY="B9538C658F6ED476191B6B267B21FD3B" APPID="611ACB">
+		<HP H="" Sc="-2" S="WGpiqX5LbyaIrGD1MuWTTyrxvlVqUpqf" Alg="1"/>
+		<C Type="LoxCaption" V="175" U="21513d69-00bd-41b4-ffffc7947b4cf791" Title="Icons" Cl="0,0,0" WF="16384" CaptionType="5" SubType="5"/>
+		<C Type="CategoryCaption" V="175" U="21513d69-00bd-41b6-ffffc7947b4cf791" Title="Categories" WF="16384">
+			<C Type="Category" V="175" U="21513d69-00be-42b4-ffffc7947b4cf791" Title="Not Assigned" WF="6307840" Icon="00000038-00ff-0000-0000000000000000" First="true" PType="2" RGR="21513d69-00be-42b6-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00be-42b8-ffffc7947b4cf791" Title="Lighting" WF="16384" Icon="00000153-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="2" PType="2" BkColor="255,230,71" RGR="21513d69-00bf-42ba-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42bc-ffffc7947b4cf791" Title="Shading" WF="16384" Icon="0000003b-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="1" PType="2" BkColor="115,224,255" RGR="21513d69-00bf-42be-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42c0-ffffc7947b4cf791" Title="Heating" WF="16384" Icon="00000196-00ff-0000-0000000000000000" CatGroup="8" PType="2" RGR="21513d69-00bf-42c2-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42c4-ffffc7947b4cf791" Title="Climate" WF="16384" Icon="00000246-00ff-0000-0000000000000000" CatGroup="5" PType="2" BkColor="255,125,48" RGR="21513d69-00bf-42c6-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42c8-ffffc7947b4cf791" Title="Audio" WF="16384" Icon="0000016f-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="4" PType="2" BkColor="164,112,255" RGR="21513d69-00bf-42ca-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42cc-ffffc7947b4cf791" Title="Sensors" WF="16384" Icon="00000169-00ff-0000-0000000000000000" CatGroup="6" PType="2" RGR="21513d69-00bf-42ce-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42d0-ffffc7947b4cf791" Title="Valve Actuator" WF="16384" Icon="0000025a-00ff-0000-0000000000000000" CatGroup="7" PType="2" RGR="21513d69-00bf-42d2-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00bf-42d4-ffffc7947b4cf791" Title="Temperature" WF="16384" Icon="00000246-00ff-0000-0000000000000000" CatGroup="3" PType="2" RGR="21513d69-00c0-42d6-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42d8-ffffc7947b4cf791" Title="Presence Detection" WF="16384" Icon="00000168-00ff-0000-0000000000000000" CatGroup="9" PType="2" BkColor="255,92,221" RGR="21513d69-00c0-42da-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42dc-ffffc7947b4cf791" Title="Ventilation" WF="16384" Icon="00000100-00ff-0000-0000000000000000" CatGroup="10" PType="2" RGR="21513d69-00c0-42de-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42e0-ffffc7947b4cf791" Title="Window" WF="16384" Icon="0000026f-00ff-0000-0000000000000000" CatGroup="58" PType="2" RGR="21513d69-00c0-42e2-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42e4-ffffc7947b4cf791" Title="Security" WF="16384" Icon="0000004e-00ff-0000-0000000000000000" CatGroup="12" PType="2" RGR="21513d69-00c0-42e6-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42e8-ffffc7947b4cf791" Title="Alarm" WF="16384" Icon="00000008-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="14" PType="2" BkColor="255,0,84" RGR="21513d69-00c0-42ea-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c0-42ec-ffffc7947b4cf791" Title="Garage Door" WF="16384" Icon="0000035e-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="15" PType="2" RGR="21513d69-00c1-42ee-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-42f0-ffffc7947b4cf791" Title="Wellness" WF="16384" Icon="00000202-00ff-0000-0000000000000000" CatGroup="16" PType="2" BkColor="223,217,196" RGR="21513d69-00c1-42f2-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-42f4-ffffc7947b4cf791" Title="Access" WF="16384" Icon="00000086-00ff-0000-0000000000000000" Rating="1" UseFav="true" CatGroup="31" PType="2" RGR="21513d69-00c1-42f6-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-42f8-ffffc7947b4cf791" Title="Load" WF="16384" Icon="00000099-00ff-0000-0000000000000000" CatGroup="33" PType="2" RGR="21513d69-00c1-42fa-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-42fc-ffffc7947b4cf791" Title="Irrigation" WF="16384" Icon="00000265-00ff-0000-0000000000000000" CatGroup="35" PType="2" RGR="21513d69-00c1-42fe-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-4300-ffffc7947b4cf791" Title="Electric Vehicle" WF="16384" Icon="00000093-00ff-0000-0000000000000000" CatGroup="41" PType="2" RGR="21513d69-00c1-4302-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-4304-ffffc7947b4cf791" Title="Alarm Clock" WF="16384" Icon="0000000b-00ff-0000-0000000000000000" CatGroup="43" PType="2" RGR="21513d69-00c1-4306-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-4308-ffffc7947b4cf791" Title="Weather" WF="16384" Icon="0000007d-00ff-0000-0000000000000000" CatGroup="48" PType="2" RGR="21513d69-00c1-430a-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-430c-ffffc7947b4cf791" Title="Multimedia" WF="16384" Icon="0000025e-00ff-0000-0000000000000000" CatGroup="4" PType="2" BkColor="164,112,255" RGR="21513d69-00c1-430e-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c1-4310-ffffc7947b4cf791" Title="Energy" WF="16384" Icon="00000107-00ff-0000-0000000000000000" CatGroup="51" PType="2" BkColor="15,164,255" RGR="21513d69-00c2-4312-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c2-4314-ffffc7947b4cf791" Title="Settings" WF="16384" Icon="00000069-00ff-0000-0000000000000000" CatGroup="52" PType="2" RGR="21513d69-00c2-4316-ffffc7947b4cf791"/>
+			<C Type="Category" V="175" U="21513d69-00c2-4318-ffffc7947b4cf791" Title="Controls" WF="16384" Icon="00000102-00ff-0000-0000000000000000" CatGroup="57" PType="2" RGR="21513d69-00c2-431a-ffffc7947b4cf791"/>
+		</C>
+		<C Type="PlaceCaption" V="175" U="21513d69-00bd-41ba-ffffc7947b4cf791" Title="Rooms" WF="16384" u="21513d69-00bd-41b8-ffffc7947b4cf791">
+			<nd u="21513d69-017e-4533-ffff87a89beedffb" t="1" ctrlUuid="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			<nd u="21513e4c-0228-441d-ffff967b2de77705" t="1" ctrlUuid="951cbcf8-59b8-1a80-ffff000000000000"/>
+			<nd u="21513e4c-0228-441f-ffff967b2de77705" t="1" ctrlUuid="2621c54c-387c-7384-ffff000000000000"/>
+			<nd u="21513e4c-0228-4421-ffff967b2de77705" t="1" ctrlUuid="095de17e-7dc4-79fc-ffff000000000000"/>
+			<nd u="21513e4c-0228-4423-ffff967b2de77705" t="1" ctrlUuid="d3edebd6-d7b9-ac92-ffff000000000000"/>
+			<nd u="21513e4c-0228-4425-ffff967b2de77705" t="1" ctrlUuid="33c30b21-776c-b471-ffff000000000000"/>
+			<nd u="21513e4c-0228-4427-ffff967b2de77705" t="1" ctrlUuid="a2dc6fe0-22dd-0b0f-ffff000000000000"/>
+			<nd u="21513e4c-0228-4429-ffff967b2de77705" t="1" ctrlUuid="94396824-e38c-6e1f-ffff000000000000"/>
+			<nd u="21513e4c-0228-442b-ffff967b2de77705" t="1" ctrlUuid="a13b077e-8431-340b-ffff000000000000"/>
+			<nd u="21513e4c-0228-442d-ffff967b2de77705" t="1" ctrlUuid="9e5fafd8-ee77-6f74-ffff000000000000"/>
+			<nd u="21513e4c-0228-442f-ffff967b2de77705" t="1" ctrlUuid="2961a3b8-ced1-1e47-ffff000000000000"/>
+			<nd u="21513e4c-0228-4431-ffff967b2de77705" t="1" ctrlUuid="1533b6d1-6ce0-2b7a-ffff000000000000"/>
+			<nd u="21513e4c-0228-4433-ffff967b2de77705" t="1" ctrlUuid="ce64ec69-7bce-8e60-ffff000000000000"/>
+			<nd u="215142fa-0088-7994-ffffd60f6a7b5065" t="1" ctrlUuid="215142a1-03ce-7979-ffffc7947b4cf791"/>
+			<nd u="215142fa-0088-7996-ffffd60f6a7b5065" t="1" ctrlUuid="215142b7-016f-7982-ffffc7947b4cf791"/>
+			<nd u="215142fa-0088-7998-ffffd60f6a7b5065" t="1" ctrlUuid="215142c7-0244-798b-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="21513d69-00be-42ac-ffffc7947b4cf791" Title="Not Assigned" WF="6307840" Icon="0000015c-00ff-0000-0000000000000000" First="true" PType="2" RGR="21513d69-00be-42ae-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="951cbcf8-59b8-1a80-ffff000000000000" Title="R1.01 Entrance hall and porch" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4436-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="2621c54c-387c-7384-ffff000000000000" Title="R1.02 Utility / Technical room" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4438-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="095de17e-7dc4-79fc-ffff000000000000" Title="R1.03 Entrance-hall bathroom" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-443a-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="d3edebd6-d7b9-ac92-ffff000000000000" Title="R1.04 Main room (Living &amp; Kitchen)" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-443c-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="33c30b21-776c-b471-ffff000000000000" Title="R1.05 Pantry" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-443e-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="a2dc6fe0-22dd-0b0f-ffff000000000000" Title="R1.06 Steve&apos;s Bedroom" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4440-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="94396824-e38c-6e1f-ffff000000000000" Title="R1.07 Main Bathroom" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4442-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="a13b077e-8431-340b-ffff000000000000" Title="R1.08 Oliver&apos;s Bedroom" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4444-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="9e5fafd8-ee77-6f74-ffff000000000000" Title="R1.09 Markéta&apos;s Bedroom" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4446-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="2961a3b8-ced1-1e47-ffff000000000000" Title="R1.10 Wardrobe Room" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-4448-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="1533b6d1-6ce0-2b7a-ffff000000000000" Title="R1.11 Bedroom Hallway" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-444a-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="ce64ec69-7bce-8e60-ffff000000000000" Title="T1.01 Terrace (exterior)" WF="16384" Icon="00000000-0000-0000-0000000000000000" PType="2" RGR="21513e4c-0228-444c-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="215142a1-03ce-7979-ffffc7947b4cf791" Title="R1.01.S1 Entrance hall and porch" WF="16384" Icon="0000015c-00ff-0000-0000000000000000" PType="3" RGR="215142a1-03ce-797b-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="215142b7-016f-7982-ffffc7947b4cf791" Title="R1.01.S2 Entrance hall and porch" WF="16384" Icon="0000015c-00ff-0000-0000000000000000" PType="3" RGR="215142b7-016f-7984-ffffc7947b4cf791"/>
+			<C Type="Place" V="175" U="215142c7-0244-798b-ffffc7947b4cf791" Title="R1.01.S3 Entrance hall and porch" WF="16384" Icon="0000015c-00ff-0000-0000000000000000" PType="3" RGR="215142c7-0244-798d-ffffc7947b4cf791"/>
+		</C>
+		<C Type="LoxCaption" V="175" U="21513d69-00bd-41bc-ffffc7947b4cf791" Title="Push Notifications: Registered devices" Cl="0,0,0" WF="16384" CaptionType="28" SubType="28"/>
+		<C Type="LoxCaption" V="175" U="21513d69-00bd-41be-ffffc7947b4cf791" Title="Users and Permissions" Cl="0,0,0" WF="16384" CaptionType="20" SubType="20">
+			<C Type="UserCaption" V="175" U="21513d69-00bd-41c0-ffffc7947b4cf791" Title="User" WF="16384" UsCf0="" UsCf1="" UsCf2="" UsCf3="" UsCf4="" CaptionType="30" SubType="30">
+				<C Type="User" V="175" U="21513d69-00c2-431c-ffffc7947b4cf791" Title="admin" WF="16384" Main="true" IDS="" OcId="" FiN="" LaN="" Ema="" Phn="" UsId="" UsCo="" UsDp="" UsPn="" UsTt="" UsDb="" UsCf0="" UsCf1="" UsCf2="" UsCf3="" UsCf4="" AppGroup="0" UsR="-1" UsRnA="1664" iBtnArr="" CodeArr="" NFCArr="" NFCNArr="" UnsP="true" EAIdArr="" LastEdit="558972265">
+					<HP H="187E1FD0435F8C9D220DF384D02FF1A86EDED3E4C6528B99A70D2B0C438EB1F7268D8CE5224C5A66FBF0D537DA462FC3ECEF4F9F0EAD912AADFDF8C272835659" Sc="0" S="32313531336436392D303063322D343331642D66666666636538643063346238633366" Alg="1"/>
+					<HP H="" Sc="-2" S="" Alg="1"/>
+					<PH NUM="1">
+						<PRM REF="21513d69-00be-42a4-ffffc7947b4cf791" ACT="3"/>
+					</PH>
+				</C>
+			</C>
+			<C Type="LoxCaption" V="175" U="21513d69-00be-4292-ffffc7947b4cf791" Title="Rights" Cl="0,0,0" WF="16384" CaptionType="12" SubType="12">
+				<C Type="Permission" V="175" U="21513d69-00be-4294-ffffc7947b4cf791" Title="Loxone Config" Cl="0,0,0" WF="16384" PT="1"/>
+				<C Type="Permission" V="175" U="21513d69-00be-4296-ffffc7947b4cf791" Title="FTP" Cl="0,0,0" WF="16384" PT="2"/>
+				<C Type="Permission" V="175" U="21513d69-00be-4298-ffffc7947b4cf791" Title="Web Interface/Apps" Cl="0,0,0" WF="16384" PT="3"/>
+				<C Type="Permission" V="175" U="21513d69-00be-429a-ffffc7947b4cf791" Title="Operating Times" Cl="0,0,0" WF="16384" PT="4"/>
+				<C Type="Permission" V="175" U="21513d69-00be-429c-ffffc7947b4cf791" Title="Automatic Designer and Scenes" Cl="0,0,0" WF="16384" PT="5"/>
+				<C Type="Permission" V="175" U="21513d69-00be-429e-ffffc7947b4cf791" Title="Edit User Interface" Cl="0,0,0" WF="16384" PT="6"/>
+				<C Type="Permission" V="175" U="21513d69-00be-42a0-ffffc7947b4cf791" Title="User Management" Cl="0,0,0" WF="16384" PT="7"/>
+				<C Type="Permission" V="175" U="21513d69-00be-42a2-ffffc7947b4cf791" Title="Miniserver Update" Cl="0,0,0" WF="16384" PT="8"/>
+				<C Type="Permission" V="175" U="21513d69-00be-42a4-ffffc7947b4cf791" Title="Change Own Passwords" Cl="0,0,0" WF="16384" PT="9"/>
+				<C Type="Permission" V="175" U="21513d69-00be-42a6-ffffc7947b4cf791" Title="Miniserver Backup" Cl="0,0,0" WF="16384" PT="10"/>
+				<C Type="Permission" V="175" U="21513d69-00be-42a8-ffffc7947b4cf791" Title="System Messages" Cl="0,0,0" WF="16384" PT="11"/>
+			</C>
+			<C Type="LoxCaption" V="175" U="21513d69-00be-42aa-ffffc7947b4cf791" Title="Permission groups" Cl="0,0,0" WF="20480" CaptionType="13" SubType="13">
+				<C Type="RightGroup" V="175" U="21513d69-00be-42ae-ffffc7947b4cf791" Title="Not Assigned" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00be-42b6-ffffc7947b4cf791" Title="Not Assigned" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42ba-ffffc7947b4cf791" Title="Lighting" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42be-ffffc7947b4cf791" Title="Shading" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42c2-ffffc7947b4cf791" Title="Heating" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42c6-ffffc7947b4cf791" Title="Climate" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42ca-ffffc7947b4cf791" Title="Audio" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42ce-ffffc7947b4cf791" Title="Sensors" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00bf-42d2-ffffc7947b4cf791" Title="Valve Actuator" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42d6-ffffc7947b4cf791" Title="Temperature" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42da-ffffc7947b4cf791" Title="Presence Detection" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42de-ffffc7947b4cf791" Title="Ventilation" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42e2-ffffc7947b4cf791" Title="Window" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42e6-ffffc7947b4cf791" Title="Security" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c0-42ea-ffffc7947b4cf791" Title="Alarm" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-42ee-ffffc7947b4cf791" Title="Garage Door" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-42f2-ffffc7947b4cf791" Title="Wellness" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-42f6-ffffc7947b4cf791" Title="Access" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-42fa-ffffc7947b4cf791" Title="Load" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-42fe-ffffc7947b4cf791" Title="Irrigation" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-4302-ffffc7947b4cf791" Title="Electric Vehicle" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-4306-ffffc7947b4cf791" Title="Alarm Clock" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-430a-ffffc7947b4cf791" Title="Weather" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c1-430e-ffffc7947b4cf791" Title="Multimedia" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c2-4312-ffffc7947b4cf791" Title="Energy" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c2-4316-ffffc7947b4cf791" Title="Settings" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513d69-00c2-431a-ffffc7947b4cf791" Title="Controls" Cl="0,0,0" WF="16384" GT="2" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4436-ffffc7947b4cf791" Title="R1.01 Entrance hall and porch" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4438-ffffc7947b4cf791" Title="R1.02 Utility / Technical room" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-443a-ffffc7947b4cf791" Title="R1.03 Entrance-hall bathroom" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-443c-ffffc7947b4cf791" Title="R1.04 Main room (Living &amp; Kitchen)" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-443e-ffffc7947b4cf791" Title="R1.05 Pantry" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4440-ffffc7947b4cf791" Title="R1.06 Steve&apos;s Bedroom" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4442-ffffc7947b4cf791" Title="R1.07 Main Bathroom" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4444-ffffc7947b4cf791" Title="R1.08 Oliver&apos;s Bedroom" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4446-ffffc7947b4cf791" Title="R1.09 Markéta&apos;s Bedroom" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-4448-ffffc7947b4cf791" Title="R1.10 Wardrobe Room" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-444a-ffffc7947b4cf791" Title="R1.11 Bedroom Hallway" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="21513e4c-0228-444c-ffffc7947b4cf791" Title="T1.01 Terrace (exterior)" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="215142a1-03ce-797b-ffffc7947b4cf791" Title="R1.01.S1 Entrance hall and porch" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="215142b7-016f-7984-ffffc7947b4cf791" Title="R1.01.S2 Entrance hall and porch" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+				<C Type="RightGroup" V="175" U="215142c7-0244-798d-ffffc7947b4cf791" Title="R1.01.S3 Entrance hall and porch" Cl="0,0,0" WF="16384" GT="1" MG=""/>
+			</C>
+			<C Type="UserGroupCaption" V="175" U="21513d69-00bd-41c2-ffffc7947b4cf791" Title="User Group" WF="16384">
+				<C Type="UserGroup" V="175" U="21513d69-00c2-431f-ffffc7947b4cf791" Title="User" WF="16384" Rights="129" User="" UserGroups="" LEd="558972265" TMR="21513d69-00bd-428c-ffffc7947b4cf791">
+					<PH NUM="2">
+						<PRM REF="21513d69-00be-4298-ffffc7947b4cf791" ACT="3"/>
+						<PRM REF="21513d69-00be-429e-ffffc7947b4cf791" ACT="3"/>
+					</PH>
+				</C>
+				<C Type="UserGroup" V="175" U="21513d69-00c2-4321-ffffc7947b4cf791" Title="Nobody" WF="16384" UgType="3" User="" UserGroups="" TMR="21513d69-00bd-428c-ffffc7947b4cf791"/>
+				<C Type="UserGroup" V="175" U="21513d69-00c2-4323-ffffc7947b4cf791" Title="Full access" WF="16384" Rights="-1" UgType="4" User="21513d69-00c2-431c-ffffc7947b4cf791" UserGroups="" LEd="558972265" TMR="21513d69-00bd-428c-ffffc7947b4cf791"/>
+			</C>
+			<C Type="LoxCaption" V="175" U="21513d69-00bd-428a-ffffc7947b4cf791" Title="Access Schedules" Cl="0,0,0" WF="16384" CaptionType="11" SubType="11">
+				<C Type="SwitchingTimer" V="175" U="21513d69-00bd-428c-ffffc7947b4cf791" Title="Always" Cl="0,0,0" WF="16384" M="3" N="7" Modes="00000000-0000-0004-1500000000000000,00000000-0000-0005-1500000000000000,00000000-0000-0006-1500000000000000,00000000-0000-0007-1500000000000000,00000000-0000-0008-1500000000000000,00000000-0000-0009-1500000000000000,00000000-0000-000a-1500000000000000" FIX="1">
+					<Entry To="1440" V="1"/>
+					<Entry To="1440" Ix="1" V="1"/>
+					<Entry To="1440" Ix="2" V="1"/>
+					<Entry To="1440" Ix="3" V="1"/>
+					<Entry To="1440" Ix="4" V="1"/>
+					<Entry To="1440" Ix="5" V="1"/>
+					<Entry To="1440" Ix="6" V="1"/>
+				</C>
+				<C Type="SwitchingTimer" V="175" U="21513d69-00bd-428e-ffffc7947b4cf791" Title="Never" Cl="0,0,0" WF="16384" M="3" Modes="00000000-0000-0004-1500000000000000,00000000-0000-0005-1500000000000000,00000000-0000-0006-1500000000000000,00000000-0000-0007-1500000000000000,00000000-0000-0008-1500000000000000,00000000-0000-0009-1500000000000000,00000000-0000-000a-1500000000000000" FIX="2"/>
+				<C Type="SwitchingTimer" V="175" U="21513d69-00bd-4290-ffffc7947b4cf791" Title="-" Cl="0,0,0" WF="20480" M="3" Modes="" FIX="3"/>
+			</C>
+		</C>
+		<C Type="ConstantCaption" V="175" U="21513d69-00bd-41c4-ffffc7947b4cf791" Title="Constants" WF="16384"/>
+		<C Type="MemoryCaption" V="175" U="21513d69-00bd-41c6-ffffc7947b4cf791" Title="Memory Flags" WF="16384"/>
+		<C Type="ModeCaption" V="175" U="21513d69-00bd-41c8-ffffc7947b4cf791" Title="Operating Modes" WF="16384">
+			<C Type="Mode" V="175" U="00000000-0000-0001-1500000000000000" Title="Public Holiday" Nio="2" WF="16384">
+				<Co K="I" U="21513d69-00bd-424a-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-424b-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0002-1500000000000000" Title="Holiday" Nio="2" WF="16384" Mode="1">
+				<Co K="I" U="21513d69-00bd-424e-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-424f-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0003-1500000000000000" Title="School Holidays/Day off" Nio="2" WF="16384" Mode="2">
+				<Co K="I" U="21513d69-00bd-4252-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4253-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0004-1500000000000000" Title="Monday" Nio="2" WF="16384" Mode="3">
+				<Co K="I" U="21513d69-00bd-4256-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4257-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0005-1500000000000000" Title="Tuesday" Nio="2" WF="16384" Mode="4">
+				<Co K="I" U="21513d69-00bd-425a-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-425b-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0006-1500000000000000" Title="Wednesday" Nio="2" WF="16384" Mode="5">
+				<Co K="I" U="21513d69-00bd-425e-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-425f-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0007-1500000000000000" Title="Thursday" Nio="2" WF="16384" Mode="6">
+				<Co K="I" U="21513d69-00bd-4262-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4263-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0008-1500000000000000" Title="Friday" Nio="2" WF="16384" Mode="7">
+				<Co K="I" U="21513d69-00bd-4266-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4267-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-0009-1500000000000000" Title="Saturday" Nio="2" WF="16384" Mode="8">
+				<Co K="I" U="21513d69-00bd-426a-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-426b-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="00000000-0000-000a-1500000000000000" Title="Sunday" Nio="2" WF="16384" Mode="9">
+				<Co K="I" U="21513d69-00bd-426e-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-426f-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-4274-ffffc7947b4cf791" Title="Alarm" Nio="2" WF="16384" Mode="-1">
+				<Co K="I" U="21513d69-00bd-4272-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4273-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-4278-ffffc7947b4cf791" Title="Presence Simulation" Nio="2" WF="16384" Mode="-2">
+				<Co K="I" U="21513d69-00bd-4276-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4277-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-427c-ffffc7947b4cf791" Title="Away" Nio="2" WF="16384" Mode="-3">
+				<Co K="I" U="21513d69-00bd-427a-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-427b-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-4280-ffffc7947b4cf791" Title="Warmer" Nio="2" WF="16384" Mode="-4">
+				<Co K="I" U="21513d69-00bd-427e-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-427f-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-4284-ffffc7947b4cf791" Title="Party" Nio="2" WF="16384" Mode="-5">
+				<Co K="I" U="21513d69-00bd-4282-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4283-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="21513d69-00bd-4288-ffffc7947b4cf791" Title="All Out" Nio="2" WF="16384" Mode="-6">
+				<Co K="I" U="21513d69-00bd-4286-00ffc7947b4cf791"/>
+				<Co K="Q" U="21513d69-00bd-4287-01ffc7947b4cf791"/>
+				<IoData St="2"/>
+				<Display Type="1" StateOnly="true"/>
+			</C>
+		</C>
+		<C Type="CalendarCaption" V="175" U="21513d69-00bd-41ca-ffffc7947b4cf791" Title="Operating Times" WF="16384"/>
+		<C Type="RemoteControls" V="175" U="21513d69-00bd-41cc-ffffc7947b4cf791" Title="Remote Controls" WF="16384"/>
+		<C Type="TimeCaption" V="175" U="21513d69-00bd-41ce-ffffc7947b4cf791" Title="Time Functions" Cl="0,0,0" WF="16384">
+			<C Type="Day2009" V="175" U="21513d69-00bd-41d1-ffffc7947b4cf791" Title="Days Since 2009" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41d0-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Year" V="175" U="21513d69-00bd-41d4-ffffc7947b4cf791" Title="Year" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41d3-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Month" V="175" U="21513d69-00bd-41d7-ffffc7947b4cf791" Title="Month" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41d6-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Day" V="175" U="21513d69-00bd-41da-ffffc7947b4cf791" Title="Day" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41d9-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="DayOfWeek" V="175" U="21513d69-00bd-41dd-ffffc7947b4cf791" Title="Day of the Week" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41dc-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Calendar" V="175" U="21513d69-00bd-41e0-ffffc7947b4cf791" Title="Active Operating Time" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41df-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Time" V="175" U="21513d69-00bd-41e3-ffffc7947b4cf791" Title="Minutes Past Midnight" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41e2-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Hour" V="175" U="21513d69-00bd-41e6-ffffc7947b4cf791" Title="Hour" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41e5-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Minute" V="175" U="21513d69-00bd-41e9-ffffc7947b4cf791" Title="Minutes" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41e8-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Second" V="175" U="21513d69-00bd-41ec-ffffc7947b4cf791" Title="Seconds" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41eb-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="SecondsBoot" V="175" U="21513d69-00bd-41ef-ffffc7947b4cf791" Title="Seconds Since Boot" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41ee-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Sunrise" V="175" U="21513d69-00bd-41f2-ffffc7947b4cf791" Title="Time of Sunrise" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41f1-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Sunset" V="175" U="21513d69-00bd-41f5-ffffc7947b4cf791" Title="Time of Sunset" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41f4-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Daylight" V="175" U="21513d69-00bd-41f8-ffffc7947b4cf791" Title="Daylight" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41f7-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="Daylight2" V="175" U="21513d69-00bd-41fb-ffffc7947b4cf791" Title="Daylight 30min" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41fa-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="Morningtwilight" V="175" U="21513d69-00bd-41fe-ffffc7947b4cf791" Title="Time of Dawn" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-41fd-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="Eveningtwilight" V="175" U="21513d69-00bd-4201-ffffc7947b4cf791" Title="Time of Dusk" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4200-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="SunAltitude" V="175" U="21513d69-00bd-4204-ffffc7947b4cf791" Title="Sun Elevation" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4203-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="SunAzimuth" V="175" U="21513d69-00bd-4207-ffffc7947b4cf791" Title="Sun Direction" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4206-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="StartPulse" V="175" U="21513d69-00bd-420a-ffffc7947b4cf791" Title="Start Pulse" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4209-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseYear" V="175" U="21513d69-00bd-420d-ffffc7947b4cf791" Title="Annual Pulse" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-420c-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseMonth" V="175" U="21513d69-00bd-4210-ffffc7947b4cf791" Title="Pulse at Month Change" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-420f-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseDay" V="175" U="21513d69-00bd-4213-ffffc7947b4cf791" Title="Pulse for Day" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4212-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseHour" V="175" U="21513d69-00bd-4216-ffffc7947b4cf791" Title="Pulse for Hour" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4215-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseMinute" V="175" U="21513d69-00bd-4219-ffffc7947b4cf791" Title="Pulse for Minute" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4218-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseSecond" V="175" U="21513d69-00bd-421c-ffffc7947b4cf791" Title="Pulse for Second" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-421b-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseSunrise" V="175" U="21513d69-00bd-421f-ffffc7947b4cf791" Title="Pulse at Sunrise" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-421e-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseSunset" V="175" U="21513d69-00bd-4222-ffffc7947b4cf791" Title="Pulse at Sunset" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4221-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseMorningtwilight" V="175" U="21513d69-00bd-4225-ffffc7947b4cf791" Title="Pulse at Dawn" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4224-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="ImpulseEveningtwilight" V="175" U="21513d69-00bd-4228-ffffc7947b4cf791" Title="Pulse at Dusk" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4227-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="DateTime" V="175" U="21513d69-00bd-422b-ffffc7947b4cf791" Title="Unix Timestamp" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-422a-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+			<C Type="NightTime" V="175" U="21513d69-00bd-422e-ffffc7947b4cf791" Title="Night" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-422d-00ffc7947b4cf791"/>
+				<IoData></IoData>
+			</C>
+			<C Type="Week" V="175" U="21513d69-00bd-4231-ffffc7947b4cf791" Title="Week" Nio="1" WF="16384">
+				<Co K="Q" U="21513d69-00bd-4230-00ffc7947b4cf791"/>
+				<IoData St="4"/>
+			</C>
+		</C>
+		<C Type="WeatherServer" V="175" U="21513d69-0109-450d-ffffc7947b4cf791" Title="Weather Server " Cl="0,0,0" WF="16384" SType="0" Address="http://weather.loxone.com:6066" EnableSys="true" VisuUUID="21510000-0109-450b-ffffce8d0c4b8c3f" SpStates="21513d69-0109-450c-ffffce8d0c4b8c3f">
+			<IoData Visu="true"/>
+			<C Type="WeatherData" IName="WDC34" V="175" U="21513d69-0109-4510-ffffc7947b4cf791" Title="Sunshine" Nio="1" WF="16384" WType="34" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-0109-450f-00ffce8d0c4b8c3f"/>
+				<Display StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC1" V="175" U="21513d69-010a-4513-ffffc7947b4cf791" Title="Temperature" Nio="1" WF="16384" WType="1" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4512-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v.1&gt;°" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC3" V="175" U="21513d69-010a-4516-ffffc7947b4cf791" Title="Relative Humidity" Nio="1" WF="16384" WType="3" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4515-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v&gt;%" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC4" V="175" U="21513d69-010a-4519-ffffc7947b4cf791" Title="Wind Speed" Nio="1" WF="16384" WType="4" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4518-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v&gt;km/h" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC5" V="175" U="21513d69-010a-451c-ffffc7947b4cf791" Title="Wind Direction" Nio="1" WF="16384" WType="5" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-451b-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v.1&gt;°" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC7" V="175" U="21513d69-010a-451f-ffffc7947b4cf791" Title="Absolute Irradiance" Nio="1" WF="16384" WType="7" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-451e-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v&gt;W/m²" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC9" V="175" U="21513d69-010a-4522-ffffc7947b4cf791" Title="Precipitation" Nio="1" WF="16384" WType="9" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4521-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v.1&gt;mm" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC11" V="175" U="21513d69-010a-4525-ffffc7947b4cf791" Title="Pressure" Nio="1" WF="16384" WType="11" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4524-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v&gt;hPa" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC26" V="175" U="21513d69-010a-4528-ffffc7947b4cf791" Title="Perceived Temperature" Nio="1" WF="16384" WType="26" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-4527-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v.1&gt;°" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC35" V="175" U="21513d69-010a-452b-ffffc7947b4cf791" Title="Particulate Pollution" Nio="1" WF="16384" WType="35" HzdType="FFFFFFFF" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-452a-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v.1&gt;μg/m³" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+			<C Type="WeatherData" IName="WDC36" V="175" U="21513d69-010a-452e-ffffc7947b4cf791" Title="Hazard Warning" Nio="1" WF="16384" WType="36" Offset="1" SLs="600" SLw="120">
+				<Co K="AQ" U="21513d69-010a-452d-00ffce8d0c4b8c3f"/>
+				<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			</C>
+		</C>
+		<C Type="LoxCaption" V="175" U="21513d69-00c2-432b-ffffc7947b4cf791" Title="Managed Tablets" Cl="0,0,0" WF="16384" CaptionType="33" SubType="33"/>
+		<C Type="LoxCaption" V="175" U="21513d69-00c2-4329-ffffc7947b4cf791" Title="Network Devices" Cl="0,0,0" WF="20480" CaptionType="6" SubType="6"/>
+		<C Type="LoxCaption" V="175" U="21513d69-00c2-4327-ffffc7947b4cf791" Title="Trusts" Cl="0,0,0" WF="16384" CaptionType="19" SubType="19"/>
+		<C Type="LoxCaption" V="175" U="21513d69-00c2-4325-ffffc7947b4cf791" Title="Audio" Cl="0,0,0" WF="16384" CaptionType="14" SubType="14"/>
+		<C Type="GlobalStates" V="175" U="21513d69-00bd-4248-ffffc7947b4cf791" Title="System Variables" Cl="0,0,0" WF="16384" SpStates="21513d69-00bd-423f-ffffc7947b4cf791,21513d69-00bd-4240-ffffc7947b4cf791,21513d69-00bd-4241-ffffc7947b4cf791,21513d69-00bd-4242-ffffc7947b4cf791,21513d69-00bd-4243-ffffc7947b4cf791,21513d69-00bd-4244-ffffc7947b4cf791,21513d69-00bd-4245-ffffc7947b4cf791,21513d69-00bd-4246-ffffc7947b4cf791,21513d69-00bd-4247-ffffc7947b4cf791">
+			<C Type="SysVar" IName="SYS1" V="175" U="21513d69-00c2-4330-ffffc7947b4cf791" Title="Outdoor Temperature" Cl="0,0,0" Nio="3" EU="1" WF="6307840" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-80" MaxVal="150" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-432d-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-432e-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-432f-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v.1&gt;°C" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS2" V="175" U="21513d69-00c2-4335-ffffc7947b4cf791" Title="Outdoor Humidity" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="1" source="21513d69-0109-450d-ffffc7947b4cf791" MaxVal="100" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-4332-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-4333-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-4334-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v.1&gt;%" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS3" V="175" U="21513d69-00c2-433a-ffffc7947b4cf791" Title="Wind Speed" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="2" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-4337-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-4338-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-4339-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;km/h" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS4" V="175" U="21513d69-00c2-433f-ffffc7947b4cf791" Title="Sunshine" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="3" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-433c-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-433d-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-433e-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+				<Display StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS5" V="175" U="21513d69-00c2-4344-ffffc7947b4cf791" Title="Expected Solar Irradiation 12h" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="4" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-4341-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-4342-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-4343-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;Wh/m²" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS6" V="175" U="21513d69-00c2-4349-ffffc7947b4cf791" Title="Expected Solar Irradiation 24h" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="5" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c2-4346-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c2-4347-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c2-4348-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;Wh/m²" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS7" V="175" U="21513d69-00c3-434f-ffffc7947b4cf791" Title="Internet Connection" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="6" source="21513d69-00c3-434f-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" SpStates="21513d69-00c3-434b-ffffce8d0c4b8c3f" OM="false">
+				<Co K="AI" U="21513d69-00c3-434c-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-434d-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-434e-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+				<Display StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS8" V="175" U="21513d69-00c3-4354-ffffc7947b4cf791" Title="Rain" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="7" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c3-4351-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-4352-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-4353-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+				<Display StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS9" V="175" U="21513d69-00c3-4359-ffffc7947b4cf791" Title="Expected Particulate Pollution" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="8" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" Fch="24">
+				<Co K="AI" U="21513d69-00c3-4356-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-4357-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-4358-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v.1&gt;μg/m³" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS10" V="175" U="21513d69-00c3-435e-ffffc7947b4cf791" Title="Expected Precipitation" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="9" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" Fch="24">
+				<Co K="AI" U="21513d69-00c3-435b-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-435c-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-435d-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;mm" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS11" V="175" U="21513d69-00c3-4363-ffffc7947b4cf791" Title="Expected Solar Irradiation" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="10" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" Fch="24">
+				<Co K="AI" U="21513d69-00c3-4360-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-4361-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-4362-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;Wh/m²" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS12" V="175" U="21513d69-00c3-4368-ffffc7947b4cf791" Title="System Status" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="11" source="21513d69-00c3-4368-ffffc7947b4cf791" MaxVal="4" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c3-4365-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-4366-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-4367-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v&gt;" StateOnly="true"/>
+			</C>
+			<C Type="SysVar" IName="SYS13" V="175" U="21513d69-00c3-436d-ffffc7947b4cf791" Title="Expected Average Outdoor Temperature 48h" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="12" source="21513d69-0109-450d-ffffc7947b4cf791" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" U="21513d69-00c3-436a-00ffce8d0c4b8c3f"/>
+				<Co K="AQ" U="21513d69-00c3-436b-01ffce8d0c4b8c3f"/>
+				<Co K="Q" U="21513d69-00c3-436c-02ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c1-4308-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+				<Display Unit="&lt;v.1&gt;°C" StateOnly="true"/>
+			</C>
+		</C>
+		<C Type="MessageCenter" V="175" U="21513d69-00bd-423d-ffffc7947b4cf791" Title="System status" Cl="0,0,0" WF="20480" SpStates="21513d69-00bd-423c-ffffc7947b4cf791">
+			<IoData></IoData>
+		</C>
+		<C Type="Devicemonitor" V="175" U="21513d69-00bd-423a-ffffc7947b4cf791" Title="Device Monitor" Cl="0,0,0" WF="20480" SpStates="21513d69-00bd-4239-ffffc7947b4cf791">
+			<IoData Visu="true"/>
+		</C>
+		<C Type="AutoPilot" V="175" U="21513d69-00bd-4237-ffffc7947b4cf791" Title="Automatic rules" Cl="0,0,0" Nio="2" WF="20480" SpStates="21513d69-00bd-4233-ffffc7947b4cf791,21513d69-00bd-4234-ffffc7947b4cf791">
+			<Co K="Input" U="21513d69-00bd-4235-00ffc7947b4cf791"/>
+			<Co K="output" U="21513d69-00bd-4236-01ffc7947b4cf791"/>
+		</C>
+		<C Type="LoxLIVE" TId="LoxLIVE_2" V="175" U="21513d69-00c5-436f-ffffc7947b4cf791" Title="Untitled" WF="16400" Miniserver="2" CycleUserProt="-1" SwitchBoardRow="1" SwitchBoardPos="1" ExtAddr="connect.loxonecloud.com" IntAddr="" IntAddr6="" ExP="80" ExP2="443" Pause="10" RxTimeout="1000" BaseID="-1" Serial="504F94A00000" Installation="" SwitchBoard="" RefAS="00000000-0000-0000-0000000000000000" HoN="">
+			<IoData Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+			<C Type="InputCaption" V="175" U="21513d69-00c7-4377-ffffc7947b4cf791" Title="Digital Inputs" WF="16384">
+				<C Type="DigitalIn" IName="I1" V="175" U="21513d69-0106-44bf-ffffc7947b4cf791" Title="Input 1" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44bd-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44be-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I2" V="175" U="21513d69-0106-44c3-ffffc7947b4cf791" Title="Input 2" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44c1-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44c2-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I3" V="175" U="21513d69-0106-44c7-ffffc7947b4cf791" Title="Input 3" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44c5-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44c6-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I4" V="175" U="21513d69-0106-44cb-ffffc7947b4cf791" Title="Input 4" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44c9-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44ca-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I5" V="175" U="21513d69-0106-44cf-ffffc7947b4cf791" Title="Input 5" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44cd-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44ce-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I6" V="175" U="21513d69-0106-44d3-ffffc7947b4cf791" Title="Input 6" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44d1-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44d2-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I7" V="175" U="21513d69-0106-44d7-ffffc7947b4cf791" Title="Input 7" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44d5-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44d6-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+				<C Type="DigitalIn" IName="I8" V="175" U="21513d69-0106-44db-ffffc7947b4cf791" Title="Input 8" Nio="2" WF="16384" ValOT="1" MinTime="10">
+					<Co K="Q" U="21513d69-0106-44d9-00ffce8d0c4b8c3f"/>
+					<Co K="Qe" U="21513d69-0106-44da-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v&gt;" StateOnly="true"/>
+				</C>
+			</C>
+			<C Type="AnalogInputCaption" V="175" U="21513d69-00c7-4379-ffffc7947b4cf791" Title="Analogue Inputs" WF="16384">
+				<C Type="VoltageIn" IName="AI1" V="175" U="21513d69-0106-44df-ffffc7947b4cf791" Title="Voltage 1" Nio="2" WF="16384" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000">
+					<Co K="AQ" U="21513d69-0106-44dd-00ffce8d0c4b8c3f"/>
+					<Co K="Q" U="21513d69-0106-44de-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+					<Display Type="2" Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="VoltageIn" IName="AI2" V="175" U="21513d69-0106-44e3-ffffc7947b4cf791" Title="Voltage 2" Nio="2" WF="16384" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000">
+					<Co K="AQ" U="21513d69-0106-44e1-00ffce8d0c4b8c3f"/>
+					<Co K="Q" U="21513d69-0106-44e2-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+					<Display Type="2" Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="VoltageIn" IName="AI3" V="175" U="21513d69-0106-44e7-ffffc7947b4cf791" Title="Voltage 3" Nio="2" WF="16384" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000">
+					<Co K="AQ" U="21513d69-0106-44e5-00ffce8d0c4b8c3f"/>
+					<Co K="Q" U="21513d69-0106-44e6-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+					<Display Type="2" Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="VoltageIn" IName="AI4" V="175" U="21513d69-0106-44eb-ffffc7947b4cf791" Title="Voltage 4" Nio="2" WF="16384" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000">
+					<Co K="AQ" U="21513d69-0106-44e9-00ffce8d0c4b8c3f"/>
+					<Co K="Q" U="21513d69-0106-44ea-01ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="4"/>
+					<Display Type="2" Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+			</C>
+			<C Type="OutputCaption" V="175" U="21513d69-00c7-437b-ffffc7947b4cf791" Title="Digital Outputs" WF="16384">
+				<C Type="Actor" IName="Q1" V="175" U="21513d69-0106-44ee-ffffc7947b4cf791" Title="Actuator (Relay) 1" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44ed-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q2" V="175" U="21513d69-0106-44f1-ffffc7947b4cf791" Title="Actuator (Relay) 2" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44f0-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q3" V="175" U="21513d69-0106-44f4-ffffc7947b4cf791" Title="Actuator (Relay) 3" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44f3-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q4" V="175" U="21513d69-0106-44f7-ffffc7947b4cf791" Title="Actuator (Relay) 4" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44f6-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q5" V="175" U="21513d69-0106-44fa-ffffc7947b4cf791" Title="Actuator (Relay) 5" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44f9-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q6" V="175" U="21513d69-0106-44fd-ffffc7947b4cf791" Title="Actuator (Relay) 6" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44fc-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q7" V="175" U="21513d69-0106-4500-ffffc7947b4cf791" Title="Actuator (Relay) 7" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-44ff-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q8" V="175" U="21513d69-0106-4503-ffffc7947b4cf791" Title="Actuator (Relay) 8" Nio="1" WF="16384">
+					<Co K="I" U="21513d69-0106-4502-00ffce8d0c4b8c3f"/>
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+			</C>
+			<C Type="OvertempShutdown" IName="TSD" V="175" U="21513d69-00c7-4375-ffffc7947b4cf791" Title="Temperature Shutdown" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+				<Co K="Q" U="21513d69-00c7-4374-00ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+				<Display Unit="&lt;v&gt;" StateOnly="true"/>
+			</C>
+			<C Type="Online" IName="S4" V="175" U="21513d69-00c7-4372-ffffc7947b4cf791" Title="Computing power throttling" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="4">
+				<Co K="Q" U="21513d69-00c7-4371-00ffce8d0c4b8c3f"/>
+				<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+				<Display Unit="&lt;v&gt;" StateOnly="true"/>
+			</C>
+			<C Type="VirtualInCaption" V="175" U="21513d69-00c7-437d-ffffc7947b4cf791" Title="Virtual Inputs" WF="16384"/>
+			<C Type="VirtualOutCaption" V="175" U="21513d69-00c7-437f-ffffc7947b4cf791" Title="Virtual Outputs" WF="16384"/>
+			<C Type="TaskCaption" V="175" U="21513d69-00c7-4383-ffffc7947b4cf791" Title="Recorded Tasks" Cl="0,0,0" WF="16384" gT="21513d69-00c7-4382-ffffce8d0c4b8c3f" pT="21513d69-00c7-4381-ffffce8d0c4b8c3f"/>
+			<C Type="LoxCaption" V="175" U="21513d69-00c7-4385-ffffc7947b4cf791" Title="SD Card" Cl="0,0,0" WF="16384" CaptionType="4" SubType="4"/>
+			<C Type="LoxCaption" V="175" U="21513d69-00c7-4387-ffffc7947b4cf791" Title="Lighting Groups" Cl="0,0,0" WF="16384" CaptionType="7" SubType="7"/>
+			<C Type="LoxCaption" V="175" U="21513d69-00c7-4389-ffffc7947b4cf791" Title="Intercom" Cl="0,0,0" WF="16384" CaptionType="21" SubType="21"/>
+			<C Type="WeatherCaption" V="175" U="21513d69-00c7-438b-ffffc7947b4cf791" Title="Network Periphery" WF="16384" CaptionType="27" SubType="27">
+				<C Type="LanInt" V="175" U="21513d69-00c7-438d-ffffc7947b4cf791" Title="Network Intercommunication" WF="16384" Pt="61263" MId=""/>
+			</C>
+			<C Type="LoggerOutCaption" V="175" U="21513d69-00c7-438f-ffffc7947b4cf791" Title="Messages" WF="16384">
+				<C Type="Logger" V="175" U="21513d69-00c7-4391-ffffc7947b4cf791" Title="Default Logger" WF="16384" Address="/log/user.log" Std="true" MailSubjText=""/>
+				<C Type="Notification" V="175" U="21513d69-00c7-4393-ffffc7947b4cf791" Title="System Notifications" WF="16384" Entries="10" Sys="true">
+					<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791"/>
+				</C>
+				<C Type="Mailer" V="175" U="21513d69-00c7-4395-ffffc7947b4cf791" Title="Loxone Cloud Mailer" WF="16384" Cloud="true" Msg="true" EnableSys="true" SmtpReceiver="" SmtpSubject="Untitled"/>
+				<C Type="Caller" V="175" U="21513d69-00ff-4397-ffffc7947b4cf791" Title="Fire Department" WF="16384" Phone="" EnableSys="true" ES="1">
+					<C Type="CallerVirtualIn" IName="CVI0" V="175" U="21513d69-00ff-439b-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-00ff-4399-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-439a-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI1" V="175" U="21513d69-00ff-439f-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-00ff-439d-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-439e-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI2" V="175" U="21513d69-00ff-43a3-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-00ff-43a1-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43a2-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI3" V="175" U="21513d69-00ff-43a7-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-00ff-43a5-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43a6-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI4" V="175" U="21513d69-00ff-43ab-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-00ff-43a9-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43aa-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI5" V="175" U="21513d69-00ff-43af-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-00ff-43ad-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43ae-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI6" V="175" U="21513d69-00ff-43b3-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-00ff-43b1-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43b2-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI7" V="175" U="21513d69-00ff-43b7-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-00ff-43b5-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43b6-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI8" V="175" U="21513d69-00ff-43bb-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-00ff-43b9-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43ba-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI9" V="175" U="21513d69-00ff-43bf-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-00ff-43bd-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-00ff-43be-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-00ff-43c1-ffffc7947b4cf791" Title="Police" WF="16384" Phone="" EnableSys="true" ES="2">
+					<C Type="CallerVirtualIn" IName="CVI10" V="175" U="21513d69-0100-43c5-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0100-43c3-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43c4-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI11" V="175" U="21513d69-0100-43c9-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0100-43c7-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43c8-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI12" V="175" U="21513d69-0100-43cd-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0100-43cb-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43cc-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI13" V="175" U="21513d69-0100-43d1-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0100-43cf-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43d0-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI14" V="175" U="21513d69-0100-43d5-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0100-43d3-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43d4-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI15" V="175" U="21513d69-0100-43d9-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0100-43d7-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43d8-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI16" V="175" U="21513d69-0100-43dd-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0100-43db-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43dc-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI17" V="175" U="21513d69-0100-43e1-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0100-43df-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43e0-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI18" V="175" U="21513d69-0100-43e5-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0100-43e3-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43e4-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI19" V="175" U="21513d69-0100-43e9-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0100-43e7-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43e8-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-0100-43eb-ffffc7947b4cf791" Title="Ambulance" WF="16384" Phone="" EnableSys="true" ES="3">
+					<C Type="CallerVirtualIn" IName="CVI20" V="175" U="21513d69-0100-43ef-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0100-43ed-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43ee-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI21" V="175" U="21513d69-0100-43f3-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0100-43f1-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43f2-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI22" V="175" U="21513d69-0100-43f7-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0100-43f5-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43f6-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI23" V="175" U="21513d69-0100-43fb-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0100-43f9-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0100-43fa-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI24" V="175" U="21513d69-0101-43ff-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0101-43fd-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-43fe-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI25" V="175" U="21513d69-0101-4403-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0101-4401-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4402-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI26" V="175" U="21513d69-0101-4407-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0101-4405-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4406-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI27" V="175" U="21513d69-0101-440b-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0101-4409-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-440a-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI28" V="175" U="21513d69-0101-440f-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0101-440d-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-440e-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI29" V="175" U="21513d69-0101-4413-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0101-4411-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4412-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-0101-4415-ffffc7947b4cf791" Title="Emergency Contact 1" WF="16384" Phone="" EnableSys="true">
+					<C Type="CallerVirtualIn" IName="CVI30" V="175" U="21513d69-0101-4419-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0101-4417-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4418-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI31" V="175" U="21513d69-0101-441d-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0101-441b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-441c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI32" V="175" U="21513d69-0101-4421-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0101-441f-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4420-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI33" V="175" U="21513d69-0101-4425-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0101-4423-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0101-4424-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI34" V="175" U="21513d69-0102-4429-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0102-4427-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4428-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI35" V="175" U="21513d69-0102-442d-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0102-442b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-442c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI36" V="175" U="21513d69-0102-4431-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0102-442f-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4430-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI37" V="175" U="21513d69-0102-4435-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0102-4433-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4434-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI38" V="175" U="21513d69-0102-4439-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0102-4437-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4438-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI39" V="175" U="21513d69-0102-443d-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0102-443b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-443c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-0102-443f-ffffc7947b4cf791" Title="Emergency Contact 2" WF="16384" Phone="" EnableSys="true">
+					<C Type="CallerVirtualIn" IName="CVI40" V="175" U="21513d69-0102-4443-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0102-4441-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4442-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI41" V="175" U="21513d69-0102-4447-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0102-4445-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4446-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI42" V="175" U="21513d69-0102-444b-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0102-4449-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-444a-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI43" V="175" U="21513d69-0102-444f-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0102-444d-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-444e-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI44" V="175" U="21513d69-0102-4453-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0102-4451-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4452-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI45" V="175" U="21513d69-0102-4457-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0102-4455-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0102-4456-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI46" V="175" U="21513d69-0103-445b-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0103-4459-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-445a-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI47" V="175" U="21513d69-0103-445f-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0103-445d-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-445e-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI48" V="175" U="21513d69-0103-4463-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0103-4461-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-4462-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI49" V="175" U="21513d69-0103-4467-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0103-4465-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-4466-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-0103-4469-ffffc7947b4cf791" Title="Emergency Contact 3" WF="16384" Phone="" EnableSys="true">
+					<C Type="CallerVirtualIn" IName="CVI50" V="175" U="21513d69-0103-446d-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0103-446b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-446c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI51" V="175" U="21513d69-0103-4471-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0103-446f-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-4470-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI52" V="175" U="21513d69-0103-4475-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0103-4473-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-4474-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI53" V="175" U="21513d69-0103-4479-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0103-4477-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0103-4478-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI54" V="175" U="21513d69-0104-447d-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0104-447b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-447c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI55" V="175" U="21513d69-0104-4481-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0104-447f-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-4480-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI56" V="175" U="21513d69-0104-4485-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0104-4483-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-4484-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI57" V="175" U="21513d69-0104-4489-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0104-4487-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-4488-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI58" V="175" U="21513d69-0104-448d-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0104-448b-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-448c-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI59" V="175" U="21513d69-0104-4491-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0104-448f-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-4490-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+				<C Type="Caller" V="175" U="21513d69-0104-4493-ffffc7947b4cf791" Title="Emergency Contact 4" WF="16384" Phone="" EnableSys="true">
+					<C Type="CallerVirtualIn" IName="CVI60" V="175" U="21513d69-0104-4497-ffffc7947b4cf791" Title="Dial key 0" Nio="2" WF="16384" ValOT="1" MinTime="10" Idx="-1">
+						<Co K="Qm" U="21513d69-0104-4495-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-4496-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI61" V="175" U="21513d69-0105-449b-ffffc7947b4cf791" Title="Dial key 1" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="1">
+						<Co K="Qm" U="21513d69-0104-4499-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0104-449a-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI62" V="175" U="21513d69-0105-449f-ffffc7947b4cf791" Title="Dial key 2" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="2">
+						<Co K="Qm" U="21513d69-0105-449d-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-449e-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI63" V="175" U="21513d69-0105-44a3-ffffc7947b4cf791" Title="Dial key 3" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="3">
+						<Co K="Qm" U="21513d69-0105-44a1-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-44a2-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI64" V="175" U="21513d69-0105-44a7-ffffc7947b4cf791" Title="Dial key 4" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="4">
+						<Co K="Qm" U="21513d69-0105-44a5-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-44a6-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI65" V="175" U="21513d69-0105-44ab-ffffc7947b4cf791" Title="Dial key 5" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="5">
+						<Co K="Qm" U="21513d69-0105-44a9-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-44aa-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI66" V="175" U="21513d69-0105-44af-ffffc7947b4cf791" Title="Dial key 6" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="6">
+						<Co K="Qm" U="21513d69-0105-44ad-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-44ae-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI67" V="175" U="21513d69-0105-44b3-ffffc7947b4cf791" Title="Dial key 7" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="7">
+						<Co K="Qm" U="21513d69-0105-44b1-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0105-44b2-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI68" V="175" U="21513d69-0106-44b7-ffffc7947b4cf791" Title="Dial key 8" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="8">
+						<Co K="Qm" U="21513d69-0106-44b5-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0106-44b6-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+					<C Type="CallerVirtualIn" IName="CVI69" V="175" U="21513d69-0106-44bb-ffffc7947b4cf791" Title="Dial key 9" Nio="2" WF="16384" ValOT="1" MinTime="10" CallerKey="9">
+						<Co K="Qm" U="21513d69-0106-44b9-00ffce8d0c4b8c3f"/>
+						<Co K="Qe" U="21513d69-0106-44ba-01ffce8d0c4b8c3f"/>
+						<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791" St="2"/>
+						<Display Unit="&lt;v&gt;" StateOnly="true"/>
+					</C>
+				</C>
+			</C>
+			<C Type="LoxTree" TId="LoxCaption_2" V="175" U="21513d69-0106-4505-ffffc7947b4cf791" Title="Tree" WF="16384" CycleUserProt="-1" IntAddr="" Pause="10" RxTimeout="1000" BaseID="-1" IDev="true" Serial="13000001" Installation="" SwitchBoard="" HwVersion="2">
+				<IoData Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+				<C Type="LoxCaption" V="175" U="21513d69-0107-4507-ffffc7947b4cf791" Title="Tree Branch" Cl="0,0,0" WF="16384" CaptionType="3" SubType="3" IntId="Unknown ">
+					<C Type="TreeDevice" TId="TouchTree" V="175" U="21514039-013f-5676-ffffc7947b4cf791" Title="R1.01.S2 Touch Tree Front Door Outside" WF="16384" Serial="00000000" Installation="" SubType="32771" TreeType="32771" PG="" AC="1" TOr="270">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="21514039-0200-5679-ffffc7947b4cf791" Title="Online Status R1.01.S2 Touch Tree Front Door Outside" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="21514039-0200-5678-00ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeSensor" IName="I1" V="175" U="21514039-0200-567d-ffffc7947b4cf791" Title="I1" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="16" Idx="1">
+							<Co K="Q" U="21514039-0200-567b-00ffe1b85fd56261"/>
+							<Co K="Qe" U="21514039-0200-567c-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I2" V="175" U="21514039-0200-5681-ffffc7947b4cf791" Title="I2" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="17" Idx="2">
+							<Co K="Q" U="21514039-0200-567f-00ffe1b85fd56261"/>
+							<Co K="Qe" U="21514039-0200-5680-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I3" V="175" U="21514039-0200-5685-ffffc7947b4cf791" Title="I3" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="18" Idx="3">
+							<Co K="Q" U="21514039-0200-5683-00ffe1b85fd56261"/>
+							<Co K="Qe" U="21514039-0200-5684-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I4" V="175" U="21514039-0200-5689-ffffc7947b4cf791" Title="I4" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="19" Idx="4">
+							<Co K="Q" U="21514039-0200-5687-00ffe1b85fd56261"/>
+							<Co K="Qe" U="21514039-0200-5688-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I5" V="175" U="21514039-0200-568d-ffffc7947b4cf791" Title="I5" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="20" Idx="5">
+							<Co K="Q" U="21514039-0200-568b-00ffe1b85fd56261"/>
+							<Co K="Qe" U="21514039-0200-568c-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI1" V="175" U="21514039-0200-5691-ffffc7947b4cf791" Title="Temperature" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="1" SourceValHigh="100" DestValHigh="100" MinVal="-40" MaxVal="125" MinChange="0.25" MinTime="1000" Idx="1">
+							<Co K="AQ" U="21514039-0200-568f-00ffe1b85fd56261"/>
+							<Co K="Q" U="21514039-0200-5690-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42d4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.1&gt;°" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI2" V="175" U="21514039-0200-5695-ffffc7947b4cf791" Title="Humidity" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="2" SourceValHigh="1" DestValHigh="1" MaxVal="100" MinChange="0.25" MinTime="1000" Idx="2">
+							<Co K="AQ" U="21514039-0200-5693-00ffe1b85fd56261"/>
+							<Co K="Q" U="21514039-0200-5694-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00bf-42cc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v&gt;%" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI3" V="175" U="21514039-0200-5699-ffffc7947b4cf791" Title="T5" Cl="0,0,0" Nio="2" WF="16400" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000" Idx="3">
+							<Co K="AQ" U="21514039-0200-5697-00ffe1b85fd56261"/>
+							<Co K="Q" U="21514039-0200-5698-01ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00c2-4318-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.i&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q1" V="175" U="21514039-0200-569c-ffffc7947b4cf791" Title="Audible click signal" Cl="0,0,0" Nio="1" WF="20480" SubType="163" Idx="1">
+							<Co K="I" U="21514039-0200-569b-00ffe1b85fd56261"/>
+							<IoData Cr="21513d69-00c0-42e8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="TouchPureTree" V="175" U="21514074-0283-5eac-ffffc7947b4cf791" Title="R1.01.S1 Touch Pure Tree Front Door Inside" WF="16384" Serial="00000000" Installation="" SubType="32773" TreeType="32773" PG="" AC="1">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="21514074-0323-5eaf-ffffc7947b4cf791" Title="Online Status R1.01.S1 Touch Pure Tree Front Door Inside" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="21514074-0323-5eae-00ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeSensor" IName="I1" V="175" U="21514074-0323-5eb3-ffffc7947b4cf791" Title="I1" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="16" Idx="1">
+							<Co K="Q" U="21514074-0323-5eb1-00ffa3f1c3cc2103"/>
+							<Co K="Qe" U="21514074-0323-5eb2-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I2" V="175" U="21514074-0323-5eb7-ffffc7947b4cf791" Title="I2" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="17" Idx="2">
+							<Co K="Q" U="21514074-0323-5eb5-00ffa3f1c3cc2103"/>
+							<Co K="Qe" U="21514074-0323-5eb6-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I3" V="175" U="21514074-0323-5ebb-ffffc7947b4cf791" Title="I3" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="18" Idx="3">
+							<Co K="Q" U="21514074-0323-5eb9-00ffa3f1c3cc2103"/>
+							<Co K="Qe" U="21514074-0323-5eba-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I4" V="175" U="21514074-0323-5ebf-ffffc7947b4cf791" Title="I4" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="19" Idx="4">
+							<Co K="Q" U="21514074-0323-5ebd-00ffa3f1c3cc2103"/>
+							<Co K="Qe" U="21514074-0323-5ebe-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I5" V="175" U="21514074-0323-5ec3-ffffc7947b4cf791" Title="I5" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="20" Idx="5">
+							<Co K="Q" U="21514074-0323-5ec1-00ffa3f1c3cc2103"/>
+							<Co K="Qe" U="21514074-0323-5ec2-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI1" V="175" U="21514074-0323-5ec7-ffffc7947b4cf791" Title="Temperature" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="1" SourceValHigh="100" DestValHigh="100" MinVal="-40" MaxVal="125" MinChange="0.25" MinTime="1000" Idx="1">
+							<Co K="AQ" U="21514074-0323-5ec5-00ffa3f1c3cc2103"/>
+							<Co K="Q" U="21514074-0323-5ec6-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42d4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.1&gt;°" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI2" V="175" U="21514074-0323-5ecb-ffffc7947b4cf791" Title="Humidity" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="2" SourceValHigh="1" DestValHigh="1" MaxVal="100" MinChange="0.25" MinTime="1000" Idx="2">
+							<Co K="AQ" U="21514074-0323-5ec9-00ffa3f1c3cc2103"/>
+							<Co K="Q" U="21514074-0323-5eca-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00bf-42cc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v&gt;%" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI3" V="175" U="21514074-0323-5ecf-ffffc7947b4cf791" Title="T5" Cl="0,0,0" Nio="2" WF="16400" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000" Idx="3">
+							<Co K="AQ" U="21514074-0323-5ecd-00ffa3f1c3cc2103"/>
+							<Co K="Q" U="21514074-0323-5ece-01ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00c2-4318-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.i&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q1" V="175" U="21514074-0323-5ed2-ffffc7947b4cf791" Title="Backlight" Cl="0,0,0" Nio="1" WF="16384" SubType="52" Idx="1">
+							<Co K="I" U="21514074-0323-5ed1-00ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q2" V="175" U="21514074-0323-5ed5-ffffc7947b4cf791" Title="Audible click signal" Cl="0,0,0" Nio="1" WF="20480" SubType="163" Idx="2">
+							<Co K="I" U="21514074-0323-5ed4-00ffa3f1c3cc2103"/>
+							<IoData Cr="21513d69-00c0-42e8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="TouchTree" V="175" U="2151408e-0371-61ac-ffffc7947b4cf791" Title="R1.01.S3 Touch Tree Inner Door" WF="16384" Serial="00000000" Installation="" SubType="32771" TreeType="32771" PG="" AC="1" TOr="270">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="2151408f-0030-61af-ffffc7947b4cf791" Title="Online Status R1.01.S3 Touch Tree Inner Door" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="2151408f-0030-61ae-00ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeSensor" IName="I1" V="175" U="2151408f-0030-61b3-ffffc7947b4cf791" Title="I1" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="16" Idx="1">
+							<Co K="Q" U="2151408f-0030-61b1-00ff599c8e75b77c"/>
+							<Co K="Qe" U="2151408f-0030-61b2-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I2" V="175" U="2151408f-0030-61b7-ffffc7947b4cf791" Title="I2" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="17" Idx="2">
+							<Co K="Q" U="2151408f-0030-61b5-00ff599c8e75b77c"/>
+							<Co K="Qe" U="2151408f-0030-61b6-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I3" V="175" U="2151408f-0030-61bb-ffffc7947b4cf791" Title="I3" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="18" Idx="3">
+							<Co K="Q" U="2151408f-0030-61b9-00ff599c8e75b77c"/>
+							<Co K="Qe" U="2151408f-0030-61ba-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I4" V="175" U="2151408f-0030-61bf-ffffc7947b4cf791" Title="I4" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="19" Idx="4">
+							<Co K="Q" U="2151408f-0030-61bd-00ff599c8e75b77c"/>
+							<Co K="Qe" U="2151408f-0030-61be-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42bc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeSensor" IName="I5" V="175" U="2151408f-0030-61c3-ffffc7947b4cf791" Title="I5" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="20" Idx="5">
+							<Co K="Q" U="2151408f-0030-61c1-00ff599c8e75b77c"/>
+							<Co K="Qe" U="2151408f-0030-61c2-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42c8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI1" V="175" U="2151408f-0030-61c7-ffffc7947b4cf791" Title="Temperature" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="1" SourceValHigh="100" DestValHigh="100" MinVal="-40" MaxVal="125" MinChange="0.25" MinTime="1000" Idx="1">
+							<Co K="AQ" U="2151408f-0030-61c5-00ff599c8e75b77c"/>
+							<Co K="Q" U="2151408f-0030-61c6-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42d4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.1&gt;°" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI2" V="175" U="2151408f-0030-61cb-ffffc7947b4cf791" Title="Humidity" Cl="0,0,0" Nio="2" WF="16384" ValOT="1" Analog="true" EnoceanSubType="2" SourceValHigh="1" DestValHigh="1" MaxVal="100" MinChange="0.25" MinTime="1000" Idx="2">
+							<Co K="AQ" U="2151408f-0030-61c9-00ff599c8e75b77c"/>
+							<Co K="Q" U="2151408f-0030-61ca-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00bf-42cc-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v&gt;%" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI3" V="175" U="2151408f-0030-61cf-ffffc7947b4cf791" Title="T5" Cl="0,0,0" Nio="2" WF="16400" ValOT="1" Analog="true" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000" Idx="3">
+							<Co K="AQ" U="2151408f-0030-61cd-00ff599c8e75b77c"/>
+							<Co K="Q" U="2151408f-0030-61ce-01ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00c2-4318-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="4"/>
+							<Display Type="2" Unit="&lt;v.i&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q1" V="175" U="2151408f-0030-61d2-ffffc7947b4cf791" Title="Audible click signal" Cl="0,0,0" Nio="1" WF="20480" SubType="163" Idx="1">
+							<Co K="I" U="2151408f-0030-61d1-00ff599c8e75b77c"/>
+							<IoData Cr="21513d69-00c0-42e8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="RdsSpotRgbwTree" V="175" U="215143ae-01a5-a34d-ffffc7947b4cf791" Title="R1.01.X1 LED Spot RGBW Tree" WF="16384" Serial="00000000" Installation="" SubType="32790" TreeType="32790" PG="">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="215143ae-0251-a350-ffffc7947b4cf791" Title="Online Status R1.01.X1 LED Spot RGBW Tree" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="215143ae-0251-a34f-00ff7100421d5a2d"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeAactor" IName="AQ1" V="175" U="215143ae-0251-a353-ffffc7947b4cf791" Title="R1.01.X1 LED Spot RGBW Tree" Cl="0,0,0" Nio="1" WF="134234128" Percent="true" Channel="1" SourceValHigh="100" DestValHigh="100" DimmType="3" CCap="31" SubType="158" Idx="1">
+							<Co K="I" Nc="2" U="215143ae-0251-a352-00ff7100421d5a2d">
+								<In Input="8608aa09-844c-0a42-ffffc7947b4cf791"/>
+								<In Input="e657e1ae-0e12-4630-ffffc7947b4cf791"/>
+							</Co>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+							<Display Unit="&lt;v.col&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="RdsSpotRgbwTree" V="175" U="21514407-00f8-b84f-ffffc7947b4cf791" Title="R1.01.X2 LED Spot RGBW Tree" WF="16384" Serial="00000000" Installation="" SubType="32790" TreeType="32790" PG="">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="21514407-01a4-b852-ffffc7947b4cf791" Title="Online Status R1.01.X2 LED Spot RGBW Tree" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="21514407-01a4-b851-00ff7f21800058bb"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeAactor" IName="AQ1" V="175" U="21514407-01a4-b855-ffffc7947b4cf791" Title="R1.01.X2 LED Spot RGBW Tree" Cl="0,0,0" Nio="1" WF="134234128" Percent="true" Channel="1" SourceValHigh="100" DestValHigh="100" DimmType="3" CCap="31" SubType="158" Idx="1">
+							<Co K="I" Nc="1" U="21514407-01a4-b854-00ff7f21800058bb">
+								<In Input="598bd0a5-81df-4c3d-ffffc7947b4cf791"/>
+							</Co>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+							<Display Unit="&lt;v.col&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="RgbwDimmerTree" V="175" U="2151442f-017e-c15f-ffffc7947b4cf791" Title="R1.01.L1 RGBW 24V Dimmer Tree" WF="16384" Serial="00000000" Installation="" SwitchBoard="" SubType="32780" TreeType="32780" PG="" BlinkPos="4" SwitchBoardRow="1" SwitchBoardPos="1" Rgb="true">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="2151442f-025c-c162-ffffc7947b4cf791" Title="Online Status R1.01.L1 RGBW 24V Dimmer Tree" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="2151442f-025c-c161-00ff84adfa66165d"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeAactor" IName="AQ1" V="175" U="2151442f-025c-c165-ffffc7947b4cf791" Title="R1.01.L1 RGBW 24V Dimmer Tree" Cl="0,0,0" Nio="1" WF="134234128" Percent="true" Channel="1" SourceValHigh="100" DestValHigh="100" DimmType="3" CCap="31" SubType="158" Idx="1">
+							<Co K="I" Nc="1" U="2151442f-025c-c164-00ff84adfa66165d">
+								<In Input="d305f383-1390-8736-ffffc7947b4cf791"/>
+							</Co>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+							<Display Unit="&lt;v.col&gt;" StateOnly="true"/>
+						</C>
+					</C>
+					<C Type="TreeDevice" TId="RgbwDimmerTree" V="175" U="21514459-00fc-c47a-ffffc7947b4cf791" Title="R1.01.L2 RGBW 24V Dimmer Tree" WF="16384" Serial="00000000" Installation="" SwitchBoard="" SubType="32780" TreeType="32780" PG="" BlinkPos="8" SwitchBoardRow="1" SwitchBoardPos="1" Rgb="true">
+						<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+						<C Type="Online" IName="S0" V="175" U="21514459-01d5-c47d-ffffc7947b4cf791" Title="Online Status R1.01.L2 RGBW 24V Dimmer Tree" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="21514459-01d5-c47c-00ff90fbd52beb16"/>
+							<IoData Cr="21513d69-00c0-42e4-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeAactor" IName="AQ1" V="175" U="21514459-01d5-c480-ffffc7947b4cf791" Title="R1.01.L2 RGBW 24V Dimmer Tree" Cl="0,0,0" Nio="1" WF="134234128" Percent="true" Channel="1" SourceValHigh="100" DestValHigh="100" DimmType="3" CCap="31" SubType="158" Idx="1">
+							<Co K="I" Nc="1" U="21514459-01d5-c47f-00ff90fbd52beb16">
+								<In Input="245a7cdc-49cf-ce20-ffffc7947b4cf791"/>
+							</Co>
+							<IoData Cr="21513d69-00be-42b8-ffffc7947b4cf791" Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+							<Display Unit="&lt;v.col&gt;" StateOnly="true"/>
+						</C>
+					</C>
+				</C>
+			</C>
+			<C Type="LoxCaption" V="175" U="21513d69-0108-4509-ffffc7947b4cf791" Title="Link" Cl="0,0,0" WF="16384" CaptionType="24" SubType="24"/>
+		</C>
+		<C Type="Program" V="175" U="21513d69-0145-4530-ffffc7947b4cf791" Title="Untitled" Ref="21513d69-00c5-436f-ffffc7947b4cf791" WF="16384">
+			<C Type="Page" V="175" U="21513d69-0145-4532-ffffc7947b4cf791" Title="Page" WF="16384">
+				<IoData Cr="21513d69-00be-42b4-ffffc7947b4cf791" Pr="21513d69-00be-42ac-ffffc7947b4cf791"/>
+				<C Type="OutputRef" V="175" U="ae07f6d0-7920-bb22-ffffc7947b4cf791" Title="R1.01.X1 LED Spot RGBW Tree" Ref="215143ae-0251-a353-ffffc7947b4cf791" LinkRefType="175" Nio="2" WF="18432" Analog="true">
+					<Co K="AI" U="199c97b7-708b-d467-ffffc7947b4cf791" Nc="1">
+						<In Input="bb1e9484-7945-8d80-ffffc7947b4cf791"/>
+					</Co>
+					<Co K="AQ" U="e657e1ae-0e12-4630-ffffc7947b4cf791"/>
+				</C>
+			</C>
+		</C>
+	</C>
+	<C Type="LightController2" V="175" U="df31954f-b2fe-a6a7-ffffc7947b4cf791" Title="R1.01 Lighting" Px="7680" Py="1728" Px2="10368" Py2="3768" Cl="254,229,2" WF="1048576" Nio="71" NameAI0="X1 Ceiling Spot" CapAI0="31" PresM0="65535" COName="1">
+		<IoData Pr="951cbcf8-59b8-1a80-ffff000000000000"/>
+		<Co K="I1" U="b356cb91-a342-2739-ffffc7947b4cf791"/>
+		<Co K="I2" U="7dd8153d-518b-de13-ffffc7947b4cf791"/>
+		<Co K="I3" U="b3af1182-177d-70a3-ffffc7947b4cf791"/>
+		<Co K="I4" U="a287d425-a3be-3f93-ffffc7947b4cf791"/>
+		<Co K="InputTriggerUp" U="0f40192b-4b93-893f-ffffc7947b4cf791"/>
+		<Co K="InputTriggerDown" U="d4bbfd78-1cf3-049e-ffffc7947b4cf791"/>
+		<Co K="Select" U="5fd39034-3a4b-caa2-ffffc7947b4cf791"/>
+		<Co K="Reset" U="712ff7f5-b827-57b6-ffffc7947b4cf791"/>
+		<Co K="Sel1" U="d297ed58-060e-c93d-ffffc7947b4cf791"/>
+		<Co K="Sel2" U="1f7f87a2-9eaf-79bb-ffffc7947b4cf791"/>
+		<Co K="Sel3" U="79600284-d25c-93fa-ffffc7947b4cf791"/>
+		<Co K="Sel4" U="233536db-0b7c-b99d-ffffc7947b4cf791"/>
+		<Co K="Sel5" U="3ec2adf5-e09d-3a17-ffffc7947b4cf791"/>
+		<Co K="Sel6" U="612545f9-e18d-c4ce-ffffc7947b4cf791"/>
+		<Co K="Sel7" U="d0b34c07-d687-8a95-ffffc7947b4cf791"/>
+		<Co K="Sel8" U="291842e5-a64e-d63f-ffffc7947b4cf791"/>
+		<Co K="EnMove" U="985ea783-9b8c-a84f-ffffc7947b4cf791"/>
+		<Co K="Move" U="a577253b-3cf3-f68b-ffffc7947b4cf791"/>
+		<Co K="On" U="197eba81-b88a-2138-ffffc7947b4cf791"/>
+		<Co K="Alarm" U="140b3753-dfd2-f8ea-ffffc7947b4cf791"/>
+		<Co K="AlarmClock" U="d3c65520-a070-315a-ffffc7947b4cf791"/>
+		<Co K="Brightness" U="12e3743b-a8f0-96bf-ffffc7947b4cf791"/>
+		<Co K="InputDisable" U="be5b2930-3c26-1b3e-ffffc7947b4cf791"/>
+		<Co K="Presence" U="8c4f4a5f-aa4b-565e-ffffc7947b4cf791"/>
+		<Co K="RtD" U="f1299383-3ecd-00e7-ffffc7947b4cf791"/>
+		<Co K="MasterBr" U="3b9af420-f5e0-17cf-ffffc7947b4cf791"/>
+		<Co K="BrightnessLimit" U="81beae7a-7161-ce8c-ffffc7947b4cf791" Def="30"/>
+		<Co K="Remanence" U="89d4e4a4-d0a9-e217-ffffc7947b4cf791"/>
+		<Co K="MoveOn" U="161db66c-aec1-1bb2-ffffc7947b4cf791" Def="300"/>
+		<Co K="MoveIgnore" U="05e5ecb7-cfa5-1c00-ffffc7947b4cf791" Def="300"/>
+		<Co K="Step" U="36f9fb0e-29f7-657d-ffffc7947b4cf791" Def="2"/>
+		<Co K="Steptime" U="f287da5c-1c31-704a-ffffc7947b4cf791" Def="0.2"/>
+		<Co K="Min" U="4fc9f1ec-c0ab-9d28-ffffc7947b4cf791"/>
+		<Co K="Max" U="b851121d-ba5d-4639-ffffc7947b4cf791" Def="100"/>
+		<Co K="Wrap" U="ba8ab6c7-b30e-dbd2-ffffc7947b4cf791"/>
+		<Co K="NoLast" U="e00c7675-66cf-ad7d-ffffc7947b4cf791"/>
+		<Co K="MoveScene" U="5955bbef-5cb6-d1c4-ffffc7947b4cf791"/>
+		<Co K="MaxP" U="78dcaac5-4948-6b0c-ffffc7947b4cf791" Def="0.35"/>
+		<Co K="MoveTimeout" U="8c782994-74aa-79a7-ffffc7947b4cf791" Def="3600"/>
+		<Co K="RGBalt" U="e9229d42-e5fe-5260-ffffc7947b4cf791"/>
+		<Co K="SceneMixTime" U="a18ef250-4174-2fd0-ffffc7947b4cf791" Def="1"/>
+		<Co K="FadingTime" U="74519f16-7986-7e8f-ffffc7947b4cf791" Def="1"/>
+		<Co K="AlarmClockPeriod" U="1371920b-3492-5af1-ffffc7947b4cf791" Def="3"/>
+		<Co K="DayMinTemp" U="6b7472ee-f28a-9752-ffffc7947b4cf791" Def="2700"/>
+		<Co K="DayMaxTemp" U="977f8e7f-ab99-212f-ffffc7947b4cf791" Def="6500"/>
+		<Co K="AlarmPeriod" U="dc6ab72f-db96-a639-ffffc7947b4cf791" Def="4"/>
+		<Co K="AlarmBrightness" U="b385222a-e6a3-f8c7-ffffc7947b4cf791" Def="50"/>
+		<Co K="OutputAPI" U="d8b1fefc-ee68-3528-ffffc7947b4cf791"/>
+		<Co K="AQ1" U="bb1e9484-7945-8d80-ffffc7947b4cf791"/>
+		<Co K="AQ2" U="c6672b50-c473-b879-ffffc7947b4cf791"/>
+		<Co K="AQ3" U="87526b2b-83f6-5c60-ffffc7947b4cf791"/>
+		<Co K="AQ4" U="ac915167-0f1a-432e-ffffc7947b4cf791"/>
+		<Co K="AQ5" U="a54d71f0-7850-99ad-ffffc7947b4cf791"/>
+		<Co K="AQ6" U="ba22ab3a-b0da-7ff9-ffffc7947b4cf791"/>
+		<Co K="AQ7" U="4a41470f-88d3-5191-ffffc7947b4cf791"/>
+		<Co K="AQ8" U="fdcbf11c-40ab-c65b-ffffc7947b4cf791"/>
+		<Co K="AQ9" U="41fd1234-42d0-f801-ffffc7947b4cf791"/>
+		<Co K="AQ10" U="1a6fcf3f-4202-61fd-ffffc7947b4cf791"/>
+		<Co K="AQ11" U="09088844-1c47-0199-ffffc7947b4cf791"/>
+		<Co K="AQ12" U="a635c6ef-4000-5ec1-ffffc7947b4cf791"/>
+		<Co K="AQ13" U="bb616b6a-d297-dc7a-ffffc7947b4cf791"/>
+		<Co K="AQ14" U="4e8cdcc7-9279-1160-ffffc7947b4cf791"/>
+		<Co K="AQ15" U="bd4939b5-36fd-3d3e-ffffc7947b4cf791"/>
+		<Co K="AQ16" U="f4a7167f-2740-2779-ffffc7947b4cf791"/>
+		<Co K="AQ17" U="c2b41a96-b26f-b993-ffffc7947b4cf791"/>
+		<Co K="AQ18" U="0b9d2241-9cf4-b494-ffffc7947b4cf791"/>
+		<Co K="AQ19" U="0f476602-4504-b2aa-ffffc7947b4cf791"/>
+		<Co K="AQ20" U="4ad462a8-12b5-c259-ffffc7947b4cf791"/>
+		<Co K="Scene" U="521bb479-a2d1-eccf-ffffc7947b4cf791"/>
+		<Co K="OutputReset" U="166013c6-ff3d-a858-ffffc7947b4cf791"/>
+		<Co K="OutputResetAll" U="5e5b339a-0cc3-6eca-ffffc7947b4cf791"/>
+	</C>
+</ControlList>
