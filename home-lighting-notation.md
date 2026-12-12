@@ -28,11 +28,12 @@ The notation follows the way an electrician thinks — **position → gang → w
 
 | Token | Meaning | Notes |
 |-------|---------|-------|
-| `R`   | Room | e.g. `R1`, or use the plan's room number `R1.04` |
+| `R`   | Room | e.g. `R1`, or use the plan's room number `R1.04`. A letter suffix splits one plan room into zones, e.g. `R1.04` living area and `R1.04K` kitchen area of the same open-plan room |
 | `T`   | Terrace / exterior area | An area that holds fixtures but usually no local plate, e.g. `T1.01` |
 | `S`   | Switch position (plate) at one wall location | `S1`, `S2` …; may hold several gangs |
 | `L`   | Light (any luminaire) | `L1`, `L2` … |
 | `X`   | Ceiling light | A specific kind of `L`; use `X` when it matters |
+| `W`   | Wall light | A specific kind of `L`, e.g. terrace indication lights `T1.01.W1` |
 
 - **Areas** are rooms (`R…`) or other zones (`T…` terrace/exterior; extensible, e.g.
   `G` garage, `P` porch). Every fixture and plate belongs to exactly one area, and its
@@ -159,8 +160,8 @@ fixtures :=
 
 fixture := ref [ ~ ] [ ° [ ( cctLow - cctHigh ) ] ]   # ~ = dimmed; ° = tunable white (optional kelvin range)
 
-ref     := [ AreaId . ] Token         # Token = L<n> | X<n> | S<n> ; AreaId prefix only when foreign
-AreaId  := R<n> | T<n> | …             # room, terrace/exterior, or other declared zone
+ref     := [ AreaId . ] Token         # Token = L<n> | X<n> | W<n> | S<n> ; AreaId prefix only when foreign
+AreaId  := R<n>[<zone>] | T<n> | …     # room (optional zone letter, e.g. R1.04K), terrace/exterior, or other declared zone
 height  := N | T               # N = normal (default, omit), T = side-table
 ```
 
@@ -228,14 +229,15 @@ The `T1.01 : ( … )` line declares the terrace fixtures (inventory only, no loc
   or break onto indented lines for readability.
 - `S` is a **switch position (plate)**; `|` adds a **gang** (another switch on that
   plate); `==` adds a **way** (control from another position). Position → gang → way.
-- Use `X` for ceiling lights and `L` for everything else (wall, pendant, strip,
-  reading light) so the ceiling grid is easy to scan.
+- Use `X` for ceiling lights, `W` for wall lights where it helps, and `L` for
+  everything else (pendant, strip, reading light) so the ceiling grid is easy to scan.
 - Prefer `+` / `|` over prose — they remove the "and/or" ambiguity.
 - If a real plate mixes grouped and separate gangs, split into statements:
   `S1.1(X1 + X2)` (one gang runs two ceiling lights together) and
   `S1.2(L1)` (second gang runs a reading light).
 - Map room numbers to the electrical drawing (`D.1.4.3.2.`) so the notation and
-  the permit plan stay in sync: `R1.04` = open living/kitchen, etc.
+  the permit plan stay in sync: `R1.04` = open living/kitchen (zones `R1.04` living,
+  `R1.04K` kitchen), etc.
 
 ## 7. Relation to industry convention
 
