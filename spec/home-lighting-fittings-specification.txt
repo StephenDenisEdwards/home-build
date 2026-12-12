@@ -33,6 +33,7 @@ F    | Kama Lights | KL-SD-D113-30W-BK | CV24-TW   | 24V DC  | 2000-6000 | Surfa
 G    | Kama Lights | KL-PL-L1200-UAD-120W-WH | CV24-TW   | 24V DC  | 2000-6000 | Pendant light Dual White L1200 Up & Down 120W, white, 1200x25x75 mm, IP20, 120°, CRI>90. Kama says up and down can be controlled independently, but shows only one 3-wire feed: check before sizing dimmers (2 or 4 channels). 3944 lm at 2000K, 5109 lm at 6000K, 9491 lm both channels full | https://www.kamaelektro.cz/en/pendant-lights/pendant-light-24v-dual-white-up-down-l1200/?variantId=56723 | images/KL-PL-L1200-UAD-120W-WH.jpg
 H    | Kama Lights | KL-PS-ARA-12W-WH  | CV24-TW   | 24V DC  | 2000-6000 | Pendant light Dual White ARAGORN, white, ceiling canopy, Ø60x300 mm, 1.5 m cable, 12W, 60°, IP20, CRI>90. 439 lm at 2000K, 576 lm at 6000K, 1024 lm both | https://www.kamaelektro.cz/en/pendant-lights/pendant-light-24v-dual-white-aragorn/?variantId=31682 | images/KL-PS-ARA-12W-WH.jpg
 I    | Kama Lights | KL-WL100S-12W-BK  | CV24-TW   | 24V DC  | 2000-6000 | LED wall light Dual White WL100 12W IP65, black, cube 100x100x100 mm, adjustable beam 0-120°, indoor/outdoor, CRI>90. 226 lm at 2000K, 408 lm at 6000K, 631 lm both | https://www.kamaelektro.cz/en/wall-lights/led-wall-light-24v-dual-white-12w-ip65/?variantId=31598 | images/KL-WL100S-12W-BK.jpg
+J    | Kama Lights | KL-RD-D110-20W-WH | CV24-TW   | 24V DC  | 2000-6000 | Recessed downlight Dual White D110 20W IP65, white, Ø110x74 mm, cut-out Ø95 mm, 60°, CRI>90. 827 lm at 2000K, 1072 lm at 6000K, 1956 lm both. White only | https://www.kamaelektro.cz/en/downlights/downlight-24v-dual-white-d110-20w-ip65/ | images/KL-RD-D110-20W-WH.jpg
 
 
 # ===========================================================================
@@ -45,7 +46,7 @@ I    | Kama Lights | KL-WL100S-12W-BK  | CV24-TW   | 24V DC  | 2000-6000 | LED w
 R1.01.L1 = ?
 R1.01.L2 = ?
 R1.01.X1 = D
-R1.01.X2 = D
+R1.01.X2 = I
 
 # R1.02 Utility / Technical room
 R1.02.X1 = D
@@ -108,10 +109,10 @@ R1.11.X2 = C
 R1.11.X3 = C
 
 # T1.01 Terrace (exterior)   — needs an outdoor IP rating
-T1.01.X1 = ?
-T1.01.X2 = ?
-T1.01.X3 = ?
-T1.01.X4 = ?
-T1.01.X5 = ?
+T1.01.X1 = J
+T1.01.X2 = J
+T1.01.X3 = J
+T1.01.X4 = J
+T1.01.X5 = J
 T1.01.W1 = I
 T1.01.W2 = I
