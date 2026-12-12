@@ -23,10 +23,13 @@ SPEC = home-lighting-specification-raw-02.txt
 # ===========================================================================
 # 1. FITTING TYPES — one line per product
 # ===========================================================================
-TYPE | Brand  | Part number | Control   | Voltage | CCT (K)   | Description
-A    | Loxone |             | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling)
-B    | Loxone |             | CV24-RGBW | 24V DC  | 2700-6500 | LED strip on RGBW 24V Dimmer Tree
-C    |        |             |           |         |           |
+TYPE | Brand       | Part number       | Control   | Voltage | CCT (K)   | Description | Link | Image
+A    | Loxone      |                   | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling) | |
+B    | Loxone      |                   | CV24-RGBW | 24V DC  | 2700-6500 | LED strip on RGBW 24V Dimmer Tree | |
+C    | Kama Lights | KL-SD-D73-18W-WH  | CV24-TW   | 24V DC  | 2000-6000 | Surface Downlight Dual White D73 18W IP65, white, Ø73x108 mm, 1716 lm, 40°, CRI>90. Cover sold separately: KL-SD-D73-CUP-WH (white) | https://www.kamaelektro.cz/en/downlights/surface-downlight-24v-dual-white-d73-18w-ip65/?variantId=56436 | images/KL-SD-D73-18W-WH.jpg
+D    | Kama Lights | KL-SD-D113-30W-WH | CV24-TW   | 24V DC  | 2000-6000 | Surface Downlight Dual White D113 30W IP65, white, Ø113x136 mm, 2835 lm, 40°, CRI>90. Cover sold separately: KL-SD-D113-CUP-WH (white) | https://www.kamaelektro.cz/en/downlights/surface-downlight-24v-dual-white-d113-30w-ip65/?variantId=56691 | images/KL-SD-D113-30W-WH.jpg
+E    | Kama Lights | KL-SD-D73-18W-BK  | CV24-TW   | 24V DC  | 2000-6000 | Surface Downlight Dual White D73 18W IP65, black, Ø73x108 mm, 1716 lm, 40°, CRI>90. Cover sold separately: KL-SD-D73-CUP-BK (black) | https://www.kamaelektro.cz/en/downlights/surface-downlight-24v-dual-white-d73-18w-ip65/?variantId=56439 | images/KL-SD-D73-18W-BK.jpg
+F    | Kama Lights | KL-SD-D113-30W-BK | CV24-TW   | 24V DC  | 2000-6000 | Surface Downlight Dual White D113 30W IP65, black, Ø113x136 mm, 2835 lm, 40°, CRI>90. Cover sold separately: KL-SD-D113-CUP-BK (black) | https://www.kamaelektro.cz/en/downlights/surface-downlight-24v-dual-white-d113-30w-ip65/?variantId=56694 | images/KL-SD-D113-30W-BK.jpg
 
 
 # ===========================================================================

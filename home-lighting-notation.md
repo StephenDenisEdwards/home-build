@@ -291,10 +291,14 @@ switching file points back with `FITTINGS = …`, so each file names its partner
 ### 8.2 Fitting types — one line per product
 
 ```
-TYPE | Brand  | Part number | Control   | Voltage | CCT (K)   | Description
-A    | Loxone |             | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling)
-B    | Loxone |             | CV24-RGBW | 24V DC  | 2700-6500 | LED strip on RGBW 24V Dimmer Tree
+TYPE | Brand       | Part number      | Control   | Voltage | CCT (K)   | Description | Link | Image
+A    | Loxone      |                  | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling) | |
+C    | Kama Lights | KL-SD-D73-18W-WH | CV24-TW   | 24V DC  | 2000-6000 | Surface Downlight Dual White D73 18W IP65 | https://www.kamaelektro.cz/en/downlights/surface-downlight-24v-dual-white-d73-18w-ip65/?variantId=56436 | images/KL-SD-D73-18W-WH.jpg
 ```
+
+**Link** is the product page URL. **Image** is a product photo saved in
+`spec/images/`, named after the part number, with the path given relative to the
+spec file. Either can be left blank, and the description must not contain a `|`.
 
 **Control** says how the fitting is driven. It also fixes the dimmer channels and
 cabling the fitting needs:
