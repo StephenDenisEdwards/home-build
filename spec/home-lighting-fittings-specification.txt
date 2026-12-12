@@ -69,7 +69,7 @@ R1.04K.L1 = ?
 R1.04K.L2 = ?
 R1.04K.X1 = ?
 R1.04K.X2 = ?
-R1.04K.X3 = G
+R1.04K.X3 = G   # ~60 W on one dimmer output (limit ~50 W): cap max brightness at 80% in Loxone Config
 
 # R1.05 Pantry
 R1.05.X1 = D
