@@ -1,3 +1,9 @@
+# Home lighting — switching specification
+# Lines starting with # are comments.
+
+# FITTINGS = the fitting schedule that assigns a product to each fitting ID below
+FITTINGS = home-lighting-fittings-specification.txt
+
 R1.01 | Entrance hall and porch | S1(L1~°(2700-6500) + L2~°(2700-6500) + X1~°(2700-6500) | X2~°(2700-6500)), S2 == S1, S3 == S1
 R1.02 | Utility / Technical room | S1(X1)
 R1.03 | Entrance-hall bathroom | S1(X1~°(2700-6500) + L1~°(2700-6500))

@@ -3,6 +3,15 @@
 A compact, text-based notation for describing how **switch positions** control
 **lights** in each **room**. Use it to plan and document lighting circuits before wiring.
 
+The design is held in **two linked files** in `spec\`:
+
+| File | Says | Header link |
+|------|------|-------------|
+| `home-lighting-specification-raw-02.txt` | **Switching** — which switch drives which fitting (this notation) | `FITTINGS = …` |
+| `home-lighting-fittings-specification.txt` | **Fittings** — which product each fitting is (brand, part number, control type); see §8 | `SPEC = …` |
+
+Both files use the same fitting IDs (e.g. `R1.04.X3`), so they join on that ID.
+
 ### Terminology (electrician's model)
 
 The notation follows the way an electrician thinks — **position → gang → way**:
@@ -133,6 +142,9 @@ Rules:
 ## 3. Grammar
 
 ```
+# comment                                   # any line starting with # is ignored
+FITTINGS = <file>                           # header: the linked fittings specification (§8)
+
 R<n> : <statement> [, <statement> ...]     # a room, one or more statements
 A<id> : ( fixtures )                        # an area inventory (fixtures it owns, no local plate)
 
@@ -250,8 +262,69 @@ Mapping to this notation:
 | Dimmer | `DIM` / dimmer symbol | `~` |
 | Tunable white (CCT) | `CCT` / `TW` note, colour-temp schedule | `°` (`(low-high)` K) |
 | Mounting height | dimension note / mounting schedule | `@N` / `@T` |
+| Which product each light is | luminaire schedule (Type A, B, C…) | fittings specification (§8) |
 
 **In practice:** hand this notation over **together with the floor plan**
 (`D.1.4.3.2.`). Electricians expect the letters/symbols *on the drawing*; this document
 then reads as the legend/schedule behind them. Terminology used here — **position →
 gang → way** — matches standard trade language.
+
+## 8. Fittings specification
+
+The switching notation says **what** each fitting does. The fittings specification
+(`spec\home-lighting-fittings-specification.txt`) says **which product** it is. It follows
+the electrician's **luminaire schedule**: products are given a short **type code**
+(`A`, `B`, `C`…), and each fitting is assigned a type. Changing a product then means
+editing one line.
+
+The file has three parts.
+
+### 8.1 Header
+
+```
+SPEC = home-lighting-specification-raw-02.txt
+```
+
+`SPEC` names the switching specification whose fitting IDs this file assigns. The
+switching file points back with `FITTINGS = …`, so each file names its partner.
+
+### 8.2 Fitting types — one line per product
+
+```
+TYPE | Brand  | Part number | Control   | Voltage | CCT (K)   | Description
+A    | Loxone |             | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling)
+B    | Loxone |             | CV24-RGBW | 24V DC  | 2700-6500 | LED strip on RGBW 24V Dimmer Tree
+```
+
+**Control** says how the fitting is driven. It also fixes the dimmer channels and
+cabling the fitting needs:
+
+| Code | Meaning | Channels |
+|------|---------|:---:|
+| `TREE-RGBW` | Loxone Tree device with its own address (e.g. LED Spot RGBW Tree) | own device |
+| `CV24-TW` | Passive 24 V tunable white on a central dimmer | 2 |
+| `CV24-RGBW` | Passive 24 V RGBW on a central dimmer | 4 |
+| `CV24-DIM` | Passive 24 V single colour on a central dimmer | 1 |
+| `DALI-DT8` | DALI tunable white | 1 address |
+| `MAINS-DIM` | Ordinary 230 V dimmable fitting | — |
+| `MAINS-ONOFF` | Ordinary 230 V on/off fitting | — |
+
+### 8.3 Fitting assignments — fitting = type
+
+```
+R1.01.X1 = A          # one fitting
+R1.07.*  = B          # room default: every fitting in R1.07 is type B…
+R1.07.L3 = A          # …except this one
+T1.01.X1 = ?          # not decided yet
+```
+
+Rules:
+
+- **Always fully qualified.** Fitting IDs carry their area (`R1.01.X1`), because this file
+  covers every area at once.
+- **A specific line beats a room default.** `R1.07.L3 = A` overrides `R1.07.* = B`.
+- **`?` means not decided.** Every fitting in the switching spec should appear here, even
+  if only as `?`.
+- **Keep it consistent with the switching spec.** A fitting marked `~°` (dimmed, tunable)
+  needs a control type that can do that, e.g. `CV24-TW`, `CV24-RGBW` or `DALI-DT8`, not
+  `MAINS-ONOFF`.
