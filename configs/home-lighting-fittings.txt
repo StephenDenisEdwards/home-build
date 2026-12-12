@@ -1,0 +1,102 @@
+# Home lighting — fitting schedule
+# Lines starting with # are comments.
+
+# ===========================================================================
+# 0. HEADER
+#    SPEC = the switching spec whose fitting IDs this file assigns
+# ===========================================================================
+SPEC = home-lighting-specification-raw-02.txt
+
+
+# ---------------------------------------------------------------------------
+# CONTROL TYPE CODES
+#   TREE-RGBW    Loxone Tree device with its own address (e.g. LED Spot RGBW Tree)
+#   CV24-TW      Passive 24 V tunable white on a central dimmer (2 channels)
+#   CV24-RGBW    Passive 24 V RGBW on a central dimmer (4 channels)
+#   CV24-DIM     Passive 24 V single colour on a central dimmer (1 channel)
+#   DALI-DT8     DALI tunable white
+#   MAINS-DIM    Ordinary 230 V dimmable fitting
+#   MAINS-ONOFF  Ordinary 230 V on/off fitting
+# ---------------------------------------------------------------------------
+
+
+# ===========================================================================
+# 1. FITTING TYPES — one line per product
+# ===========================================================================
+TYPE | Brand  | Part number | Control   | Voltage | CCT (K)   | Description
+A    | Loxone |             | TREE-RGBW | 24V DC  | 2700-6500 | LED Spot RGBW Tree (ceiling)
+B    | Loxone |             | CV24-RGBW | 24V DC  | 2700-6500 | LED strip on RGBW 24V Dimmer Tree
+C    |        |             |           |         |           |
+
+
+# ===========================================================================
+# 2. FITTING ASSIGNMENTS — fitting = TYPE
+#    ?  = not decided yet
+#    Room default allowed: R1.07.* = B  (then list only the exceptions)
+# ===========================================================================
+
+# R1.01 Entrance hall and porch   (types taken from configs\home-lighting.Loxone)
+R1.01.L1 = B
+R1.01.L2 = B
+R1.01.X1 = A
+R1.01.X2 = A
+
+# R1.02 Utility / Technical room
+R1.02.X1 = ?
+
+# R1.03 Entrance-hall bathroom
+R1.03.X1 = ?
+R1.03.L1 = ?
+
+# R1.04 Main room — Living area
+R1.04.X1 = ?
+R1.04.X2 = ?
+R1.04.L3 = ?
+
+# R1.04 Main room — Kitchen area
+R1.04.L1 = ?
+R1.04.L2 = ?
+R1.04.X3 = ?
+R1.04.X4 = ?
+R1.04.X5 = ?
+
+# R1.05 Pantry
+R1.05.X1 = ?
+
+# R1.06 Steve's Bedroom
+R1.06.L1 = ?
+R1.06.X1 = ?
+
+# R1.07 Main Bathroom
+R1.07.L1 = ?
+R1.07.L2 = ?
+R1.07.L3 = ?
+R1.07.X1 = ?
+R1.07.X2 = ?
+R1.07.X3 = ?
+
+# R1.08 Oliver's Bedroom
+R1.08.L1 = ?
+R1.08.X1 = ?
+
+# R1.09 Markéta's Bedroom
+R1.09.X1 = ?
+R1.09.X2 = ?
+R1.09.X3 = ?
+R1.09.X4 = ?
+R1.09.L1 = ?
+
+# R1.10 Wardrobe Room
+R1.10.L1 = ?
+R1.10.L2 = ?
+R1.10.X1 = ?
+
+# R1.11 Bedroom Hallway
+R1.11.X1 = ?
+
+# T1.01 Terrace (exterior)   — needs an outdoor IP rating
+T1.01.X1 = ?
+T1.01.X2 = ?
+T1.01.X3 = ?
+T1.01.X4 = ?
+T1.01.X5 = ?
