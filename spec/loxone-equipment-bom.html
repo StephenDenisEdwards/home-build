@@ -1,0 +1,453 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Loxone equipment BOM</title><style>body{font-family:Segoe UI,sans-serif;max-width:1100px;margin:2em auto;padding:0 1em}table{border-collapse:collapse;margin:1em 0}th,td{border:1px solid #ccc;padding:4px 8px;vertical-align:middle}th{background:#f3f3f3}code{font-size:90%}</style></head><body><h1>Loxone equipment — bill of materials (lighting and blinds)</h1>
+<p>For the current <a href="home-lighting-specification.txt">lighting specification</a>. Covers control and power
+equipment in the cabinet, the wall switches and the relays for the 10 external Venetian blinds. The light fittings themselves are in
+<a href="home-lighting-bom.md">home-lighting-bom.md</a>. Cable is already installed and is not included.</p>
+<p>Loxone prices are from shop.loxone.com (EUR, checked 2026-12-12). Non-Loxone prices are typical
+street prices. VAT is added at 21 %.</p>
+<h2>Already owned</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Qty</th>
+<th>Part no.</th>
+<th>Item</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>100335</td>
+<td>Loxone Miniserver (8 relay outputs)</td>
+<td>Controls everything. Its 2 Tree branches take all 29 Tree devices below, so no Tree Extension is needed. Relays Q1–Q6 run blinds B8–B10.</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td>100038</td>
+<td>Relay Extension (14 relay outputs)</td>
+<td>Blinds B1–B7. No lighting on relays.</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td>—</td>
+<td>Small 24 V PSU</td>
+<td>Powers the Miniserver and the Tree bus (Touch switches and dimmer electronics). Not for the lights.</td>
+</tr>
+</tbody>
+</table>
+<h2>To buy</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Qty</th>
+<th>Brand</th>
+<th>Part no.</th>
+<th>Item</th>
+<th style="text-align: right;">Unit € ex VAT</th>
+<th style="text-align: right;">Total € ex VAT</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">11</td>
+<td>Loxone</td>
+<td>100239</td>
+<td>RGBW 24V Dimmer Tree (10 needed + 1 spare)</td>
+<td style="text-align: right;">78.86</td>
+<td style="text-align: right;">867.46</td>
+<td><a href="https://shop.loxone.com/enen/product/100239-rgbw-24-dimmer-tree">shop</a></td>
+</tr>
+<tr>
+<td style="text-align: right;">18</td>
+<td>Loxone</td>
+<td>100221</td>
+<td>Touch Tree, white</td>
+<td style="text-align: right;">90.84</td>
+<td style="text-align: right;">1,635.12</td>
+<td><a href="https://shop.loxone.com/enen/product/100221-touch-tree-white">shop</a></td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>Mean Well</td>
+<td>HDR-150-24</td>
+<td>24 V DC 150 W modular DIN-rail power supply (6 modules), for the lights. <strong>Ordered</strong> (eshop-meanwell.cz order 5391, 666 Kč ex VAT each)</td>
+<td style="text-align: right;">~26.50</td>
+<td style="text-align: right;">~133</td>
+<td><a href="https://www.eshop-meanwell.cz/hdr-150-24-mean-well-zdroj-na-din-127w-24v/">eshop-meanwell.cz</a></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>any</td>
+<td>C10 1P MCB</td>
+<td>Breakers for the supplies: 2 + 2 + 1 (C curve for start-up surge)</td>
+<td style="text-align: right;">~7</td>
+<td style="text-align: right;">~21</td>
+<td></td>
+</tr>
+<tr>
+<td style="text-align: right;"></td>
+<td></td>
+<td></td>
+<td><strong>Total ex VAT</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>~2,660</strong></td>
+<td></td>
+</tr>
+<tr>
+<td style="text-align: right;"></td>
+<td></td>
+<td></td>
+<td><strong>Total inc. 21 % VAT</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>~3,220</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Optional:</p>
+<table>
+<thead>
+<tr>
+<th>Part no.</th>
+<th>Item</th>
+<th style="text-align: right;">€ ex VAT</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>000321</td>
+<td>Frame Touch, white (spare)</td>
+<td style="text-align: right;">5.00</td>
+<td>Only if replacing a frame. Or use a 55 × 55 mm range (Gira, Jung, Berker) to share a frame with sockets — see <a href="../touch-tree-socket-combination-panels.md">touch-tree-socket-combination-panels.md</a>.</td>
+</tr>
+<tr>
+<td>100218</td>
+<td>Tree Extension</td>
+<td style="text-align: right;">108.61</td>
+<td>Only if cable routing needs more than 2 Tree branches.</td>
+</tr>
+</tbody>
+</table>
+<h2>Why these quantities</h2>
+<ul>
+<li><strong>Dimmers:</strong> 20 light groups (gangs), all on dimmers. Each dimmer runs 2 tunable-white groups
+  (outputs 1+2 and 3+4), so 10 dimmers, plus 1 spare for the lights not yet chosen.</li>
+<li><strong>Touch switches:</strong> one per switch position, 18 in total
+  (R1.01 ×3, R1.04 ×2, R1.06 ×2, R1.09 ×2, R1.11 ×2, and one each in R1.02, R1.03,
+  R1.04K, R1.05, R1.07, R1.08, R1.10).</li>
+<li><strong>Power supplies:</strong> expected load ≈ 550 W once every light is chosen; 5 × 150 W = 750 W,
+  leaving headroom for LED strips. Modular (breaker-shaped) supplies are needed because
+  the cabinet is a domestic board with a front cover: an NDR-480 (128.5 mm deep) will not fit.</li>
+</ul>
+<h2>Cabinet layout</h2>
+<p>Eaton BF-O-5/120-C surface board: 5 rows × 24 modules (120), internal depth 131 mm, front cover with cut-outs.</p>
+<table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Contents</th>
+<th style="text-align: right;">Modules</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4 × HDR-150-24 power supplies</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Miniserver (9) + Relay Extension (9) + 5th HDR-150-24 (6)</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>3</td>
+<td>11 × RGBW 24V Dimmer Tree (2 each)</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3 × C10 MCB</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Spare</td>
+<td style="text-align: right;">24</td>
+</tr>
+</tbody>
+</table>
+<h2>Dimmer allocation</h2>
+<p>Each output pair is one "Smart Tunable White" actuator in Loxone Config, limited to about 50 W
+(2.1 A per channel at 24 V). Loads are estimates (about half each fitting's rated watts).</p>
+<table>
+<thead>
+<tr>
+<th>Dimmer</th>
+<th>Outputs</th>
+<th>Group</th>
+<th>Fittings</th>
+<th style="text-align: right;">Est. W</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>1+2</td>
+<td>R1.01 gang 1</td>
+<td>L1, L2, X1</td>
+<td style="text-align: right;">15 + ?</td>
+<td>L1, L2 not chosen</td>
+</tr>
+<tr>
+<td>D1</td>
+<td>3+4</td>
+<td>R1.01 gang 2</td>
+<td>X2 (entrance wall light)</td>
+<td style="text-align: right;">6</td>
+<td></td>
+</tr>
+<tr>
+<td>D2</td>
+<td>1+2</td>
+<td>R1.03</td>
+<td>X1, L1</td>
+<td style="text-align: right;">15 + ?</td>
+<td>L1 not chosen</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>3+4</td>
+<td>R1.04 living</td>
+<td>X1–X6</td>
+<td style="text-align: right;">54</td>
+<td>Cap at 90 % or measure</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>1+2</td>
+<td>R1.04</td>
+<td>L3</td>
+<td style="text-align: right;">?</td>
+<td>Not chosen</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>3+4</td>
+<td>T1.01 terrace</td>
+<td>X1–X5</td>
+<td style="text-align: right;">50</td>
+<td>At the limit: cap at 90 % or measure</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>1+2</td>
+<td>T1.01 terrace</td>
+<td>W1, W2</td>
+<td style="text-align: right;">12</td>
+<td></td>
+</tr>
+<tr>
+<td>D4</td>
+<td>3+4</td>
+<td>R1.04K gang 1</td>
+<td>L1, L2</td>
+<td style="text-align: right;">?</td>
+<td>Not chosen</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>1+2</td>
+<td>R1.04K gang 2</td>
+<td>X1, X2</td>
+<td style="text-align: right;">?</td>
+<td>Not chosen</td>
+</tr>
+<tr>
+<td>D5</td>
+<td>3+4</td>
+<td>R1.04K gang 3</td>
+<td>X3 (L1200 pendant)</td>
+<td style="text-align: right;">60</td>
+<td>Cap at 80 %</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>1+2</td>
+<td>R1.06</td>
+<td>L1, X1</td>
+<td style="text-align: right;">15 + ?</td>
+<td>L1 not chosen</td>
+</tr>
+<tr>
+<td>D6</td>
+<td>3+4</td>
+<td>R1.07 gang 1</td>
+<td>L1, L2, L3</td>
+<td style="text-align: right;">33</td>
+<td></td>
+</tr>
+<tr>
+<td>D7</td>
+<td>1+2</td>
+<td>R1.07 gang 2</td>
+<td>X1, X2, X3</td>
+<td style="text-align: right;">?</td>
+<td>Not chosen</td>
+</tr>
+<tr>
+<td>D7</td>
+<td>3+4</td>
+<td>R1.08</td>
+<td>L1–L4</td>
+<td style="text-align: right;">36</td>
+<td></td>
+</tr>
+<tr>
+<td>D8</td>
+<td>1+2</td>
+<td>R1.09 gang 1</td>
+<td>X3, X4, L1</td>
+<td style="text-align: right;">18 + ?</td>
+<td>L1 not chosen</td>
+</tr>
+<tr>
+<td>D8</td>
+<td>3+4</td>
+<td>R1.09 gang 2</td>
+<td>X1, X2 (pendants)</td>
+<td style="text-align: right;">12</td>
+<td></td>
+</tr>
+<tr>
+<td>D9</td>
+<td>1+2</td>
+<td>R1.10</td>
+<td>L1, X1</td>
+<td style="text-align: right;">15 + ?</td>
+<td>X1 not chosen</td>
+</tr>
+<tr>
+<td>D9</td>
+<td>3+4</td>
+<td>R1.11</td>
+<td>X1–X3</td>
+<td style="text-align: right;">27</td>
+<td></td>
+</tr>
+<tr>
+<td>D10</td>
+<td>1+2</td>
+<td>R1.02</td>
+<td>X1</td>
+<td style="text-align: right;">15</td>
+<td></td>
+</tr>
+<tr>
+<td>D10</td>
+<td>3+4</td>
+<td>R1.05</td>
+<td>X1</td>
+<td style="text-align: right;">15</td>
+<td></td>
+</tr>
+<tr>
+<td>D11</td>
+<td>—</td>
+<td>spare</td>
+<td></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Blinds</h2>
+<p>10 motorised external Venetian blinds, each on a pair of relays (up, down). Nothing extra to buy:
+20 outputs needed, 22 available (14 on the Relay Extension, 8 on the Miniserver).</p>
+<table>
+<thead>
+<tr>
+<th>Blind</th>
+<th>Relay device</th>
+<th>Up</th>
+<th>Down</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>Relay Extension</td>
+<td>Q1</td>
+<td>Q2</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>Relay Extension</td>
+<td>Q3</td>
+<td>Q4</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>Relay Extension</td>
+<td>Q5</td>
+<td>Q6</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>Relay Extension</td>
+<td>Q7</td>
+<td>Q8</td>
+</tr>
+<tr>
+<td>B5</td>
+<td>Relay Extension</td>
+<td>Q9</td>
+<td>Q10</td>
+</tr>
+<tr>
+<td>B6</td>
+<td>Relay Extension</td>
+<td>Q11</td>
+<td>Q12</td>
+</tr>
+<tr>
+<td>B7</td>
+<td>Relay Extension</td>
+<td>Q13</td>
+<td>Q14</td>
+</tr>
+<tr>
+<td>B8</td>
+<td>Miniserver</td>
+<td>Q1</td>
+<td>Q2</td>
+</tr>
+<tr>
+<td>B9</td>
+<td>Miniserver</td>
+<td>Q3</td>
+<td>Q4</td>
+</tr>
+<tr>
+<td>B10</td>
+<td>Miniserver</td>
+<td>Q5</td>
+<td>Q6</td>
+</tr>
+<tr>
+<td>spare</td>
+<td>Miniserver</td>
+<td>Q7</td>
+<td>Q8</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Assumes standard 230 V AC up/down motors. Radio (e.g. Somfy io) or bus (SMI) motors are controlled differently.</li>
+<li>In Loxone Config each blind is an Automatic Shading block. Never drive up and down at once.</li>
+<li>B1 is the existing R1.01 Blind 1 in the config (Relay Extension Q1/Q2). Rooms for B2–B10 still to be recorded.</li>
+<li>External Venetian blinds need wind protection: use the Loxone Weather Service or a wind sensor.</li>
+</ul></body></html>

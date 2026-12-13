@@ -1,6 +1,6 @@
 # 24 V DC Luminaire Cable Schedule
 
-Derived from `home-lighting-specification-raw.txt` (source of truth). Centralised Loxone design: every gang/zone is **one 24 V DC cable** home-run from the central cabinet; fittings joined by `+` in the spec share that cable and are **daisy-chained** (common + warm + cool). `|` in the spec starts a new independent cable.
+Derived from `spec/home-lighting-specification.txt` (source of truth). Centralised Loxone design: every gang/zone is **one 24 V DC cable** home-run from the central cabinet; fittings joined by `+` in the spec share that cable and are **daisy-chained** (common + warm + cool). `|` in the spec starts a new independent cable.
 
 **Cabinet location:** Cabinet (R1.05). **Total DC cables:** 19. **Total luminaires fed:** 40.
 

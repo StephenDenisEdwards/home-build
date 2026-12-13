@@ -540,7 +540,7 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="topo_legend" value="&lt;b&gt;Centralised Loxone — wiring topology&lt;/b&gt; All dimming is central (in the cabinet).  — orange/coloured: 24 V DC zone cable    one colour + one vertical lane per gang;    fittings joined by + share the cable    (daisy-chained: common + warm + cool) - - green: Loxone Tree bus, daisy-chained    through the switch positions (Touch)  Source of truth: home-lighting-specification-raw.txt 230 V mains stays inside the cabinet.  DC zone cables: 19  ·  fittings fed: 40 Switch positions on Tree: 19" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff8e1;strokeColor=#e8873a;strokeWidth=2;fontSize=10;spacing=6;" parent="lay_dc" vertex="1">
+                <mxCell id="topo_legend" value="&lt;b&gt;Centralised Loxone — wiring topology&lt;/b&gt; All dimming is central (in the cabinet).  — orange/coloured: 24 V DC zone cable    one colour + one vertical lane per gang;    fittings joined by + share the cable    (daisy-chained: common + warm + cool) - - green: Loxone Tree bus, daisy-chained    through the switch positions (Touch)  Source of truth: spec/home-lighting-specification.txt 230 V mains stays inside the cabinet.  DC zone cables: 19  ·  fittings fed: 40 Switch positions on Tree: 19" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff8e1;strokeColor=#e8873a;strokeWidth=2;fontSize=10;spacing=6;" parent="lay_dc" vertex="1">
                     <mxGeometry x="1251" y="520" width="280" height="230" as="geometry"/>
                 </mxCell>
                 <mxCell id="lay_tree" value="Loxone Tree bus (to switches)" parent="0"/>

@@ -4,7 +4,7 @@ Reference for editing `.Loxone` files in this repo. Derived from the master temp
 [`configs/home-lighting.003-relays.Loxone`](../configs/home-lighting.003-relays.Loxone)
 (room R1.01, 2026-11-23).
 
-> **Source of truth:** the configs in `configs\`. `home-lighting-specification-raw.txt` is
+> **Source of truth:** the configs in `configs\`. `spec/home-lighting-specification.txt` is
 > outdated and must not be used to judge the configs.
 >
 > **Status:** structures below are read from the real file. Items marked *(inferred)* are

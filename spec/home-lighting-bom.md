@@ -1,6 +1,6 @@
 # Home lighting — bill of materials (fittings)
 
-Generated from [home-lighting-fittings-specification.txt](home-lighting-fittings-specification.txt).
+Generated from [home-lighting-specification.txt](home-lighting-specification.txt).
 Prices are Kama Elektro list prices in EUR inc. VAT, checked 2026-12-12. Downlights C–F ship without a cover, so a cover is added per light.
 Lights still marked `?` in the spec are listed but not priced. Dimmers, power supplies and cabling are not included.
 

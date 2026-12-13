@@ -6,13 +6,13 @@
  * single 24 V DC cable (daisy-chained), `|` starts a new cable. Each run is
  * listed as   Cabinet -> <fitting> -> <fitting> -> ...
  *
- * Source of truth: home-lighting-specification-raw.txt
+ * Source of truth: spec/home-lighting-specification.txt
  *
  * Usage:  node tools/gen-cable-schedule.js [rawSpec] [outMd]
  */
 const fs = require('fs');
 
-const specPath = process.argv[2] || 'home-lighting-specification-raw.txt';
+const specPath = process.argv[2] || 'spec/home-lighting-specification.txt';
 const outFile  = process.argv[3] || 'lighting-cable-schedule.md';
 const CABINET  = 'Cabinet (R1.05)';
 

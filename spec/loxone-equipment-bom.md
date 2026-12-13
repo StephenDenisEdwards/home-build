@@ -1,8 +1,7 @@
-# Loxone equipment — bill of materials (lighting)
+# Loxone equipment — bill of materials (lighting and blinds)
 
-For the current [switching spec](home-lighting-specification-raw-02.txt) and
-[fitting schedule](home-lighting-fittings-specification.txt). Covers control and power
-equipment in the cabinet and the wall switches only. The light fittings themselves are in
+For the current [lighting specification](home-lighting-specification.txt). Covers control and power
+equipment in the cabinet, the wall switches and the relays for the 10 external Venetian blinds. The light fittings themselves are in
 [home-lighting-bom.md](home-lighting-bom.md). Cable is already installed and is not included.
 
 Loxone prices are from shop.loxone.com (EUR, checked 2026-12-12). Non-Loxone prices are typical
@@ -12,8 +11,8 @@ street prices. VAT is added at 21 %.
 
 | Qty | Part no. | Item | Use |
 |---:|---|---|---|
-| 1 | — | Loxone Miniserver | Controls everything. Its 2 Tree branches take all 29 Tree devices below, so no Tree Extension is needed. |
-| 1 | — | Relay Extension | Blinds only — no lighting on relays. |
+| 1 | 100335 | Loxone Miniserver (8 relay outputs) | Controls everything. Its 2 Tree branches take all 29 Tree devices below, so no Tree Extension is needed. Relays Q1–Q6 run blinds B8–B10. |
+| 1 | 100038 | Relay Extension (14 relay outputs) | Blinds B1–B7. No lighting on relays. |
 | 1 | — | Small 24 V PSU | Powers the Miniserver and the Tree bus (Touch switches and dimmer electronics). Not for the lights. |
 
 ## To buy
@@ -22,10 +21,10 @@ street prices. VAT is added at 21 %.
 |---:|---|---|---|---:|---:|---|
 | 11 | Loxone | 100239 | RGBW 24V Dimmer Tree (10 needed + 1 spare) | 78.86 | 867.46 | [shop](https://shop.loxone.com/enen/product/100239-rgbw-24-dimmer-tree) |
 | 18 | Loxone | 100221 | Touch Tree, white | 90.84 | 1,635.12 | [shop](https://shop.loxone.com/enen/product/100221-touch-tree-white) |
-| 2 | Mean Well | NDR-480-24 | 24 V DC 480 W DIN-rail power supply, for the lights | ~100 | ~200 | |
-| 2 | any | B10 1P MCB | Breaker for each 480 W supply | ~7 | ~14 | |
-| | | | **Total ex VAT** | | **~2,720** | |
-| | | | **Total inc. 21 % VAT** | | **~3,290** | |
+| 5 | Mean Well | HDR-150-24 | 24 V DC 150 W modular DIN-rail power supply (6 modules), for the lights. **Ordered** (eshop-meanwell.cz order 5391, 666 Kč ex VAT each) | ~26.50 | ~133 | [eshop-meanwell.cz](https://www.eshop-meanwell.cz/hdr-150-24-mean-well-zdroj-na-din-127w-24v/) |
+| 3 | any | C10 1P MCB | Breakers for the supplies: 2 + 2 + 1 (C curve for start-up surge) | ~7 | ~21 | |
+| | | | **Total ex VAT** | | **~2,660** | |
+| | | | **Total inc. 21 % VAT** | | **~3,220** | |
 
 Optional:
 
@@ -41,8 +40,21 @@ Optional:
 - **Touch switches:** one per switch position, 18 in total
   (R1.01 ×3, R1.04 ×2, R1.06 ×2, R1.09 ×2, R1.11 ×2, and one each in R1.02, R1.03,
   R1.04K, R1.05, R1.07, R1.08, R1.10).
-- **Power supplies:** expected load ≈ 550 W once every light is chosen. 2 × 480 W also covers
-  the worst case if Kama's wattages turn out to be per channel.
+- **Power supplies:** expected load ≈ 550 W once every light is chosen; 5 × 150 W = 750 W,
+  leaving headroom for LED strips. Modular (breaker-shaped) supplies are needed because
+  the cabinet is a domestic board with a front cover: an NDR-480 (128.5 mm deep) will not fit.
+
+## Cabinet layout
+
+Eaton BF-O-5/120-C surface board: 5 rows × 24 modules (120), internal depth 131 mm, front cover with cut-outs.
+
+| Row | Contents | Modules |
+|---|---|---:|
+| 1 | 4 × HDR-150-24 power supplies | 24 |
+| 2 | Miniserver (9) + Relay Extension (9) + 5th HDR-150-24 (6) | 24 |
+| 3 | 11 × RGBW 24V Dimmer Tree (2 each) | 22 |
+| 4 | 3 × C10 MCB | 3 |
+| 5 | Spare | 24 |
 
 ## Dimmer allocation
 
@@ -72,3 +84,27 @@ Each output pair is one "Smart Tunable White" actuator in Loxone Config, limited
 | D10 | 1+2 | R1.02 | X1 | 15 | |
 | D10 | 3+4 | R1.05 | X1 | 15 | |
 | D11 | — | spare | | | |
+
+## Blinds
+
+10 motorised external Venetian blinds, each on a pair of relays (up, down). Nothing extra to buy:
+20 outputs needed, 22 available (14 on the Relay Extension, 8 on the Miniserver).
+
+| Blind | Relay device | Up | Down |
+|---|---|---|---|
+| B1 | Relay Extension | Q1 | Q2 |
+| B2 | Relay Extension | Q3 | Q4 |
+| B3 | Relay Extension | Q5 | Q6 |
+| B4 | Relay Extension | Q7 | Q8 |
+| B5 | Relay Extension | Q9 | Q10 |
+| B6 | Relay Extension | Q11 | Q12 |
+| B7 | Relay Extension | Q13 | Q14 |
+| B8 | Miniserver | Q1 | Q2 |
+| B9 | Miniserver | Q3 | Q4 |
+| B10 | Miniserver | Q5 | Q6 |
+| spare | Miniserver | Q7 | Q8 |
+
+- Assumes standard 230 V AC up/down motors. Radio (e.g. Somfy io) or bus (SMI) motors are controlled differently.
+- In Loxone Config each blind is an Automatic Shading block. Never drive up and down at once.
+- B1 is the existing R1.01 Blind 1 in the config (Relay Extension Q1/Q2). Rooms for B2–B10 still to be recorded.
+- External Venetian blinds need wind protection: use the Loxone Weather Service or a wind sensor.

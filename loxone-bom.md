@@ -1,6 +1,6 @@
 # Loxone Bill of Materials — Lighting (tunable white, centralised 24 V)
 
-Derived from `home-lighting-specification-raw.txt` (source of truth). This documents a **Loxone**
+Derived from `spec/home-lighting-specification.txt` (source of truth). This documents a **Loxone**
 implementation in which **every light is tunable white** (brightness **and** colour
 temperature) and **all dimming is centralised**: the LED dimmers live in the central
 cabinet next to the Miniserver, and only **low-voltage 24 V DC** runs out to each fitting.

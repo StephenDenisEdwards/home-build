@@ -9,7 +9,7 @@
  *     fittings joined by `+` share the cable (daisy-chained), `|` = new cable
  *   - layer "Loxone Tree bus": daisy-chained Tree through the switches (Sn)
  *
- * Zones are read from home-lighting-specification-raw.txt (source of truth).
+ * Zones are read from spec/home-lighting-specification.txt (source of truth).
  * Topology: everything dims centrally; only low-voltage 24 V DC and the Tree
  * bus leave the cabinet.
  *
@@ -60,7 +60,7 @@ while ((m = vtxRe.exec(xml)) !== null) {
 // to fitting. `|` starts a new independent zone = a new cable. Mirror
 // clauses (Sn == Sm) and @T live OUTSIDE the parentheses and are ignored
 // here (they are extra switch positions, not extra DC zones).
-const specPath = 'home-lighting-specification-raw.txt';
+const specPath = 'spec/home-lighting-specification.txt';
 const specText = fs.readFileSync(specPath, 'utf8');
 
 function normToken(raw, lineArea) {
@@ -210,7 +210,7 @@ const legLines = [
   '- - green: Loxone Tree bus, daisy-chained',
   '   through the switch positions (Touch)',
   '',
-  'Source of truth: home-lighting-specification-raw.txt',
+  'Source of truth: spec/home-lighting-specification.txt',
   '230 V mains stays inside the cabinet.',
   '',
   'DC zone cables: ' + dcCables + '  ·  fittings fed: ' + dcLoads,

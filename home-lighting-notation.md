@@ -3,14 +3,15 @@
 A compact, text-based notation for describing how **switch positions** control
 **lights** in each **room**. Use it to plan and document lighting circuits before wiring.
 
-The design is held in **two linked files** in `spec\`:
+The design is held in **one file**, `spec\home-lighting-specification.txt`, in three sections:
 
-| File | Says | Header link |
-|------|------|-------------|
-| `home-lighting-specification-raw-02.txt` | **Switching** — which switch drives which fitting (this notation) | `FITTINGS = …` |
-| `home-lighting-fittings-specification.txt` | **Fittings** — which product each fitting is (brand, part number, control type); see §8 | `SPEC = …` |
+| Section | Says |
+|---------|------|
+| 1. Switching | Which switch drives which fitting (this notation) |
+| 2. Fitting types | The products used (brand, part number, control type); see §8 |
+| 3. Fitting assignments | Which product each fitting is; see §8 |
 
-Both files use the same fitting IDs (e.g. `R1.04.X3`), so they join on that ID.
+Sections 1 and 3 use the same fitting IDs (e.g. `R1.04.X3`), so they join on that ID.
 
 ### Terminology (electrician's model)
 
@@ -144,7 +145,6 @@ Rules:
 
 ```
 # comment                                   # any line starting with # is ignored
-FITTINGS = <file>                           # header: the linked fittings specification (§8)
 
 R<n> : <statement> [, <statement> ...]     # a room, one or more statements
 A<id> : ( fixtures )                        # an area inventory (fixtures it owns, no local plate)
@@ -273,24 +273,13 @@ gang → way** — matches standard trade language.
 
 ## 8. Fittings specification
 
-The switching notation says **what** each fitting does. The fittings specification
-(`spec\home-lighting-fittings-specification.txt`) says **which product** it is. It follows
+The switching notation says **what** each fitting does. Sections 2 and 3 of
+`spec\home-lighting-specification.txt` say **which product** it is. They follow
 the electrician's **luminaire schedule**: products are given a short **type code**
 (`A`, `B`, `C`…), and each fitting is assigned a type. Changing a product then means
 editing one line.
 
-The file has three parts.
-
-### 8.1 Header
-
-```
-SPEC = home-lighting-specification-raw-02.txt
-```
-
-`SPEC` names the switching specification whose fitting IDs this file assigns. The
-switching file points back with `FITTINGS = …`, so each file names its partner.
-
-### 8.2 Fitting types — one line per product
+### 8.1 Fitting types — one line per product
 
 ```
 TYPE | Brand       | Part number      | Control   | Voltage | CCT (K)   | Description | Link | Image
@@ -315,7 +304,7 @@ cabling the fitting needs:
 | `MAINS-DIM` | Ordinary 230 V dimmable fitting | — |
 | `MAINS-ONOFF` | Ordinary 230 V on/off fitting | — |
 
-### 8.3 Fitting assignments — fitting = type
+### 8.2 Fitting assignments — fitting = type
 
 ```
 R1.01.X1 = A          # one fitting
@@ -326,7 +315,7 @@ T1.01.X1 = ?          # not decided yet
 
 Rules:
 
-- **Always fully qualified.** Fitting IDs carry their area (`R1.01.X1`), because this file
+- **Always fully qualified.** Fitting IDs carry their area (`R1.01.X1`), because this section
   covers every area at once.
 - **A specific line beats a room default.** `R1.07.L3 = A` overrides `R1.07.* = B`.
 - **`?` means not decided.** Every fitting in the switching spec should appear here, even
