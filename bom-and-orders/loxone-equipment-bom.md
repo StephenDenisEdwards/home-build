@@ -1,6 +1,6 @@
 # Loxone equipment — bill of materials (lighting and blinds)
 
-For the current [lighting specification](home-lighting-specification.txt). Covers control and power
+For the current [lighting specification](../spec/home-lighting-specification.txt). Covers control and power
 equipment in the cabinet, the wall switches and the relays for the 10 external Venetian blinds. The light fittings themselves are in
 [home-lighting-bom.md](home-lighting-bom.md). Cable is already installed and is not included.
 
