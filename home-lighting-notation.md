@@ -29,7 +29,7 @@ The notation follows the way an electrician thinks — **position → gang → w
 
 | Token | Meaning | Notes |
 |-------|---------|-------|
-| `R`   | Room | e.g. `R1`, or use the plan's room number `R1.04`. A letter suffix splits one plan room into zones, e.g. `R1.04` living area and `R1.04K` kitchen area of the same open-plan room |
+| `R`   | Room | e.g. `R1`, or use the plan's room number `R1.04` |
 | `T`   | Terrace / exterior area | An area that holds fixtures but usually no local plate, e.g. `T1.01` |
 | `S`   | Switch position (plate) at one wall location | `S1`, `S2` …; may hold several gangs |
 | `L`   | Light (any luminaire) | `L1`, `L2` … |
@@ -139,7 +139,7 @@ Rules:
 - **Range is optional but recommended.** `(low-high)` are colour temperatures in kelvin,
   warm first. Omit the parentheses if the range is not yet decided.
 - Tunable white needs extra control channels/wiring (e.g. DALI DT8 or a multi-channel
-  driver) — confirm with the electrician and note it in the cable schedule.
+  driver) — confirm the cabling with the electrician.
 
 ## 3. Grammar
 
@@ -161,7 +161,7 @@ fixtures :=
 fixture := ref [ ~ ] [ ° [ ( cctLow - cctHigh ) ] ]   # ~ = dimmed; ° = tunable white (optional kelvin range)
 
 ref     := [ AreaId . ] Token         # Token = L<n> | X<n> | W<n> | S<n> ; AreaId prefix only when foreign
-AreaId  := R<n>[<zone>] | T<n> | …     # room (optional zone letter, e.g. R1.04K), terrace/exterior, or other declared zone
+AreaId  := R<n> | T<n> | …     # room, terrace/exterior, or other declared zone
 height  := N | T               # N = normal (default, omit), T = side-table
 ```
 
@@ -236,8 +236,7 @@ The `T1.01 : ( … )` line declares the terrace fixtures (inventory only, no loc
   `S1.1(X1 + X2)` (one gang runs two ceiling lights together) and
   `S1.2(L1)` (second gang runs a reading light).
 - Map room numbers to the electrical drawing (`D.1.4.3.2.`) so the notation and
-  the permit plan stay in sync: `R1.04` = open living/kitchen (zones `R1.04` living,
-  `R1.04K` kitchen), etc.
+  the permit plan stay in sync: `R1.04` = open living/kitchen, etc.
 
 ## 7. Relation to industry convention
 

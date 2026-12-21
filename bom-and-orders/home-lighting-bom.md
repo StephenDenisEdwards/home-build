@@ -33,24 +33,16 @@ Not yet chosen: L1, L2
 
 Not yet chosen: L1
 
-## R1.04 Main room — Living area
+## R1.04 Main room — Living and kitchen
 
 | Image | Type | Product | Fittings | Qty | Unit € | Total € |
 |---|---|---|---|---:|---:|---:|
 | <img src="../spec/images/KL-SD-D73-18W-WH.jpg" width="90"> | **C** | Surface downlight D73 18W IP65, white<br>`KL-SD-D73-18W-WH` | X1, X2, X3, X4, X5, X6 | 6 | 53.13 | 318.78 |
 | | | Cover `KL-SD-D73-CUP-WH` | | 6 | 3.64 | 21.84 |
-| | | **Room total** | | | | **340.62** |
+| <img src="../spec/images/KL-PL-L1200-UAD-120W-WH.jpg" width="90"> | **G** | Pendant L1200 Up & Down 120W, white<br>`KL-PL-L1200-UAD-120W-WH` | X9 | 1 | 322.84 | 322.84 |
+| | | **Room total** | | | | **663.46** |
 
-Not yet chosen: L3
-
-## R1.04K Main room — Kitchen area
-
-| Image | Type | Product | Fittings | Qty | Unit € | Total € |
-|---|---|---|---|---:|---:|---:|
-| <img src="../spec/images/KL-PL-L1200-UAD-120W-WH.jpg" width="90"> | **G** | Pendant L1200 Up & Down 120W, white<br>`KL-PL-L1200-UAD-120W-WH` | X3 | 1 | 322.84 | 322.84 |
-| | | **Room total** | | | | **322.84** |
-
-Not yet chosen: L1, L2, X1, X2
+Not yet chosen: L1, L2, L3, X7, X8
 
 ## R1.05 Pantry
 
@@ -134,8 +126,7 @@ Not yet chosen: X1
 | R1.01 | Entrance hall and porch | 2 | 128.57 |
 | R1.02 | Utility / Technical room | 1 | 74.99 |
 | R1.03 | Entrance-hall bathroom | 1 | 74.99 |
-| R1.04 | Main room — Living area | 6 | 340.62 |
-| R1.04K | Main room — Kitchen area | 1 | 322.84 |
+| R1.04 | Main room — Living and kitchen | 7 | 663.46 |
 | R1.05 | Pantry | 1 | 74.99 |
 | R1.06 | Steve's Bedroom | 1 | 74.99 |
 | R1.07 | Main Bathroom | 3 | 188.53 |
@@ -164,4 +155,4 @@ Not yet chosen: X1
 
 ## Not yet chosen
 
-R1.01.L1, R1.01.L2, R1.03.L1, R1.04.L3, R1.04K.L1, R1.04K.L2, R1.04K.X1, R1.04K.X2, R1.06.L1, R1.07.X1, R1.07.X2, R1.07.X3, R1.09.L1, R1.10.X1
+R1.01.L1, R1.01.L2, R1.03.L1, R1.04.L3, R1.04.L1, R1.04.L2, R1.04.X7, R1.04.X8, R1.06.L1, R1.07.X1, R1.07.X2, R1.07.X3, R1.09.L1, R1.10.X1

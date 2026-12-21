@@ -38,8 +38,8 @@ Optional:
 - **Dimmers:** 20 light groups (gangs), all on dimmers. Each dimmer runs 2 tunable-white groups
   (outputs 1+2 and 3+4), so 10 dimmers, plus 1 spare for the lights not yet chosen.
 - **Touch switches:** one per switch position, 18 in total
-  (R1.01 ×3, R1.04 ×2, R1.06 ×2, R1.09 ×2, R1.11 ×2, and one each in R1.02, R1.03,
-  R1.04K, R1.05, R1.07, R1.08, R1.10).
+  (R1.01 ×3, R1.04 ×3, R1.06 ×2, R1.09 ×2, R1.11 ×2, and one each in R1.02, R1.03,
+  R1.05, R1.07, R1.08, R1.10).
 - **Power supplies:** expected load ≈ 550 W once every light is chosen; 5 × 150 W = 750 W,
   leaving headroom for LED strips. Modular (breaker-shaped) supplies are needed because
   the cabinet is a domestic board with a front cover: an NDR-480 (128.5 mm deep) will not fit.
@@ -70,9 +70,9 @@ Each output pair is one "Smart Tunable White" actuator in Loxone Config, limited
 | D3 | 1+2 | R1.04 | L3 | ? | Not chosen |
 | D3 | 3+4 | T1.01 terrace | X1–X5 | 50 | At the limit: cap at 90 % or measure |
 | D4 | 1+2 | T1.01 terrace | W1, W2 | 12 | |
-| D4 | 3+4 | R1.04K gang 1 | L1, L2 | ? | Not chosen |
-| D5 | 1+2 | R1.04K gang 2 | X1, X2 | ? | Not chosen |
-| D5 | 3+4 | R1.04K gang 3 | X3 (L1200 pendant) | 60 | Cap at 80 % |
+| D4 | 3+4 | R1.04 kitchen gang 1 | L1, L2 | ? | Not chosen |
+| D5 | 1+2 | R1.04 kitchen gang 2 | X7, X8 | ? | Not chosen |
+| D5 | 3+4 | R1.04 kitchen gang 3 | X9 (L1200 pendant) | 60 | Cap at 80 % |
 | D6 | 1+2 | R1.06 | L1, X1 | 15 + ? | L1 not chosen |
 | D6 | 3+4 | R1.07 gang 1 | L1, L2, L3 | 33 | |
 | D7 | 1+2 | R1.07 gang 2 | X1, X2, X3 | ? | Not chosen |
