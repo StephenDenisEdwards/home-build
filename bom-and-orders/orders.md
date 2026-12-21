@@ -3,11 +3,11 @@
 What has been ordered, from whom. Prices are the basket prices at the time of ordering;
 shipping is not included.
 
-| Supplier | Order no. | Date | What | Total |
-|---|---|---|---|---:|
-| [Kama Lights](https://www.kamaelektro.cz/en/) | — | Dec 2026 | Light fittings (35 lights + covers) | €2,448.63 |
-| [InLiving.CZ](https://www.inliving.cz/) | — | 2026-12-12 | Loxone dimmers and Touch switches | 75,962.83 Kč inc. VAT |
-| [eshop-meanwell.cz](https://www.eshop-meanwell.cz/) | [5391](https://www.eshop-meanwell.cz/objednavka/odeslano/?reference_no=5391) | 2026-12-12 | 24 V power supplies | 4,029.30 Kč inc. VAT |
+| Supplier | Order no. | Date | What | Total | Status |
+|---|---|---|---|---:|---|
+| [Kama Lights](https://www.kamaelektro.cz/en/) | — | Dec 2026 | Light fittings (35 lights + covers) | €2,448.63 | Delivered |
+| [InLiving.CZ](https://www.inliving.cz/) | — | 2026-12-12 | Loxone dimmers and Touch switches | 75,962.83 Kč inc. VAT | Delivered |
+| [eshop-meanwell.cz](https://www.eshop-meanwell.cz/) | [5391](https://www.eshop-meanwell.cz/objednavka/odeslano/?reference_no=5391) | 2026-12-12 | 24 V power supplies | 4,029.30 Kč inc. VAT | Delivered |
 
 ## Kama Lights — light fittings
 
@@ -27,7 +27,7 @@ See [home-lighting-bom.md](home-lighting-bom.md) for which fitting goes in which
 | 5 | [KL-RD-D110-20W-WH](https://www.kamaelektro.cz/en/downlights/downlight-24v-dual-white-d110-20w-ip65/?variantId=56397) | Recessed downlight D110 20W IP65, white | 61.71 | 308.55 |
 | | | **Total** | | **2,448.63** |
 
-Note: only 3 of the 5 D110 were in stock when ordered — check delivery.
+Note: only 3 of the 5 D110 were in stock when ordered; all 5 have since been delivered.
 
 ## InLiving.CZ — Loxone
 
@@ -50,5 +50,5 @@ See [loxone-equipment-bom.md](loxone-equipment-bom.md) for where each item is us
 
 ## Still to buy
 
-- 3 × C10 1P MCB for the power supplies (any electrical wholesaler).
-- The 14 light fittings not yet chosen (see [home-lighting-bom.md](home-lighting-bom.md)).
+See [to-buy.md](to-buy.md). The light fittings not yet chosen are in
+[home-lighting-bom.md](home-lighting-bom.md).
